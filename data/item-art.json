@@ -249,6 +249,312 @@
       "sourceName": "Orcz — Bloodskal Blade",
       "sourceUrl": "https://orcz.com/Skyrim_Dragonborn:Bloodskal_Blade",
       "sourceTitle": "Skyrim Dragonborn: Bloodskal Blade"
+    },
+    "armor-00061cc1-hevnoraak": {
+      "imageUrl": "https://www.gameskinny.com/wp-content/uploads/2021/11/skyrim-hevnoraak-dragon-priest-mask.jpg",
+      "alt": "Скриншот Skyrim: драконий жрец Хевнораак в своей маске.",
+      "credit": "GameSkinny",
+      "sourceName": "GameSkinny — Hevnoraak",
+      "sourceUrl": "https://www.gameskinny.com/tips/skyrim-how-to-get-all-dragon-priest-masks/",
+      "sourceTitle": "Skyrim: How to Get All Dragon Priest Masks",
+      "imageType": "screenshot"
+    },
+    "armor-00061cb9-krosis": {
+      "imageUrl": "https://www.gameskinny.com/wp-content/uploads/2021/11/skyrim-krosis-dragon-priest-mask.jpg",
+      "alt": "Скриншот Skyrim: драконий жрец Кrosis в своей маске.",
+      "credit": "GameSkinny",
+      "sourceName": "GameSkinny — Krosis",
+      "sourceUrl": "https://www.gameskinny.com/tips/skyrim-how-to-get-all-dragon-priest-masks/",
+      "sourceTitle": "Skyrim: How to Get All Dragon Priest Masks",
+      "imageType": "screenshot"
+    },
+    "mask-morokei": {
+      "imageUrl": "https://www.gameskinny.com/wp-content/uploads/2021/11/skyrim-morokei-dragon-priest-mask.jpg",
+      "alt": "Скриншот Skyrim: драконий жрец Морокей в своей маске.",
+      "credit": "GameSkinny",
+      "sourceName": "GameSkinny — Morokei",
+      "sourceUrl": "https://www.gameskinny.com/tips/skyrim-how-to-get-all-dragon-priest-masks/",
+      "sourceTitle": "Skyrim: How to Get All Dragon Priest Masks",
+      "imageType": "screenshot"
+    },
+    "armor-00061ca5-nahkriin": {
+      "imageUrl": "https://img.eso-ui.com/9/91/Skyrim_Nahkriin.webp",
+      "alt": "Изолированная игровая модель маски Накрина из Skyrim.",
+      "credit": "ESO-UI Wiki",
+      "sourceName": "ESO-UI Wiki — Nahkriin",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Nahkriin",
+      "sourceTitle": "Nahkriin: Location, Upgrades and ID — Skyrim Wiki",
+      "imageType": "model"
+    },
+    "armor-00061cc2-otar": {
+      "imageUrl": "https://www.gameskinny.com/wp-content/uploads/2021/11/skyrim-otar-dragon-priest-mask.jpg",
+      "alt": "Скриншот Skyrim: драконий жрец Отар в своей маске.",
+      "credit": "GameSkinny",
+      "sourceName": "GameSkinny — Otar",
+      "sourceUrl": "https://www.gameskinny.com/tips/skyrim-how-to-get-all-dragon-priest-masks/",
+      "sourceTitle": "Skyrim: How to Get All Dragon Priest Masks",
+      "imageType": "screenshot"
+    },
+    "armor-00061cc0-rahgot": {
+      "imageUrl": "https://www.gameskinny.com/wp-content/uploads/2021/11/skyrim-rahgot-dragon-priest-mask.jpg",
+      "alt": "Скриншот Skyrim: драконий жрец Рагот в своей маске.",
+      "credit": "GameSkinny",
+      "sourceName": "GameSkinny — Rahgot",
+      "sourceUrl": "https://www.gameskinny.com/tips/skyrim-how-to-get-all-dragon-priest-masks/",
+      "sourceTitle": "Skyrim: How to Get All Dragon Priest Masks",
+      "imageType": "screenshot"
+    },
+    "mask-vokun": {
+      "imageUrl": "https://www.gameskinny.com/wp-content/uploads/2021/11/skyrim-vokun-dragon-priest-mask.jpg",
+      "alt": "Скриншот Skyrim: драконий жрец Вокун в своей маске.",
+      "credit": "GameSkinny",
+      "sourceName": "GameSkinny — Vokun",
+      "sourceUrl": "https://www.gameskinny.com/tips/skyrim-how-to-get-all-dragon-priest-masks/",
+      "sourceTitle": "Skyrim: How to Get All Dragon Priest Masks",
+      "imageType": "screenshot"
+    },
+    "armor-00061cab-volsung": {
+      "imageUrl": "https://www.gameskinny.com/wp-content/uploads/2021/11/skyrim-volsung-dragon-priest-mask.jpg",
+      "alt": "Скриншот Skyrim: драконий жрец Волсунг в своей маске.",
+      "credit": "GameSkinny",
+      "sourceName": "GameSkinny — Volsung",
+      "sourceUrl": "https://www.gameskinny.com/tips/skyrim-how-to-get-all-dragon-priest-masks/",
+      "sourceTitle": "Skyrim: How to Get All Dragon Priest Masks",
+      "imageType": "screenshot"
+    },
+    "mask-wooden-mask": {
+      "imageUrl": "https://images.steamusercontent.com/ugc/848080357972436737/39388D45BA177833F70C9DEAD53CDF7B0D72685C/",
+      "alt": "Скриншот инвентаря Skyrim с выделенной Деревянной маской и её характеристиками.",
+      "credit": "Steam Community — автор руководства All Dragonpriests",
+      "sourceName": "Steam Community — Wooden Mask inventory screenshot",
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=148017801",
+      "sourceTitle": "Alle Drachenpriester (All Dragonpriests)",
+      "imageType": "screenshot"
+    },
+    "armor-00061cd6-konahrik": {
+      "imageUrl": "https://www.gameskinny.com/wp-content/uploads/2021/11/skyrim-knahrik-dragon-priest-mask.jpg",
+      "alt": "Скриншот Skyrim: персонаж в маске Конарика; изображение подписано как Konahrik в руководстве.",
+      "credit": "GameSkinny",
+      "sourceName": "GameSkinny — Konahrik",
+      "sourceUrl": "https://www.gameskinny.com/tips/skyrim-how-to-get-all-dragon-priest-masks/",
+      "sourceTitle": "Skyrim: How to Get All Dragon Priest Masks",
+      "imageType": "screenshot"
+    },
+    "mask-ahzidal": {
+      "imageUrl": "https://api-cdn.wemod.com/game_map_pin/1413865/750.webp",
+      "alt": "Скриншот инвентаря Skyrim с выбранной маской Азидала и её зачарованием.",
+      "credit": "WeMod Maps",
+      "sourceName": "WeMod Maps — Ahzidal mask inventory",
+      "sourceUrl": "https://wand.com/maps/the-elder-scrolls-v-skyrim-special-edition/solstheim/checklist/collectibles/armor-sets",
+      "sourceTitle": "Skyrim Special Edition — WeMod Maps checklist",
+      "imageType": "screenshot"
+    },
+    "mask-dukaan": {
+      "imageUrl": "https://api-cdn.wemod.com/game_map_pin/1406430/750.webp",
+      "alt": "Скриншот инвентаря Skyrim с выбранной маской Дукана и её зачарованием.",
+      "credit": "WeMod Maps",
+      "sourceName": "WeMod Maps — Dukaan mask inventory",
+      "sourceUrl": "https://wand.com/maps/the-elder-scrolls-v-skyrim-special-edition/solstheim/checklist/collectibles/armor-sets",
+      "sourceTitle": "Skyrim Special Edition — WeMod Maps checklist",
+      "imageType": "screenshot"
+    },
+    "mask-miraak": {
+      "imageUrl": "https://img.eso-ui.com/3/3b/Skyrim_Miraak.webp",
+      "alt": "Изолированная игровая модель маски Мирака из дополнения Dragonborn.",
+      "credit": "ESO-UI Wiki",
+      "sourceName": "ESO-UI Wiki — Miraak mask",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Miraak",
+      "sourceTitle": "Miraak: Location, Upgrades and ID — Dragon Priest Masks",
+      "imageType": "model"
+    },
+    "mask-zahkriisos": {
+      "imageUrl": "https://images.uesp.net/3/3e/SR-item-Zahkriisos.jpg",
+      "alt": "Изолированная игровая модель маски Захкриисоша из Skyrim: Dragonborn.",
+      "credit": "UESP — The Unofficial Elder Scrolls Pages",
+      "sourceName": "UESP — Zahkriisos",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Zahkriisos_(item)",
+      "sourceTitle": "Zahkriisos (item) — UESP",
+      "imageType": "model"
+    },
+    "weapon-xx00cfb6-zephyr": {
+      "imageUrl": "https://gameriv.com/wp-content/uploads/2023/11/Zephyr-Bow-1.jpg",
+      "alt": "Игровой кадр лука Зефир (Zephyr) из Skyrim: виден его характерный изогнутый корпус.",
+      "credit": "GameRiv",
+      "sourceName": "GameRiv — Best Bows in Skyrim",
+      "sourceUrl": "https://gameriv.com/best-bows-in-skyrim/",
+      "sourceTitle": "Best Bows in Skyrim that You Should Definitely Pick Up in 2024",
+      "imageType": "screenshot"
+    },
+    "weapon-xx0067cf-harkon-s-sword": {
+      "imageUrl": "https://www.highgroundgaming.com/wp-content/uploads/2022/10/HarkonsSword-1024x576.jpg",
+      "alt": "Игровой скриншот меча Харкона в зале замка Волкихар.",
+      "credit": "High Ground Gaming — изображение Bethesda Game Studios via HGG",
+      "sourceName": "High Ground Gaming — Lord Harkon's Sword",
+      "sourceUrl": "https://www.highgroundgaming.com/best-one-handed-weapons-in-skyrim/",
+      "sourceTitle": "10 Best One-Handed Weapons in Skyrim",
+      "imageType": "screenshot"
+    },
+    "weapon-xx000800-auriel-s-bow": {
+      "imageUrl": "https://img.eso-ui.com/e/e3/Skyrim_Auriel%27s_Bow.webp",
+      "alt": "Изолированная игровая модель лука Ауриэля из Dawnguard.",
+      "credit": "ESO-UI Wiki",
+      "sourceName": "ESO-UI Wiki — Auriel's Bow",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Auriel%27s_Bow",
+      "sourceTitle": "Auriel's Bow: Location, Upgrades and ID — Skyrim Wiki",
+      "imageType": "model"
+    },
+    "weapon-xx01668c-dawnguard-rune-axe": {
+      "imageUrl": "https://imgix.ranker.com/user_node_img/50082/1001626307/original/dawnguard-rune-axe-photo-u1",
+      "alt": "Скриншот инвентаря Skyrim с Рунным топором Стражи Рассвета, уроном и зачарованием.",
+      "credit": "Ranker — Zack Howe",
+      "sourceName": "Ranker — Dawnguard Rune Axe",
+      "sourceUrl": "https://www.ranker.com/list/best-weapons-in-skyrim/zack-howe",
+      "sourceTitle": "The Rarest, Strongest Weapons In Skyrim, Ranked",
+      "imageType": "screenshot"
+    },
+    "weapon-xx011bad-dawnguard-rune-hammer": {
+      "imageUrl": "https://rdd.media/wp-content/uploads/2022/03/07-dawnguard-runehammer-skyrim.jpg",
+      "alt": "Скриншот игрового предмета Dawnguard Rune Hammer с названием, уроном и зачарованием.",
+      "credit": "rdd.media",
+      "sourceName": "rdd.media — Dawnguard Rune Hammer",
+      "sourceUrl": "https://rdd.media/15-luchshih-kuvaldy-moloty-warhammers-v-skajrime/",
+      "sourceTitle": "15 лучших Кувалды, Молоты, Warhammers в Скайриме",
+      "imageType": "screenshot"
+    },
+    "weapon-000f82fa-drainblood-battleaxe": {
+      "imageUrl": "https://gameriv.com/wp-content/uploads/2023/11/Drainblood-Battleaxe-Skyrim-1200x550.png",
+      "alt": "Игровой кадр уникальной Секиры Похитителя крови (Drainblood Battleaxe) из Dawnguard.",
+      "credit": "GameRiv",
+      "sourceName": "GameRiv — Drainblood Battleaxe",
+      "sourceUrl": "https://gameriv.com/best-two-handed-weapons-in-skyrim-special-edition/",
+      "sourceTitle": "Best Two-Handed Weapons You Can Get in Skyrim Special Edition",
+      "imageType": "screenshot"
+    },
+    "weapon-xx039fb4-miraak-s-sword": {
+      "imageUrl": "https://api-cdn.wemod.com/game_map_pin/1410771/750.webp",
+      "alt": "Скриншот инвентаря Skyrim с выделенным мечом Мирака и его характеристиками.",
+      "credit": "WeMod Maps",
+      "sourceName": "WeMod Maps — Miraak's Sword inventory",
+      "sourceUrl": "https://wand.com/maps/the-elder-scrolls-v-skyrim-special-edition/solstheim/checklist/collectibles/weapons",
+      "sourceTitle": "Skyrim Special Edition — WeMod Maps checklist",
+      "imageType": "screenshot"
+    },
+    "weapon-xx036689-soulrender": {
+      "imageUrl": "https://api-cdn.wemod.com/game_map_pin/1410552/750.webp",
+      "alt": "Скриншот инвентаря Skyrim с выделенным Soulrender и описанием эффекта.",
+      "credit": "WeMod Maps",
+      "sourceName": "WeMod Maps — Soulrender inventory",
+      "sourceUrl": "https://wand.com/maps/the-elder-scrolls-v-skyrim-special-edition/solstheim/checklist/collectibles/weapons",
+      "sourceTitle": "Skyrim Special Edition — WeMod Maps checklist",
+      "imageType": "screenshot"
+    },
+    "weapon-xx018ddd-bloodscythe": {
+      "imageUrl": "https://img.eso-ui.com/c/c5/Skyrim_Bloodscythe.webp",
+      "alt": "Изолированная игровая модель Кровавой косы (Bloodscythe) из Dragonborn.",
+      "credit": "ESO-UI Wiki",
+      "sourceName": "ESO-UI Wiki — Bloodscythe",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Bloodscythe",
+      "sourceTitle": "Bloodscythe: Location, Upgrades and ID — Skyrim Wiki",
+      "imageType": "model"
+    },
+    "weapon-xx02c01a-dwarven-black-bow-of-fate": {
+      "imageUrl": "https://api-cdn.wemod.com/game_map_pin/1411933/750.webp",
+      "alt": "Скриншот Skyrim с Двемерским чёрным луком судьбы (Dwarven Black Bow of Fate) в игровом мире и его характеристиками.",
+      "credit": "WeMod Maps",
+      "sourceName": "WeMod Maps — Dwarven Black Bow of Fate",
+      "sourceUrl": "https://wand.com/maps/the-elder-scrolls-v-skyrim-special-edition/solstheim/checklist/collectibles/weapons",
+      "sourceTitle": "Skyrim Special Edition — WeMod Maps checklist",
+      "imageType": "screenshot"
+    },
+    "weapon-xx018ed5-glass-bow-of-the-stag-prince": {
+      "imageUrl": "https://spuf.org/wp-content/uploads/2023/04/Glass-Bow-of-the-Stag-Prince.png",
+      "alt": "Скриншот инвентаря Skyrim со стеклянным луком принца-оленя и его зачарованием.",
+      "credit": "SPUF",
+      "sourceName": "SPUF — Glass Bow of the Stag Prince",
+      "sourceUrl": "https://spuf.org/2023/05/10/my-5-favorite-bows-in-gaming/",
+      "sourceTitle": "My 5 Favorite Bows in Gaming",
+      "imageType": "screenshot"
+    },
+    "weapon-xx026490-horksbane": {
+      "imageUrl": "https://static.fandomspot.com/images/04/6249/10-horksbane-skyrim-weapon.jpg",
+      "alt": "Игровой кадр уникальной булавы Молотобоец (Horksbane) из Dragonborn.",
+      "credit": "FandomSpot",
+      "sourceName": "FandomSpot — Horksbane",
+      "sourceUrl": "https://www.fandomspot.com/skyrim-best-maces/",
+      "sourceTitle": "15 Best Maces in Skyrim (And How To Get Them)",
+      "imageType": "screenshot"
+    },
+    "armor-000fcc0f-nightingale-armor": {
+      "imageUrl": "https://www.gamerguides.com/assets/media/17/9/2-skyrim-thieves-guild-15jpg.jpg",
+      "alt": "Скриншот инвентаря Skyrim с выделенной Бронёй Соловья и её характеристиками.",
+      "credit": "Gamer Guides",
+      "sourceName": "Gamer Guides — Nightingale Armor",
+      "sourceUrl": "https://www.gamerguides.com/the-elder-scrolls-v-skyrim-anniversary-edition/guide/thieves-guild/thieves-guild-main-quests/trinity-restored",
+      "sourceTitle": "Trinity Restored — Thieves Guild Questline",
+      "imageType": "screenshot"
+    },
+    "armor-xx02401b-deathbrand-armor": {
+      "imageUrl": "https://api-cdn.wemod.com/game_map_pin/1407912/750.webp",
+      "alt": "Скриншот инвентаря Skyrim с выделенной бронёй Погибели драконов и её бонусом комплекта.",
+      "credit": "WeMod Maps",
+      "sourceName": "WeMod Maps — Deathbrand Armor",
+      "sourceUrl": "https://wand.com/maps/the-elder-scrolls-v-skyrim-special-edition/solstheim/checklist/collectibles/armor-sets",
+      "sourceTitle": "Skyrim Special Edition — WeMod Maps checklist",
+      "imageType": "screenshot"
+    },
+    "armor-000e1f15-ancient-shrouded-armor": {
+      "imageUrl": "https://images.steamusercontent.com/ugc/1827898485209369729/CD3A316940EBADF29AEFEA6586E33223B0F561D6/",
+      "alt": "Скриншот игрового предмета Ancient Shrouded Armor с названием, защитой, весом и стоимостью.",
+      "credit": "Steam Community — автор руководства Skyrim Best Spellsword Build",
+      "sourceName": "Steam Community — Ancient Shrouded Armor",
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2709602402",
+      "sourceTitle": "Skyrim — Best Spellsword Build",
+      "imageType": "screenshot"
+    },
+    "armor-xx00c816-ancient-falmer-cuirass": {
+      "imageUrl": "https://steamuserimages-a.akamaihd.net/ugc/20924804807059670/7B8D7E7672E73D59E89B86677938BE7D3869350C/",
+      "alt": "Игровой экран комплекта Ancient Falmer Armor: персонаж в полной броне древних фалмеров.",
+      "credit": "Steam Community — TESV Armor Compendium",
+      "sourceName": "Steam Community — Ancient Falmer Armor",
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3377177425",
+      "sourceTitle": "TESV: A COMPLETE COMPENDIUM OF SKYRIM'S ARMOR SETS [FULLY ILLUSTRATED]",
+      "imageType": "set"
+    },
+    "armor-xx01cda2-stalhrim-light-armor": {
+      "imageUrl": "https://www.nerevarine.fr/images/skyrim_stalhrimleg.jpg",
+      "alt": "Игровая модель персонажа в полном комплекте лёгкой сталгримовой брони со щитом.",
+      "credit": "Nerevarine.fr",
+      "sourceName": "Nerevarine.fr — Stalhrim Light Armor",
+      "sourceUrl": "https://www.nerevarine.fr/skyrim_armureslegeres.php",
+      "sourceTitle": "Skyrim — Armures légères",
+      "imageType": "model"
+    },
+    "armor-xx00b5db-vampire-royal-armor": {
+      "imageUrl": "https://img.eso-ui.com/d/d7/Skyrim_Vampire_Royal_Armor.webp",
+      "alt": "Изолированная игровая модель королевской брони вампира из Dawnguard.",
+      "credit": "ESO-UI Wiki",
+      "sourceName": "ESO-UI Wiki — Vampire Royal Armor",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Vampire_Royal_Armor",
+      "sourceTitle": "Vampire Royal Armor: Location, Upgrades and ID — Skyrim Wiki",
+      "imageType": "model"
+    },
+    "armor-xx01db97-ahzidal-s-armor-of-retribution": {
+      "imageUrl": "https://img.eso-ui.com/f/f2/Skyrim_Ahzidal%27s_Armor_of_Retribution.webp",
+      "alt": "Изолированная игровая модель кирасы Ahzidal's Armor of Retribution из Dragonborn.",
+      "credit": "ESO-UI Wiki",
+      "sourceName": "ESO-UI Wiki — Ahzidal's Armor of Retribution",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Ahzidal%27s_Armor_of_Retribution",
+      "sourceTitle": "Ahzidal's Armor of Retribution: Location, Upgrades and ID — Skyrim Wiki",
+      "imageType": "model"
+    },
+    "armor-xx00f3f7-dawnguard-heavy-armor": {
+      "imageUrl": "https://steamuserimages-a.akamaihd.net/ugc/20924804806279394/802AB53F74B3C6225863FB508A0BDBA8CC389A1D/",
+      "alt": "Иллюстрация комплекта тяжёлой брони Стражи Рассвета: два игровых варианта персонажа с характеристиками набора.",
+      "credit": "Steam Community — TESV Armor Compendium",
+      "sourceName": "Steam Community — Dawnguard Heavy Armor set",
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3377177425",
+      "sourceTitle": "TESV: A COMPLETE COMPENDIUM OF SKYRIM'S ARMOR SETS [FULLY ILLUSTRATED]",
+      "imageType": "set"
     }
   }
 }
