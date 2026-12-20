@@ -355,6 +355,41 @@
       "name": "ESO-UI Wiki — Ahzidal's Armor of Retribution",
       "url": "https://wiki.eso-ui.com/index.php/Skyrim:Ahzidal%27s_Armor_of_Retribution",
       "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Ahzidal's Armor of Retribution."
+    },
+    {
+      "name": "Orcz — Aetherial Staff / Lost to the Ages",
+      "url": "https://orcz.com/Skyrim%3A_Lost_to_the_Ages",
+      "purpose": "Игровой экран создания Aetherial Staff с названием и характеристиками."
+    },
+    {
+      "name": "Steam Community — Build: Necrotic Thane",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3141910754",
+      "purpose": "Игровая карточка Miraak's Staff с описанием эффекта и характеристиками."
+    },
+    {
+      "name": "UESP — Champion's Cudgel",
+      "url": "https://en.m.uesp.net/wiki/Skyrim%3AChampion%27s_Cudgel",
+      "purpose": "Изображение оригинальной игровой модели Champion's Cudgel и сведения о предмете."
+    },
+    {
+      "name": "ESO-UI Wiki — Blackguard's Armor",
+      "url": "https://wiki.eso-ui.com/index.php/Skyrim:Blackguard%27s_Armor",
+      "purpose": "Оригинальная модель предмета и состав комплекта Blackguard's Armor из Dragonborn."
+    },
+    {
+      "name": "ESO-UI Wiki — Shellbug Helmet",
+      "url": "https://wiki.eso-ui.com/index.php/Skyrim:Shellbug_Helmet",
+      "purpose": "Оригинальная модель Shellbug Helmet из Dawnguard."
+    },
+    {
+      "name": "UESP — Dawnguard Rune Shield",
+      "url": "https://en.m.uesp.net/wiki/Skyrim:Dawnguard_Rune_Shield",
+      "purpose": "Изображение игровой модели уникального щита Dawnguard Rune Shield."
+    },
+    {
+      "name": "Scrolls Guided — Fahlbtharz Guide",
+      "url": "https://scrollsguided.com/skyrim/fahlbtharz-guide/",
+      "purpose": "Игровой скриншот места получения Visage of Mzund в финальной комнате Фальбтарза."
     }
   ]
 }
