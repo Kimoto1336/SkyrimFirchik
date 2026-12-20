@@ -27,3 +27,11 @@ Form IDs with `XX` or `FExxx` prefixes are load-order dependent. They are shown 
 ## Original catalog icon artwork
 
 `assets/icons/skyrim.svg` contains original vector glyphs drawn specifically for SkyrimFirchik to distinguish weapon classes, armor slots, ammunition, alchemy and magic schools. These are not extracted Bethesda game textures or redistributed mod assets. They are visual category markers in a restrained Skyrim-inspired inventory style; an icon indicates the item's class or magic school, not a unique 3D render of the exact item.
+
+## Bethesda gameplay screenshots
+
+The item cards currently reference a small set of gameplay screenshots published in official Bethesda Game Studios news articles. The mapping is maintained in `data/item-art.json`. Images are loaded remotely from Bethesda's Contentful/Cloudinary image hosts at page-view time; screenshot files are **not downloaded, rehosted, edited, or committed** to this repository. Every displayed image has a visible credit and a link to its original Bethesda article.
+
+The screenshots and all Skyrim game imagery remain the property of Bethesda Softworks / ZeniMax Media and their respective rights holders. Linking to a public article or crediting the source does **not** create an open licence or grant a blanket right to reproduce the material. Bethesda's [Community Standards](https://bethesda.net/en-US/news/bethesda-softworks-community-standards) ask creators to credit fan content and not claim another person's work as their own; the [Terms of Service](https://bethesda.net/data/tos/en.html) separately set limits on copying content from ZeniMax services. These references are not a substitute for formal permission where it is required. The site owner should obtain any permissions needed for the site's actual distribution and remove a mapping if the relevant rights holder requests it.
+
+No screenshots from Fandom, Nexus Mods, Push Square, or other third-party image galleries are included in this batch.
