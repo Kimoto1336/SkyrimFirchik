@@ -390,6 +390,16 @@
       "name": "Scrolls Guided — Fahlbtharz Guide",
       "url": "https://scrollsguided.com/skyrim/fahlbtharz-guide/",
       "purpose": "Игровой скриншот места получения Visage of Mzund в финальной комнате Фальбтарза."
+    },
+    {
+      "name": "UESP — Skyrim: Alchemy",
+      "url": "https://en.uesp.net/wiki/Skyrim:Alchemy",
+      "purpose": "Individual inventory icons for the 91 Skyrim alchemy ingredients; images remain hosted by UESP."
+    },
+    {
+      "name": "skyrim-alchemy-toolbox — ingredient image index",
+      "url": "https://github.com/zsiciarz/skyrim-alchemy-toolbox/blob/master/data/ingredients.json",
+      "purpose": "Name-to-image URL cross-reference for all 91 ingredients; thumbnail files remain hosted by UESP."
     }
   ]
 }
