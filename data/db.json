@@ -3176,6 +3176,18 @@
       "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Weapons",
       "formId": "000F5D22",
       "command": "player.additem 000F5D22 1"
+    },
+    {
+      "id": "cc-boneshaver",
+      "name": "Костолом",
+      "originalName": "Boneshaver",
+      "type": "Одноручные мечи",
+      "dlc": "Creation Club / Anniversary Edition — Redguard Elite Armaments",
+      "formIdNote": "Точный Form ID уточни в своей сборке через help \"Boneshaver\" 0.",
+      "description": "Легендарный йокуданский меч из Redguard Elite Armaments. Bethesda указывает, что задание Interception начинается после разговора с Азади в Камне Шора.",
+      "quest": "Interception",
+      "location": "Камень Шора — поговорить с Азади",
+      "sourceUrl": "https://elderscrolls.bethesda.net/en-ZA/news/skyrim-anniversary-edition-sneak-peek-variety-2"
     }
   ],
   "armor": [
@@ -6259,6 +6271,19 @@
       "dlc": "Creation Club / Anniversary Edition",
       "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Madness_Armor",
       "formIdNote": "FEXXX803"
+    },
+    {
+      "id": "cc-redguard-elite-armaments-set",
+      "name": "Комплект элитного арсенала редгардов",
+      "originalName": "Redguard Elite Armaments — Light Armor Set",
+      "type": "Лёгкая броня — комплект",
+      "dlc": "Creation Club / Anniversary Edition",
+      "formIdNote": "У комплекта нет единого Form ID; сверяй ID каждой части через help по английскому названию.",
+      "description": "Комплект лёгкой брони из Redguard Elite Armaments. На официальном игровом кадре Bethesda показаны три воина-редгарда в этом снаряжении; создание также включает два новых вида оружия, среди них меч Boneshaver.",
+      "quest": "Interception",
+      "location": "Камень Шора — поговорить с Азади",
+      "sourceUrl": "https://elderscrolls.bethesda.net/en-ZA/news/skyrim-anniversary-edition-sneak-peek-variety-2",
+      "note": "Это общая карточка комплекта, а не отдельная часть брони. Не используй один Form ID для всего набора."
     }
   ],
   "spells": [
