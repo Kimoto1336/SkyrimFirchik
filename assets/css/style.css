@@ -77,7 +77,7 @@
 
 /* Original Bethesda gameplay screenshots are hot-linked with visible source credits. */
 .item-photo{margin:0 0 14px;overflow:hidden;border:1px solid var(--line);background:#0c120e}
-.item-photo img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#0b100d}
+.item-photo img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#0b100d}
 .item-photo figcaption,.detail-photo figcaption{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 8px;color:var(--muted);font:8px/1.4 var(--mono);letter-spacing:.04em}
 .item-photo figcaption span,.detail-photo figcaption span{min-width:0;overflow-wrap:anywhere}
 .item-photo figcaption a,.detail-photo figcaption a{flex:0 0 auto;color:var(--accent);text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
