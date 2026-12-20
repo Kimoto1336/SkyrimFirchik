@@ -65,6 +65,31 @@
       "name": "UESP — Skyrim: Spells",
       "url": "https://en.uesp.net/wiki/Skyrim:Spells",
       "purpose": "Справочник школ магии и игровых заклинаний."
+    },
+    {
+      "name": "ESO-UI — Skyrim unique weapons",
+      "url": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "purpose": "Сверка уникального оружия базовой игры и ряда Creation Club предметов, включая Bow of Shadows, Umbra, Chrysamere, Shadowrend и Goldbrand."
+    },
+    {
+      "name": "ESO-UI — Skyrim ID structure",
+      "url": "https://wiki.eso-ui.com/index.php/Skyrim:ID_Structure",
+      "purpose": "Объяснение префиксов XX и FE для DLC и ESL Creation Club, а также способ найти ID через help \"название предмета\"."
+    },
+    {
+      "name": "ESO-UI — Madness Armor",
+      "url": "https://wiki.eso-ui.com/index.php/Skyrim:Madness_Armor",
+      "purpose": "Form ID и характеристики кирасы Madness Armor из Saints & Seducers."
+    },
+    {
+      "name": "GOG — Skyrim Anniversary Edition Creation Club content",
+      "url": "https://support.gog.com/hc/en-us/articles/6852264113309-The-Elder-Scrolls-V-Skyrim-Anniversary-Edition-Creation-Club-content",
+      "purpose": "Контрольный список из 74 Creation Club creations, включённых в Anniversary Edition."
+    },
+    {
+      "name": "Bethesda — Skyrim Creation Club",
+      "url": "https://bethesda.net/en-US/news/skyrim-creation-club-now-live",
+      "purpose": "Описания и общая информация о Creation Club предметах, заданиях и наборах."
     }
   ]
 }
