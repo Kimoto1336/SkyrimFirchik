@@ -1,1 +1,323 @@
-'use strict';(function(){var app=document.getElementById('app'),toast=document.getElementById('toast'),side=document.getElementById('sidebar'),db=null,page='home',itemId=null,limit=18;var info={weapons:['Оружие','Оружие для ближнего и дальнего боя.'],armor:['Броня','Лёгкая и тяжёлая броня, шлемы и комплекты.'],spells:['Заклинания и крики','Школы магии, заклинания и слова силы.'],alchemy:['Алхимия','Ингредиенты и их свойства.'],collectibles:['Коллекция','Редкие предметы, книги и коллекционные наборы.'],artifacts:['Даэдрические артефакты','Артефакты Принцев даэдра, способы получения и места на карте.'],companions:['Спутники','Персонажи и условия вербовки.']};function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}function coll(p){return db[p]||[]}function note(s){toast.textContent=s;toast.classList.add('visible');setTimeout(function(){toast.classList.remove('visible')},1600)}function copy(s){if(navigator.clipboard)navigator.clipboard.writeText(s).then(function(){note('Скопировано')},function(){note('Не удалось скопировать')});else note('Буфер обмена недоступен')}function head(k,t,d,n){return '<header class="page-head"><div><div class="kicker">'+esc(k)+'</div><h1>'+esc(t)+'</h1><p>'+esc(d)+'</p></div><div class="count">'+(n||'')+'</div></header>'}function route(p,id){page=p;itemId=id||null;limit=18;location.hash=id?p+'/'+id:p;render()}function nav(){document.querySelectorAll('[data-nav]').forEach(function(a){a.classList.toggle('active',a.dataset.nav===page)});side.classList.remove('open')}function home(){var links=[['commands','Консольные команды','Коды и команды'],['map','Карта Скайрима','Владения и места'],['weapons','Оружие','Клинки, луки и артефакты'],['armor','Броня','Лёгкая и тяжёлая защита'],['spells','Магия и крики','Заклинания и слова силы'],['alchemy','Алхимия','Ингредиенты и эффекты'],['collectibles','Коллекция','Редкие предметы'],['artifacts','Артефакты','Даэдрические реликвии'],['companions','Спутники','Условия вербовки']];var stats=[['Оружие',coll('weapons').length],['Броня',coll('armor').length],['Заклинания',coll('spells').length],['Спутники',coll('companions').length]];app.innerHTML='<section class="intro"><div class="kicker">ЛИЧНЫЙ СПРАВОЧНИК · ANNIVERSARY EDITION</div><h1>Путеводитель по северным землям.</h1><p>Предметы, консольные команды, места, спутники и заметки по The Elder Scrolls V: Skyrim.</p><div class="kicker">СКАЙРИМ · 4Э 201</div></section><div class="stats">'+stats.map(function(x){return '<div class="stat"><b>'+x[1]+'</b><span>'+x[0]+'</span></div>'}).join('')+'</div><h2 class="section-title">Разделы справочника</h2><div class="quick-grid">'+links.map(function(x,i){return '<a class="quick" href="#'+x[0]+'"><small>0'+(i+1)+'</small><b>'+x[1]+'</b><span>'+x[2]+'</span></a>'}).join('')+'</div><div class="notice">Начальная версия базы. Новые записи добавляются после проверки названий, характеристик, Form ID и источников.</div>'}function commands(){app.innerHTML=head('СПРАВОЧНИК / КОНСОЛЬ','Консольные команды','Открой консоль клавишей тильды (~), введи команду и нажми Enter.',db.commands.length+' КОМАНД')+'<div class="command-list">'+db.commands.map(function(x){return '<div class="command"><div><b>'+esc(x.name)+'</b><br><small>'+esc(x.category)+'</small></div><code>'+esc(x.command)+'</code><button class="copy" data-copy="'+esc(x.command)+'">Копировать</button></div>'}).join('')+'</div><div class="notice">Перед использованием команд рекомендуется создать отдельное сохранение.</div>'}function catalog(p){var arr=coll(p),cfg=info[p];app.innerHTML=head('КАТАЛОГ / SKYRIM',cfg[0],cfg[1],arr.length+' ЗАПИСЕЙ')+'<div class="toolbar"><input id="q" class="search" type="search" placeholder="Поиск по названию и описанию…"><select id="cat" class="filter"><option value="all">Все категории</option>'+Array.from(new Set(arr.map(function(x){return x.type||x.school||x.category}).filter(Boolean))).sort().map(function(x){return '<option>'+esc(x)+'</option>'}).join('')+'</select></div><div class="meta"><span id="result-count"></span><span>РУССКИЙ И АНГЛИЙСКИЙ ПОИСК</span></div><div id="cards" class="grid"></div><button id="more" class="more" hidden>Показать ещё</button>';function draw(){var q=document.getElementById('q').value.toLowerCase(),c=document.getElementById('cat').value,a=arr.filter(function(x){return (!q||[x.name,x.originalName,x.description,x.location,x.formId,(x.effects||[]).join(' ')].join(' ').toLowerCase().indexOf(q)>=0)&&(c==='all'||(x.type||x.school||x.category)===c)}).sort(function(x,y){return x.name.localeCompare(y.name,'ru')});var v=a.slice(0,limit);document.getElementById('result-count').textContent='Найдено: '+a.length;document.getElementById('cards').innerHTML=v.length?v.map(function(x){return '<article class="item" tabindex="0" data-id="'+esc(x.id)+'"><div class="item-top"><span>'+esc(x.type||x.school||x.category||'Справочник')+'</span><span>'+esc(x.dlc||'SKYRIM')+'</span></div><h3>'+esc(x.name)+'</h3><div class="original">'+esc(x.originalName||'')+'</div><p class="desc">'+esc(x.description||'')+'</p><div class="item-foot"><span>'+esc(x.location||x.region||'Подробнее')+'</span><span class="code">'+esc(x.formId||x.formIdNote||'Открыть')+'</span></div></article>'}).join(''):'<div class="empty">По вашему запросу ничего не найдено.</div>';document.getElementById('more').hidden=v.length>=a.length;document.getElementById('more').textContent='Показать ещё ('+(a.length-v.length)+')'}document.getElementById('q').addEventListener('input',function(){limit=18;draw()});document.getElementById('cat').addEventListener('change',function(){limit=18;draw()});document.getElementById('more').addEventListener('click',function(){limit+=18;draw()});document.getElementById('cards').addEventListener('click',function(e){var c=e.target.closest('[data-id]');if(c)route(p,c.dataset.id)});document.getElementById('cards').addEventListener('keydown',function(e){var c=e.target.closest('[data-id]');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();route(p,c.dataset.id)}});draw()}function detail(){var x=coll(page).find(function(o){return o.id===itemId});if(!x){app.innerHTML='<div class="empty">Запись не найдена.</div>';return}var f=page==='weapons'?[['Урон',x.damage],['Вес',x.weight],['Стоимость',x.value]]:page==='armor'?[['Защита',x.armor],['Вес',x.weight],['Стоимость',x.value]]:page==='spells'?[['Школа',x.school],['Уровень',x.level],['Эффект',x.effect]]:page==='alchemy'?[['Тип',x.type],['Эффекты',(x.effects||[]).join(', ')],['Локация',x.location||'—']]:[['Тип',x.type||x.category],['Место',x.location],['Дополнение',x.dlc||'Базовая игра']];app.innerHTML='<a class="back" href="#'+page+'">← Назад в каталог</a><section class="detail"><div class="kicker">КАРТОЧКА СПРАВОЧНИКА</div><h1>'+esc(x.name)+'</h1><div class="original">'+esc(x.originalName||'')+'</div><p>'+esc(x.description||x.detail||'Подробное описание будет добавлено.')+'</p><div class="facts">'+f.map(function(v){return '<div class="fact"><small>'+esc(v[0])+'</small><b>'+esc(v[1]==null?'—':v[1])+'</b></div>'}).join('')+'</div>'+(x.formId?'<div class="copyrow"><code>player.additem '+esc(x.formId)+' 1</code><button class="copy" data-copy="player.additem '+esc(x.formId)+' 1">Копировать</button></div>':'')+(x.formIdNote?'<div class="notice">Form ID '+esc(x.formIdNote)+': индекс дополнения зависит от порядка загрузки. Команда выдачи не генерируется автоматически.</div>':'')+(x.quest?'<div class="notice">Задание: '+esc(x.quest)+'</div>':'')+'</section>'}function render(){if(!db)return;nav();if(itemId)detail();else if(page==='home')home();else if(page==='commands')commands();else if(page==='map')window.SKYRIM_MAP(db,'whiterun');else catalog(page)}document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(b)copy(b.dataset.copy)});document.getElementById('menu-toggle').addEventListener('click',function(){side.classList.toggle('open')});window.addEventListener('hashchange',function(){var h=decodeURIComponent(location.hash.slice(1)).split('/'),valid=['home','commands','map'].concat(Object.keys(info));if(valid.indexOf(h[0])>=0){page=h[0];itemId=h[1]||null;render()}});Promise.all([fetch('./data/db.json'),fetch('./data/sources.json')]).then(function(r){return Promise.all(r.map(function(x){return x.json()}))}).then(function(v){db=v[0];document.getElementById('sources-list').innerHTML=v[1].sources.map(function(x){return '<li><a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.name)+'</a> — '+esc(x.purpose)+'</li>'}).join('');[['weapons-count','weapons'],['armor-count','armor'],['spells-count','spells'],['alchemy-count','alchemy'],['collectibles-count','collectibles'],['artifacts-count','artifacts'],['companions-count','companions']].forEach(function(x){var n=document.getElementById(x[0]);if(n)n.textContent=coll(x[1]).length});var h=decodeURIComponent(location.hash.slice(1)).split('/');if(h[0]){page=h[0];itemId=h[1]||null}render()}).catch(function(){app.innerHTML='<div class="empty">Не удалось загрузить базу. Запустите сайт через локальный HTTP-сервер.</div>'})})();
+'use strict';
+(function () {
+  const app = document.getElementById('app');
+  const toast = document.getElementById('toast');
+  const sidebar = document.getElementById('sidebar');
+  const PAGE_INFO = {
+    weapons: ['Оружие', 'Одноручное и двуручное оружие, луки, арбалеты, посохи и уникальные экземпляры.'],
+    armor: ['Броня', 'Лёгкая и тяжёлая броня, щиты, одежда и уникальные комплекты.'],
+    spells: ['Заклинания и крики', 'Школы магии, заклинания, способности и отдельные слова драконьих криков.'],
+    alchemy: ['Алхимия', 'Ингредиенты, четыре свойства каждого растения и консольные Form ID.'],
+    collectibles: ['Коллекция', 'Камни Барензии, маски драконьих жрецов, чёрные книги и другие наборы.'],
+    artifacts: ['Даэдрические артефакты', 'Артефакты Принцев даэдра: задания, места получения и Form ID.'],
+    companions: ['Спутники', 'Последователи, их специализация, местонахождение и условия вербовки.']
+  };
+  let db = null;
+  let page = 'home';
+  let itemId = null;
+  let limit = 24;
+
+  const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  })[char]);
+  const records = (key) => Array.isArray(db?.[key]) ? db[key] : [];
+  const showToast = (message) => {
+    toast.textContent = message;
+    toast.classList.add('visible');
+    window.setTimeout(() => toast.classList.remove('visible'), 1700);
+  };
+  const copyText = async (value) => {
+    try {
+      await navigator.clipboard.writeText(value);
+      showToast('Скопировано в буфер обмена');
+    } catch {
+      showToast('Браузер не разрешил доступ к буферу обмена');
+    }
+  };
+  const header = (kicker, title, description, count = '') =>
+    '<header class="page-head"><div><div class="kicker">' + esc(kicker) +
+    '</div><h1>' + esc(title) + '</h1><p>' + esc(description) +
+    '</p></div><div class="count">' + esc(count) + '</div></header>';
+
+  function navigate(nextPage, nextItem = null) {
+    page = nextPage;
+    itemId = nextItem;
+    limit = 24;
+    const nextHash = nextItem ? nextPage + '/' + nextItem : nextPage;
+    if (location.hash.slice(1) !== nextHash) location.hash = nextHash;
+    render();
+  }
+
+  function readRoute() {
+    const parts = decodeURIComponent(location.hash.replace(/^#/, '')).split('/');
+    const requestedPage = parts[0] || 'home';
+    const validPages = ['home', 'commands', 'map', ...Object.keys(PAGE_INFO)];
+    page = validPages.includes(requestedPage) ? requestedPage : 'home';
+    itemId = parts[1] || null;
+    if (page === 'map') itemId = null;
+    limit = 24;
+  }
+
+  function updateNavigation() {
+    document.querySelectorAll('[data-nav]').forEach((link) => {
+      link.classList.toggle('active', link.dataset.nav === page);
+    });
+    sidebar.classList.remove('open');
+  }
+
+  function home() {
+    const sections = [
+      ['commands', 'Консольные команды', 'Коды и команды'],
+      ['map', 'Карта Скайрима', 'Владения, города и находки'],
+      ['weapons', 'Оружие', 'Клинки, луки, топоры и посохи'],
+      ['armor', 'Броня', 'Комплекты, щиты и экипировка'],
+      ['spells', 'Заклинания и крики', 'Магия и слова силы'],
+      ['alchemy', 'Алхимия', 'Ингредиенты и эффекты'],
+      ['collectibles', 'Коллекция', 'Редкие предметы'],
+      ['artifacts', 'Артефакты', 'Даэдрические реликвии'],
+      ['companions', 'Спутники', 'Условия вербовки']
+    ];
+    const stats = [
+      ['Оружие', records('weapons').length],
+      ['Броня', records('armor').length],
+      ['Заклинания и крики', records('spells').length],
+      ['Ингредиенты', records('alchemy').length],
+      ['Артефакты', records('artifacts').length],
+      ['Спутники', records('companions').length]
+    ];
+    app.innerHTML =
+      '<section class="intro"><div class="kicker">ЛИЧНЫЙ СПРАВОЧНИК · ANNIVERSARY EDITION</div>' +
+      '<h1>Путеводитель по северным землям.</h1>' +
+      '<p>Предметы, консольные команды, места, спутники и заметки по The Elder Scrolls V: Skyrim Anniversary Edition. Справочник устроен как рабочая база: находи запись, сверяй Form ID и переходи к месту получения.</p>' +
+      '<div class="kicker">СКАЙРИМ · 4Э 201</div></section>' +
+      '<div class="stats">' + stats.map((item) =>
+        '<div class="stat"><b>' + item[1] + '</b><span>' + esc(item[0]) + '</span></div>'
+      ).join('') + '</div>' +
+      '<h2 class="section-title">Разделы справочника</h2><div class="quick-grid">' +
+      sections.map((item, index) =>
+        '<a class="quick" href="#' + item[0] + '"><small>' +
+        String(index + 1).padStart(2, '0') + '</small><b>' + esc(item[1]) +
+        '</b><span>' + esc(item[2]) + '</span></a>'
+      ).join('') + '</div>' +
+      '<div class="notice">База развивается поэтапно. Для DLC и Creation Club переменные Form ID помечены отдельно: их префикс зависит от порядка загрузки плагинов.</div>';
+  }
+
+  function renderCommands() {
+    const commands = records('commands');
+    app.innerHTML = header('СПРАВОЧНИК / КОНСОЛЬ', 'Консольные команды',
+      'Открой консоль клавишей тильды (~), введи команду и нажми Enter.',
+      commands.length + ' КОМАНД') +
+      '<div class="command-list">' + commands.map((item) =>
+        '<div class="command"><div><b>' + esc(item.name) + '</b><br><small>' +
+        esc(item.category) + '</small></div><code>' + esc(item.command) +
+        '</code><button class="copy" data-copy="' + esc(item.command) +
+        '">Копировать</button></div>'
+      ).join('') + '</div>' +
+      '<div class="notice">Перед использованием консольных команд рекомендуется создать отдельное сохранение. Некоторые команды могут повлиять на задания и состояние мира.</div>';
+  }
+
+  function searchText(item) {
+    return [
+      item.name, item.originalName, item.description, item.location, item.region,
+      item.formId, item.formIdNote, item.type, item.school, item.level, item.role,
+      item.race, item.quest, item.recruitment, ...(item.effects || [])
+    ].join(' ').toLowerCase();
+  }
+
+  function renderCatalog(key) {
+    const all = records(key);
+    const config = PAGE_INFO[key];
+    const categoryOptions = Array.from(new Set(all.map((item) =>
+      item.type || item.school || item.category
+    ).filter(Boolean))).sort((a, b) => a.localeCompare(b, 'ru'));
+
+    app.innerHTML = header('КАТАЛОГ / SKYRIM', config[0], config[1],
+      all.length + ' ЗАПИСЕЙ') +
+      '<div class="toolbar"><input id="catalog-search" class="search" type="search" ' +
+      'placeholder="Поиск по русскому и английскому названию, Form ID, месту…">' +
+      '<select id="catalog-category" class="filter"><option value="all">Все категории</option>' +
+      categoryOptions.map((value) =>
+        '<option value="' + esc(value) + '">' + esc(value) + '</option>'
+      ).join('') + '</select></div>' +
+      '<div class="meta"><span id="result-count"></span><span>ПОИСК ПО НАЗВАНИЮ · ID · ОПИСАНИЮ</span></div>' +
+      '<div id="cards" class="grid"></div><button id="more" class="more" hidden>Показать ещё</button>';
+
+    const search = document.getElementById('catalog-search');
+    const category = document.getElementById('catalog-category');
+    const cards = document.getElementById('cards');
+    const more = document.getElementById('more');
+
+    function draw() {
+      const query = search.value.trim().toLowerCase();
+      const selectedCategory = category.value;
+      const filtered = all.filter((item) =>
+        (!query || searchText(item).includes(query)) &&
+        (selectedCategory === 'all' ||
+          (item.type || item.school || item.category) === selectedCategory)
+      ).sort((a, b) => a.name.localeCompare(b.name, 'ru'));
+      const visible = filtered.slice(0, limit);
+      document.getElementById('result-count').textContent =
+        'Найдено: ' + filtered.length + ' · Показано: ' + visible.length;
+
+      cards.innerHTML = visible.length ? visible.map((item) => {
+        const idLabel = item.formId || item.formIdNote || item.formIds?.join(' · ') || 'Открыть';
+        return '<article class="item" tabindex="0" role="link" data-id="' +
+          esc(item.id) + '"><div class="item-top"><span>' +
+          esc(item.type || item.school || item.category || 'Справочник') +
+          '</span><span>' + esc(item.dlc || 'SKYRIM') + '</span></div><h3>' +
+          esc(item.name) + '</h3><div class="original">' +
+          esc(item.originalName || '') + '</div><p class="desc">' +
+          esc(item.description || item.recruitment || '') +
+          '</p><div class="item-foot"><span>' +
+          esc(item.location || item.region || 'Подробнее') + '</span><span class="code">' +
+          esc(idLabel) + '</span></div></article>';
+      }).join('') : '<div class="empty">По вашему запросу ничего не найдено.</div>';
+
+      more.hidden = visible.length >= filtered.length;
+      more.textContent = 'Показать ещё (' + (filtered.length - visible.length) + ')';
+    }
+
+    search.addEventListener('input', () => { limit = 24; draw(); });
+    category.addEventListener('change', () => { limit = 24; draw(); });
+    more.addEventListener('click', () => { limit += 24; draw(); });
+    cards.addEventListener('click', (event) => {
+      const card = event.target.closest('[data-id]');
+      if (card) navigate(key, card.dataset.id);
+    });
+    cards.addEventListener('keydown', (event) => {
+      const card = event.target.closest('[data-id]');
+      if (card && (event.key === 'Enter' || event.key === ' ')) {
+        event.preventDefault();
+        navigate(key, card.dataset.id);
+      }
+    });
+    draw();
+  }
+
+  function detailCommand(item) {
+    if (typeof item.command === 'string' && item.command.trim()) return item.command;
+    if (!item.formId) return '';
+    if (page === 'spells') return 'player.addspell ' + item.formId;
+    if (page === 'weapons' || page === 'armor' || page === 'alchemy' ||
+        page === 'artifacts' || page === 'collectibles') {
+      return 'player.additem ' + item.formId + ' 1';
+    }
+    return '';
+  }
+
+  function renderDetail() {
+    const item = records(page).find((entry) => entry.id === itemId);
+    if (!item) {
+      app.innerHTML = '<div class="empty">Запись не найдена. Возможно, ссылка устарела.</div>';
+      return;
+    }
+
+    let facts = [];
+    if (page === 'weapons') {
+      facts = [['Категория', item.type], ['Урон', item.damage], ['Вес', item.weight], ['Стоимость', item.value]];
+    } else if (page === 'armor') {
+      facts = [['Категория', item.type], ['Защита', item.armor], ['Вес', item.weight], ['Стоимость', item.value]];
+    } else if (page === 'spells') {
+      facts = [['Школа / тип', item.school], ['Уровень', item.level], ['Эффект', item.effect]];
+    } else if (page === 'alchemy') {
+      facts = [['Вес', item.weight], ['Цена', item.value], ['Свойства', (item.effects || []).join(' · ')]];
+    } else if (page === 'artifacts') {
+      facts = [['Тип', item.type], ['Задание', item.quest], ['Место', item.location]];
+    } else if (page === 'companions') {
+      facts = [['Раса', item.race], ['Роль', item.role], ['Место', item.location]];
+    } else {
+      facts = [['Тип', item.type || item.category], ['Количество', item.count], ['Место', item.location]];
+    }
+    facts = facts.filter((fact) => fact[1] !== undefined && fact[1] !== null && fact[1] !== '');
+
+    const command = detailCommand(item);
+    const formId = item.formId || '';
+    const formIdNote = item.formIdNote || '';
+    const sourceLink = item.sourceUrl ?
+      '<p class="source-link"><a href="' + esc(item.sourceUrl) +
+      '" target="_blank" rel="noopener noreferrer">Источник и дополнительная информация ↗</a></p>' : '';
+    const mapLink = item.mapPointId ?
+      '<p><a class="back" href="#map">Посмотреть место на карте →</a></p>' : '';
+    const idDisplay = formId ?
+      '<div class="copyrow"><span><small>FORM ID</small><br><code>' + esc(formId) +
+      '</code></span><button class="copy" data-copy="' + esc(formId) +
+      '">Копировать ID</button></div>' : '';
+    const commandDisplay = command ?
+      '<div class="command-preview"><div class="command-preview-head"><small>КОМАНДА КОНСОЛИ</small>' +
+      '<button class="copy" data-copy="' + esc(command) +
+      '">Копировать команду</button></div><pre>' + esc(command) + '</pre></div>' : '';
+    const variableWarning = formIdNote ?
+      '<div class="notice">Переменный Form ID: <code>' + esc(formIdNote) +
+      '</code>. Для дополнения или Creation Club нужно подставить индекс из собственного порядка загрузки. Не копируй XX как готовый ID.</div>' : '';
+    const extraNote = item.note ?
+      '<div class="notice">' + esc(item.note) + '</div>' : '';
+    const recruitment = item.recruitment ?
+      '<div class="notice"><b>Как завербовать:</b> ' + esc(item.recruitment) + '</div>' : '';
+    const desc = item.description || item.detail || 'Описание будет дополнено после сверки с игровыми источниками.';
+
+    app.innerHTML = '<a class="back" href="#' + page + '">← Назад в каталог</a>' +
+      '<section class="detail"><div class="kicker">КАРТОЧКА СПРАВОЧНИКА</div><h1>' +
+      esc(item.name) + '</h1><div class="original">' + esc(item.originalName || '') +
+      '</div><p>' + esc(desc) + '</p><div class="facts">' +
+      facts.map((fact) => '<div class="fact"><small>' + esc(fact[0]) +
+        '</small><b>' + esc(fact[1]) + '</b></div>').join('') +
+      '</div>' + idDisplay + commandDisplay + variableWarning + extraNote +
+      (item.quest ? '<div class="notice"><b>Задание:</b> ' + esc(item.quest) + '</div>' : '') +
+      recruitment + mapLink + sourceLink + '</section>';
+  }
+
+  function render() {
+    if (!db) return;
+    updateNavigation();
+    if (page === 'home') home();
+    else if (page === 'commands') renderCommands();
+    else if (page === 'map') window.SKYRIM_MAP(db);
+    else if (itemId) renderDetail();
+    else renderCatalog(page);
+  }
+
+  document.addEventListener('click', (event) => {
+    const button = event.target.closest('[data-copy]');
+    if (button) copyText(button.dataset.copy);
+  });
+  document.getElementById('menu-toggle')?.addEventListener('click', () => {
+    sidebar.classList.toggle('open');
+  });
+  window.addEventListener('hashchange', () => {
+    readRoute();
+    render();
+  });
+
+  Promise.all([
+    fetch('./data/db.json').then((response) => {
+      if (!response.ok) throw new Error('Could not load data/db.json');
+      return response.json();
+    }),
+    fetch('./data/sources.json').then((response) => {
+      if (!response.ok) throw new Error('Could not load data/sources.json');
+      return response.json();
+    })
+  ]).then(([database, sources]) => {
+    db = database;
+    const sourceList = document.getElementById('sources-list');
+    sourceList.innerHTML = (sources.sources || []).map((source) =>
+      '<li><a href="' + esc(source.url) + '" target="_blank" rel="noopener noreferrer">' +
+      esc(source.name) + '</a> — ' + esc(source.purpose) + '</li>'
+    ).join('');
+    const counters = [
+      ['weapons-count', 'weapons'], ['armor-count', 'armor'],
+      ['spells-count', 'spells'], ['alchemy-count', 'alchemy'],
+      ['collectibles-count', 'collectibles'], ['artifacts-count', 'artifacts'],
+      ['companions-count', 'companions']
+    ];
+    counters.forEach(([nodeId, key]) => {
+      const node = document.getElementById(nodeId);
+      if (node) node.textContent = records(key).length;
+    });
+    readRoute();
+    render();
+  }).catch((error) => {
+    console.error(error);
+    app.innerHTML = '<div class="empty">Не удалось загрузить базу справочника. Запусти сайт через локальный HTTP-сервер.</div>';
+  });
+})();
