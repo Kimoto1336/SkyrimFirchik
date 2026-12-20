@@ -222,7 +222,7 @@
         const label = item.type || item.school || item.category || 'Справочник';
         const glyph = iconMarkup(iconFor(key, item), label, 'game-glyph item-glyph');
         return '<article class="item" tabindex="0" role="link" data-id="' +
-          esc(item.id) + '"><div class="item-heading"><div class="item-icon">' + glyph +
+          esc(item.id) + '"><div class="item-heading"><div class="item-icon" data-icon="' + iconFor(key, item) + '">' + glyph +
           '</div><div class="item-heading-text"><div class="item-top"><span>' +
           esc(label) + '</span><span>' + esc(item.dlc || 'SKYRIM') +
           '</span></div><h3>' + esc(item.name) + '</h3><div class="original">' +
@@ -323,10 +323,11 @@
       '<div class="notice"><b>Как завербовать:</b> ' + esc(item.recruitment) + '</div>' : '';
     const desc = item.description || item.detail || 'Описание будет дополнено после сверки с игровыми источниками.';
 
-    const detailGlyph = iconMarkup(iconFor(page, item),
+    const detailIconKey = iconFor(page, item);
+    const detailGlyph = iconMarkup(detailIconKey,
       item.type || item.school || item.category || 'Тип предмета', 'game-glyph detail-glyph');
     app.innerHTML = '<a class="back" href="#' + page + '">← Назад в каталог</a>' +
-      '<section class="detail"><div class="detail-heading"><div class="detail-icon">' +
+      '<section class="detail"><div class="detail-heading"><div class="detail-icon" data-icon="' + detailIconKey + '">' +
       detailGlyph + '</div><div class="detail-title"><div class="kicker">КАРТОЧКА СПРАВОЧНИКА</div><h1>' +
       esc(item.name) + '</h1><div class="original">' + esc(item.originalName || '') +
       '</div></div></div><p>' + esc(desc) + '</p><div class="facts">' +
