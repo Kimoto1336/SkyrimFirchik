@@ -186,7 +186,10 @@
       "type": "Одноручные мечи",
       "formId": "00012EB7",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 7,
+      "weight": 9,
+      "value": 25
     },
     {
       "id": "weapon-00013989-steel-sword",
@@ -195,7 +198,10 @@
       "type": "Одноручные мечи",
       "formId": "00013989",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 8,
+      "weight": 10,
+      "value": 45
     },
     {
       "id": "weapon-000139b9-daedric-sword",
@@ -204,7 +210,10 @@
       "type": "Одноручные мечи",
       "formId": "000139B9",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 14,
+      "weight": 16,
+      "value": 1250
     },
     {
       "id": "weapon-0004e4ee-dawnbreaker",
@@ -214,7 +223,10 @@
       "formId": "0004E4EE",
       "note": "Артефакт Меридии.",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 12,
+      "weight": 10,
+      "value": 740
     },
     {
       "id": "weapon-xx00cfb6-zephyr",
@@ -252,7 +264,10 @@
       "type": "Кинжалы",
       "formId": "00013986",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 5,
+      "weight": 2.5,
+      "value": 18
     },
     {
       "id": "weapon-0001398e-orcish-dagger",
@@ -261,7 +276,10 @@
       "type": "Кинжалы",
       "formId": "0001398E",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 6,
+      "weight": 3,
+      "value": 30
     },
     {
       "id": "weapon-00013996-dwarven-dagger",
@@ -270,7 +288,10 @@
       "type": "Кинжалы",
       "formId": "00013996",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 7,
+      "weight": 3.5,
+      "value": 55
     },
     {
       "id": "weapon-0001399e-elven-dagger",
@@ -279,7 +300,10 @@
       "type": "Кинжалы",
       "formId": "0001399E",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 8,
+      "weight": 4,
+      "value": 95
     },
     {
       "id": "weapon-000139a6-glass-dagger",
@@ -297,7 +321,10 @@
       "type": "Кинжалы",
       "formId": "000139AE",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 10,
+      "weight": 5,
+      "value": 290
     },
     {
       "id": "weapon-000139b6-daedric-dagger",
@@ -306,7 +333,10 @@
       "type": "Кинжалы",
       "formId": "000139B6",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 11,
+      "weight": 6,
+      "value": 500
     },
     {
       "id": "weapon-00043e1e-alessandra-s-dagger",
@@ -315,7 +345,10 @@
       "type": "Кинжалы",
       "formId": "00043E1E",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 5,
+      "weight": 1,
+      "value": 10
     },
     {
       "id": "weapon-0009ccdc-blade-of-woe",
@@ -324,7 +357,10 @@
       "type": "Кинжалы",
       "formId": "0009CCDC",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 12,
+      "weight": 7,
+      "value": 880
     },
     {
       "id": "weapon-00079b1d-blade-of-sacrifice",
@@ -333,7 +369,10 @@
       "type": "Кинжалы",
       "formId": "00079B1D",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 10,
+      "weight": 4,
+      "value": 144
     },
     {
       "id": "weapon-000a4dce-bloodthorn",
@@ -342,7 +381,10 @@
       "type": "Кинжалы",
       "formId": "000A4DCE",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 8,
+      "weight": 2.5,
+      "value": 183
     },
     {
       "id": "weapon-000ecd54-borvir-s-dagger",
@@ -351,7 +393,10 @@
       "type": "Кинжалы",
       "formId": "000ECD54",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 8,
+      "weight": 4,
+      "value": 18
     },
     {
       "id": "weapon-0001c1fe-dragon-priest-dagger",
@@ -360,7 +405,10 @@
       "type": "Кинжалы",
       "formId": "0001C1FE",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 6,
+      "weight": 5,
+      "value": 9
     },
     {
       "id": "weapon-000d0758-kahvozein-s-fang",
@@ -405,7 +453,10 @@
       "type": "Кинжалы",
       "formId": "000426C8",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 5,
+      "weight": 2,
+      "value": 5
     },
     {
       "id": "weapon-0009f25d-skyforge-steel-dagger",
@@ -414,7 +465,10 @@
       "type": "Кинжалы",
       "formId": "0009F25D",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 8,
+      "weight": 2.5,
+      "value": 25
     },
     {
       "id": "weapon-000b994e-valdr-s-lucky-dagger",
@@ -423,7 +477,10 @@
       "type": "Кинжалы",
       "formId": "000B994E",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 5,
+      "weight": 2.5,
+      "value": 15
     },
     {
       "id": "weapon-00013991-orcish-sword",
@@ -432,7 +489,10 @@
       "type": "Одноручные мечи",
       "formId": "00013991",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 9,
+      "weight": 11,
+      "value": 75
     },
     {
       "id": "weapon-00013999-dwarven-sword",
@@ -441,7 +501,10 @@
       "type": "Одноручные мечи",
       "formId": "00013999",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 10,
+      "weight": 12,
+      "value": 135
     },
     {
       "id": "weapon-000139a1-elven-sword",
@@ -450,7 +513,10 @@
       "type": "Одноручные мечи",
       "formId": "000139A1",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 11,
+      "weight": 13,
+      "value": 235
     },
     {
       "id": "weapon-000139a9-glass-sword",
@@ -459,7 +525,10 @@
       "type": "Одноручные мечи",
       "formId": "000139A9",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 12,
+      "weight": 14,
+      "value": 820
     },
     {
       "id": "weapon-000139b1-ebony-sword",
@@ -468,7 +537,10 @@
       "type": "Одноручные мечи",
       "formId": "000139B1",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 13,
+      "weight": 15,
+      "value": 720
     },
     {
       "id": "weapon-0002c66f-ancient-nord-sword",
@@ -524,7 +596,10 @@
       "type": "Одноручные мечи",
       "formId": "000F71DD",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 11,
+      "weight": 3,
+      "value": 73
     },
     {
       "id": "weapon-0008ffdf-eduj",
@@ -533,7 +608,10 @@
       "type": "Одноручные мечи",
       "formId": "0008FFDF",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 11,
+      "weight": 9,
+      "value": 300
     },
     {
       "id": "weapon-0002e6d1-falmer-sword",
@@ -542,7 +620,10 @@
       "type": "Одноручные мечи",
       "formId": "0002E6D1",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 10,
+      "weight": 18,
+      "value": 67
     },
     {
       "id": "weapon-000cade9-forsworn-sword",
@@ -580,7 +661,10 @@
       "formIdNote": "XX0067CF",
       "dlc": "Dawnguard",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 8,
+      "weight": 9,
+      "value": 1472
     },
     {
       "id": "weapon-00068976-hjalti-s-sword",
@@ -589,7 +673,10 @@
       "type": "Одноручные мечи",
       "formId": "00068976",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 8,
+      "weight": 12,
+      "value": 13
     },
     {
       "id": "weapon-0005bf14-honed-ancient-nord-sword",
@@ -598,7 +685,10 @@
       "type": "Одноручные мечи",
       "formId": "0005BF14",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 11,
+      "weight": 15,
+      "value": 23
     },
     {
       "id": "weapon-000135b8-imperial-sword",
@@ -607,7 +697,10 @@
       "type": "Одноручные мечи",
       "formId": "000135B8",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 8,
+      "weight": 10,
+      "value": 23
     },
     {
       "id": "weapon-000f6527-nightingale-blade",
@@ -671,7 +764,10 @@
       "type": "Одноручные мечи",
       "formId": "0007A91A",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 11,
+      "weight": 10,
+      "value": 5
     },
     {
       "id": "weapon-0010aa19-silver-sword",
@@ -698,7 +794,10 @@
       "type": "Одноручные мечи",
       "formId": "0006EA8B",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 11,
+      "weight": 10,
+      "value": 40
     },
     {
       "id": "weapon-0001359d-iron-greatsword",
@@ -770,7 +869,10 @@
       "type": "Двуручные мечи",
       "formId": "000139B7",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 24,
+      "weight": 23,
+      "value": 2500
     },
     {
       "id": "weapon-000236a5-ancient-nord-greatsword",
@@ -824,7 +926,10 @@
       "type": "Боевые топоры",
       "formId": "00013790",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 8,
+      "weight": 11,
+      "value": 30
     },
     {
       "id": "weapon-00013983-steel-war-axe",
@@ -833,7 +938,10 @@
       "type": "Боевые топоры",
       "formId": "00013983",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 9,
+      "weight": 12,
+      "value": 55
     },
     {
       "id": "weapon-0001398b-orcish-war-axe",
@@ -842,7 +950,10 @@
       "type": "Боевые топоры",
       "formId": "0001398B",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 10,
+      "weight": 13,
+      "value": 90
     },
     {
       "id": "weapon-00013993-dwarven-war-axe",
@@ -869,7 +980,10 @@
       "type": "Боевые топоры",
       "formId": "000139A3",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 14,
+      "weight": 16,
+      "value": 490
     },
     {
       "id": "weapon-000139ab-ebony-war-axe",
@@ -887,7 +1001,10 @@
       "type": "Боевые топоры",
       "formId": "000139B3",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 15,
+      "weight": 18,
+      "value": 1500
     },
     {
       "id": "weapon-0002c672-ancient-nord-war-axe",
@@ -896,7 +1013,10 @@
       "type": "Боевые топоры",
       "formId": "0002C672",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 9,
+      "weight": 14,
+      "value": 15
     },
     {
       "id": "weapon-000cc829-forsworn-axe",
@@ -905,7 +1025,10 @@
       "type": "Боевые топоры",
       "formId": "000CC829",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 11,
+      "weight": 15,
+      "value": 90
     },
     {
       "id": "weapon-001019d4-notched-pickaxe",
@@ -932,7 +1055,10 @@
       "type": "Боевые топоры",
       "formId": "000AE086",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 5,
+      "weight": 10,
+      "value": 32
     },
     {
       "id": "weapon-000956b5-wuuthrad",
@@ -941,7 +1067,10 @@
       "type": "Боевые топоры",
       "formId": "000956B5",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 25,
+      "weight": 25,
+      "value": 2000
     },
     {
       "id": "weapon-00013980-iron-battleaxe",
@@ -950,7 +1079,10 @@
       "type": "Секиры",
       "formId": "00013980",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 16,
+      "weight": 20,
+      "value": 55
     },
     {
       "id": "weapon-00013984-steel-battleaxe",
@@ -959,7 +1091,10 @@
       "type": "Секиры",
       "formId": "00013984",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 18,
+      "weight": 21,
+      "value": 100
     },
     {
       "id": "weapon-0001398c-orcish-battleaxe",
@@ -1049,7 +1184,10 @@
       "type": "Секиры",
       "formId": "0001C4E6",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 22,
+      "weight": 10,
+      "value": 1183
     },
     {
       "id": "weapon-0005bf19-tsun-s-battle-axe",
@@ -1058,7 +1196,10 @@
       "type": "Секиры",
       "formId": "0005BF19",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 27,
+      "weight": 36,
+      "value": 1000
     },
     {
       "id": "weapon-00013982-iron-mace",
@@ -1067,7 +1208,10 @@
       "type": "Булавы",
       "formId": "00013982",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 9,
+      "weight": 13,
+      "value": 35
     },
     {
       "id": "weapon-00013988-steel-mace",
@@ -1076,7 +1220,10 @@
       "type": "Булавы",
       "formId": "00013988",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 10,
+      "weight": 14,
+      "value": 65
     },
     {
       "id": "weapon-00013990-orcish-mace",
@@ -1085,7 +1232,10 @@
       "type": "Булавы",
       "formId": "00013990",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 11,
+      "weight": 15,
+      "value": 105
     },
     {
       "id": "weapon-00013998-dwarven-mace",
@@ -1094,7 +1244,10 @@
       "type": "Булавы",
       "formId": "00013998",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 12,
+      "weight": 16,
+      "value": 190
     },
     {
       "id": "weapon-000139a0-elven-mace",
@@ -1103,7 +1256,10 @@
       "type": "Булавы",
       "formId": "000139A0",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 13,
+      "weight": 17,
+      "value": 330
     },
     {
       "id": "weapon-000139a8-glass-mace",
@@ -1112,7 +1268,10 @@
       "type": "Булавы",
       "formId": "000139A8",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 14,
+      "weight": 18,
+      "value": 575
     },
     {
       "id": "weapon-000139b0-ebony-mace",
@@ -1121,7 +1280,10 @@
       "type": "Булавы",
       "formId": "000139B0",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 16,
+      "weight": 19,
+      "value": 1000
     },
     {
       "id": "weapon-000139b8-daedric-mace",
@@ -1130,7 +1292,10 @@
       "type": "Булавы",
       "formId": "000139B8",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 16,
+      "weight": 20,
+      "value": 1750
     },
     {
       "id": "weapon-000233e3-mace-of-molag-bal",
@@ -1140,7 +1305,10 @@
       "formId": "000233E3",
       "note": "Даэдрический артефакт.",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 16,
+      "weight": 18,
+      "value": 1257
     },
     {
       "id": "weapon-00013981-iron-warhammer",
@@ -1258,7 +1426,10 @@
       "type": "Луки",
       "formId": "0010E2DD",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 7,
+      "weight": 7,
+      "value": 50
     },
     {
       "id": "weapon-0003b562-long-bow",
@@ -1267,7 +1438,10 @@
       "type": "Луки",
       "formId": "0003B562",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 6,
+      "weight": 5,
+      "value": 30
     },
     {
       "id": "weapon-000302ca-ancient-nord-bow",
@@ -1276,7 +1450,10 @@
       "type": "Луки",
       "formId": "000302CA",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 8,
+      "weight": 12,
+      "value": 15
     },
     {
       "id": "weapon-000cc392-angi-s-bow",
@@ -1294,7 +1471,10 @@
       "type": "Луки",
       "formId": "000139B5",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 19,
+      "weight": 18,
+      "value": 2500
     },
     {
       "id": "weapon-00013995-dwarven-bow",
@@ -1303,7 +1483,10 @@
       "type": "Луки",
       "formId": "00013995",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 12,
+      "weight": 12,
+      "value": 270
     },
     {
       "id": "weapon-000139ad-ebony-bow",
@@ -1312,7 +1495,10 @@
       "type": "Луки",
       "formId": "000139AD",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 17,
+      "weight": 17,
+      "value": 1440
     },
     {
       "id": "weapon-0001399d-elven-bow",
@@ -1321,7 +1507,10 @@
       "type": "Луки",
       "formId": "0001399D",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 13,
+      "weight": 12,
+      "value": 470
     },
     {
       "id": "weapon-00038340-falmer-bow",
@@ -1330,7 +1519,10 @@
       "type": "Луки",
       "formId": "00038340",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 12,
+      "weight": 15,
+      "value": 135
     },
     {
       "id": "weapon-00083167-falmer-supple-bow",
@@ -1357,7 +1549,10 @@
       "type": "Луки",
       "formId": "000CEE9B",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 12,
+      "weight": 11,
+      "value": 145
     },
     {
       "id": "weapon-000c0186-froki-s-bow",
@@ -1366,7 +1561,10 @@
       "type": "Луки",
       "formId": "000C0186",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 6,
+      "weight": 5,
+      "value": 307
     },
     {
       "id": "weapon-000a5df0-gauldur-blackbow",
@@ -1375,7 +1573,10 @@
       "type": "Луки",
       "formId": "000A5DF0",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 14,
+      "weight": 18,
+      "value": 972
     },
     {
       "id": "weapon-000139a5-glass-bow",
@@ -1384,7 +1585,10 @@
       "type": "Луки",
       "formId": "000139A5",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 15,
+      "weight": 14,
+      "value": 820
     },
     {
       "id": "weapon-00013841-imperial-bow",
@@ -1393,16 +1597,10 @@
       "type": "Луки",
       "formId": "00013841",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
-    },
-    {
-      "id": "weapon-000f652c-nightingale-bow",
-      "name": "Лук Соловья",
-      "originalName": "Nightingale Bow",
-      "type": "Луки",
-      "formId": "000F652C",
-      "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 9,
+      "weight": 8,
+      "value": 90
     },
     {
       "id": "weapon-00068c57-nord-hero-bow",
@@ -1411,7 +1609,10 @@
       "type": "Луки",
       "formId": "00068C57",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 11,
+      "weight": 7,
+      "value": 200
     },
     {
       "id": "weapon-0001398d-orcish-bow",
@@ -1420,7 +1621,10 @@
       "type": "Луки",
       "formId": "0001398D",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 10,
+      "weight": 12,
+      "value": 150
     },
     {
       "id": "weapon-0005d179-supple-ancient-nord-bow",
@@ -1449,7 +1653,10 @@
       "formIdNote": "XX0176F1",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 20,
+      "weight": 20,
+      "value": 2725
     },
     {
       "id": "weapon-000f82fc-drainspell-bow",
@@ -1476,7 +1683,10 @@
       "type": "Луки",
       "formId": "000DEED8",
       "description": "Предмет из каталога оружия Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 25,
+      "weight": 9,
+      "value": 5
     },
     {
       "id": "weapon-xx014fcb-dragonbone-dagger",
@@ -1486,7 +1696,10 @@
       "formIdNote": "XX014FCB",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 12,
+      "weight": 6.5,
+      "value": 600
     },
     {
       "id": "weapon-000ae087-bow-of-the-hunt",
@@ -1537,7 +1750,10 @@
       "formId": "00053379",
       "command": "player.additem 00053379 1",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 12,
+      "weight": 14,
+      "value": 727
     },
     {
       "id": "weapon-0006f6ff-honed-falmer-sword",
@@ -1547,7 +1763,10 @@
       "formId": "0006F6FF",
       "command": "player.additem 0006F6FF 1",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 12,
+      "weight": 18,
+      "value": 205
     },
     {
       "id": "weapon-xx014fce-dragonbone-sword",
@@ -1557,7 +1776,10 @@
       "formIdNote": "XX014FCE",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 15,
+      "weight": 19,
+      "value": 1500
     },
     {
       "id": "weapon-000f8313-chillrend-1-10",
@@ -1809,7 +2031,10 @@
       "formId": "000946FC",
       "command": "player.additem 000946FC 1",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 17,
+      "weight": 17,
+      "value": 200
     },
     {
       "id": "weapon-xx014fcc-dragonbone-greatsword",
@@ -1889,7 +2114,10 @@
       "formId": "0008ABFD",
       "command": "player.additem 0008ABFD 1",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 9,
+      "weight": 14,
+      "value": 5
     },
     {
       "id": "weapon-xx00d098-dawnguard-war-axe",
@@ -1899,7 +2127,10 @@
       "formIdNote": "XX00D098",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 11,
+      "weight": 13,
+      "value": 55
     },
     {
       "id": "weapon-xx014fcf-dragonbone-war-axe",
@@ -1919,7 +2150,10 @@
       "formId": "0006A8FD",
       "command": "player.additem 0006A8FD 1",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 8,
+      "weight": 11,
+      "value": 30
     },
     {
       "id": "weapon-0005bf15-honed-draugr-war-axe",
@@ -1929,7 +2163,10 @@
       "formId": "0005BF15",
       "command": "player.additem 0005BF15 1",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 11,
+      "weight": 16,
+      "value": 27
     },
     {
       "id": "weapon-0006f700-honed-falmer-war-axe",
@@ -1939,7 +2176,10 @@
       "formId": "0006F700",
       "command": "player.additem 0006F700 1",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 13,
+      "weight": 21,
+      "value": 245
     },
     {
       "id": "weapon-000e7a31-illusory-war-axe",
@@ -1949,7 +2189,10 @@
       "formId": "000E7A31",
       "command": "player.additem 000E7A31 1",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 1,
+      "weight": 14,
+      "value": 15
     },
     {
       "id": "weapon-000e3c16-pickaxe",
@@ -1999,7 +2242,10 @@
       "formId": "00022265",
       "command": "player.additem 00022265 1",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "damage": 17,
+      "weight": 20,
+      "value": 28
     },
     {
       "id": "bow-of-shadows",
@@ -2953,7 +3199,8 @@
       "weight": 35,
       "value": 275,
       "description": "Классический комплект тяжёлой брони.",
-      "region": "whiterun"
+      "region": "whiterun",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Armor"
     },
     {
       "id": "armor-00013961-ebony-armor",
@@ -2962,7 +3209,10 @@
       "type": "Тяжёлая броня",
       "formId": "00013961",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 43,
+      "weight": 38,
+      "value": 1500
     },
     {
       "id": "armor-00013939-glass-armor",
@@ -2971,7 +3221,10 @@
       "type": "Лёгкая броня",
       "formId": "00013939",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 38,
+      "weight": 7,
+      "value": 900
     },
     {
       "id": "armor-00013911-hide-armor",
@@ -2980,7 +3233,10 @@
       "type": "Лёгкая броня",
       "formId": "00013911",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 20,
+      "weight": 5,
+      "value": 50
     },
     {
       "id": "armor-00013910-hide-boots",
@@ -2989,7 +3245,10 @@
       "type": "Лёгкая броня",
       "formId": "00013910",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 5,
+      "weight": 1,
+      "value": 10
     },
     {
       "id": "armor-00013912-hide-bracers",
@@ -2998,7 +3257,10 @@
       "type": "Лёгкая броня",
       "formId": "00013912",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 5,
+      "weight": 1,
+      "value": 10
     },
     {
       "id": "armor-00013913-hide-helmet",
@@ -3007,7 +3269,10 @@
       "type": "Лёгкая броня",
       "formId": "00013913",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 10,
+      "weight": 2,
+      "value": 25
     },
     {
       "id": "armor-00013914-hide-shield",
@@ -3016,7 +3281,10 @@
       "type": "Лёгкая броня",
       "formId": "00013914",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 15,
+      "weight": 4,
+      "value": 25
     },
     {
       "id": "armor-0003619e-leather-armor",
@@ -3025,7 +3293,10 @@
       "type": "Лёгкая броня",
       "formId": "0003619E",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 26,
+      "weight": 6,
+      "value": 125
     },
     {
       "id": "armor-00013920-leather-boots",
@@ -3034,7 +3305,10 @@
       "type": "Лёгкая броня",
       "formId": "00013920",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 7,
+      "weight": 2,
+      "value": 25
     },
     {
       "id": "armor-00013921-leather-bracers",
@@ -3043,7 +3317,10 @@
       "type": "Лёгкая броня",
       "formId": "00013921",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 7,
+      "weight": 2,
+      "value": 25
     },
     {
       "id": "armor-00013922-leather-helmet",
@@ -3052,7 +3329,10 @@
       "type": "Лёгкая броня",
       "formId": "00013922",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 12,
+      "weight": 2,
+      "value": 60
     },
     {
       "id": "armor-0001b3a2-studded-armor",
@@ -3061,7 +3341,10 @@
       "type": "Лёгкая броня",
       "formId": "0001B3A2",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 23,
+      "weight": 6,
+      "value": 75
     },
     {
       "id": "armor-0001b3a3-scaled-armor",
@@ -3070,7 +3353,10 @@
       "type": "Лёгкая броня",
       "formId": "0001B3A3",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 32,
+      "weight": 6,
+      "value": 350
     },
     {
       "id": "armor-0001b39f-scaled-boots",
@@ -3079,7 +3365,10 @@
       "type": "Лёгкая броня",
       "formId": "0001B39F",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 9,
+      "weight": 2,
+      "value": 70
     },
     {
       "id": "armor-0001b3a0-scaled-bracers",
@@ -3088,7 +3377,10 @@
       "type": "Лёгкая броня",
       "formId": "0001B3A0",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 9,
+      "weight": 2,
+      "value": 70
     },
     {
       "id": "armor-0001b3a1-scaled-helmet",
@@ -3097,7 +3389,10 @@
       "type": "Лёгкая броня",
       "formId": "0001B3A1",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 14,
+      "weight": 2,
+      "value": 175
     },
     {
       "id": "armor-0001b3a4-scaled-horn-armor",
@@ -3106,7 +3401,10 @@
       "type": "Лёгкая броня",
       "formId": "0001B3A4",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 32,
+      "weight": 6,
+      "value": 350
     },
     {
       "id": "armor-000896a3-elven-armor",
@@ -3115,7 +3413,10 @@
       "type": "Лёгкая броня",
       "formId": "000896A3",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 29,
+      "weight": 4,
+      "value": 225
     },
     {
       "id": "armor-0001391a-elven-boots",
@@ -3124,7 +3425,10 @@
       "type": "Лёгкая броня",
       "formId": "0001391A",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 8,
+      "weight": 1,
+      "value": 45
     },
     {
       "id": "armor-0001391c-elven-gauntlets",
@@ -3133,7 +3437,10 @@
       "type": "Лёгкая броня",
       "formId": "0001391C",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 8,
+      "weight": 1,
+      "value": 45
     },
     {
       "id": "armor-0001392a-elven-gilded-armor",
@@ -3142,7 +3449,10 @@
       "type": "Лёгкая броня",
       "formId": "0001392A",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 35,
+      "weight": 4,
+      "value": 550
     },
     {
       "id": "armor-0001391d-elven-helmet",
@@ -3151,7 +3461,10 @@
       "type": "Лёгкая броня",
       "formId": "0001391D",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 13,
+      "weight": 1,
+      "value": 110
     },
     {
       "id": "armor-0001391e-elven-shield",
@@ -3160,7 +3473,10 @@
       "type": "Лёгкая броня",
       "formId": "0001391E",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 21,
+      "weight": 4,
+      "value": 115
     },
     {
       "id": "armor-00013938-glass-boots",
@@ -3169,7 +3485,10 @@
       "type": "Лёгкая броня",
       "formId": "00013938",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 11,
+      "weight": 2,
+      "value": 190
     },
     {
       "id": "armor-0001393a-glass-gauntlets",
@@ -3178,7 +3497,10 @@
       "type": "Лёгкая броня",
       "formId": "0001393A",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 11,
+      "weight": 2,
+      "value": 190
     },
     {
       "id": "armor-0001393b-glass-helmet",
@@ -3187,7 +3509,10 @@
       "type": "Лёгкая броня",
       "formId": "0001393B",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 16,
+      "weight": 2,
+      "value": 450
     },
     {
       "id": "armor-0001393c-glass-shield",
@@ -3196,7 +3521,10 @@
       "type": "Лёгкая броня",
       "formId": "0001393C",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 27,
+      "weight": 6,
+      "value": 450
     },
     {
       "id": "armor-0001393e-dragonscale-armor",
@@ -3205,7 +3533,10 @@
       "type": "Лёгкая броня",
       "formId": "0001393E",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 41,
+      "weight": 10,
+      "value": 1500
     },
     {
       "id": "armor-0001393d-dragonscale-boots",
@@ -3214,7 +3545,10 @@
       "type": "Лёгкая броня",
       "formId": "0001393D",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 12,
+      "weight": 3,
+      "value": 300
     },
     {
       "id": "armor-0001393f-dragonscale-gauntlets",
@@ -3223,7 +3557,10 @@
       "type": "Лёгкая броня",
       "formId": "0001393F",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 12,
+      "weight": 3,
+      "value": 300
     },
     {
       "id": "armor-00013940-dragonscale-helmet",
@@ -3232,7 +3569,10 @@
       "type": "Лёгкая броня",
       "formId": "00013940",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 17,
+      "weight": 4,
+      "value": 750
     },
     {
       "id": "armor-00013941-dragonscale-shield",
@@ -3241,7 +3581,10 @@
       "type": "Лёгкая броня",
       "formId": "00013941",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 29,
+      "weight": 6,
+      "value": 750
     },
     {
       "id": "armor-000d8d50-forsworn-armor",
@@ -3250,7 +3593,10 @@
       "type": "Лёгкая броня",
       "formId": "000D8D50",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 26,
+      "weight": 6,
+      "value": 100
     },
     {
       "id": "armor-000d8d4e-forsworn-boots",
@@ -3259,7 +3605,10 @@
       "type": "Лёгкая броня",
       "formId": "000D8D4E",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 7,
+      "weight": 2,
+      "value": 20
     },
     {
       "id": "armor-000d8d55-forsworn-gauntlets",
@@ -3268,7 +3617,10 @@
       "type": "Лёгкая броня",
       "formId": "000D8D55",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 7,
+      "weight": 2,
+      "value": 20
     },
     {
       "id": "armor-000d8d52-forsworn-headdress",
@@ -3277,7 +3629,10 @@
       "type": "Лёгкая броня",
       "formId": "000D8D52",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 12,
+      "weight": 2,
+      "value": 50
     },
     {
       "id": "armor-0006f393-fur-armor",
@@ -3286,7 +3641,10 @@
       "type": "Лёгкая броня",
       "formId": "0006F393",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 23,
+      "weight": 6,
+      "value": 50
     },
     {
       "id": "armor-000a6d7f-fur-boots",
@@ -3295,7 +3653,10 @@
       "type": "Лёгкая броня",
       "formId": "000A6D7F",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 5,
+      "weight": 2,
+      "value": 5
     },
     {
       "id": "armor-0006f39b-fur-bracers",
@@ -3304,7 +3665,10 @@
       "type": "Лёгкая броня",
       "formId": "0006F39B",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 6,
+      "weight": 1,
+      "value": 10
     },
     {
       "id": "armor-000a6d7d-fur-gauntlets",
@@ -3313,7 +3677,10 @@
       "type": "Лёгкая броня",
       "formId": "000A6D7D",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 5,
+      "weight": 2,
+      "value": 5
     },
     {
       "id": "armor-0006f39e-fur-helmet",
@@ -3322,7 +3689,10 @@
       "type": "Лёгкая броня",
       "formId": "0006F39E",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 11,
+      "weight": 1,
+      "value": 23
     },
     {
       "id": "armor-00013ed9-imperial-light-armor",
@@ -3367,7 +3737,10 @@
       "type": "Лёгкая броня",
       "formId": "00013AB2",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 19,
+      "weight": 4,
+      "value": 40
     },
     {
       "id": "armor-000d3ac3-thieves-guild-armor",
@@ -3421,7 +3794,10 @@
       "type": "Лёгкая броня",
       "formId": "000D3ACB",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 11,
+      "weight": 2,
+      "value": 649
     },
     {
       "id": "armor-000d3acd-guild-master-s-gloves",
@@ -3459,7 +3835,10 @@
       "formId": "000FCC0D",
       "note": "Уровневая версия: ID зависит от уровня получения.",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 10,
+      "weight": 2,
+      "value": 5434
     },
     {
       "id": "armor-000fcc11-nightingale-gloves",
@@ -3469,7 +3848,10 @@
       "formId": "000FCC11",
       "note": "Уровневая версия: ID зависит от уровня получения.",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 10,
+      "weight": 2,
+      "value": 5434
     },
     {
       "id": "armor-000fcc12-nightingale-hood",
@@ -3570,7 +3952,10 @@
       "type": "Тяжёлая броня",
       "formId": "00012E49",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 25,
+      "weight": 30,
+      "value": 125
     },
     {
       "id": "armor-00012e4b-iron-boots",
@@ -3579,7 +3964,10 @@
       "type": "Тяжёлая броня",
       "formId": "00012E4B",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 10,
+      "weight": 6,
+      "value": 25
     },
     {
       "id": "armor-00012e46-iron-gauntlets",
@@ -3588,7 +3976,10 @@
       "type": "Тяжёлая броня",
       "formId": "00012E46",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 10,
+      "weight": 5,
+      "value": 25
     },
     {
       "id": "armor-00012e4d-iron-helmet",
@@ -3606,7 +3997,10 @@
       "type": "Тяжёлая броня",
       "formId": "00012EB6",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 20,
+      "weight": 12,
+      "value": 60
     },
     {
       "id": "armor-00013948-banded-iron-armor",
@@ -3615,7 +4009,10 @@
       "type": "Тяжёлая броня",
       "formId": "00013948",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 28,
+      "weight": 35,
+      "value": 200
     },
     {
       "id": "armor-0001394b-banded-iron-shield",
@@ -3624,7 +4021,10 @@
       "type": "Тяжёлая броня",
       "formId": "0001394B",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 22,
+      "weight": 12,
+      "value": 100
     },
     {
       "id": "armor-00013952-steel-armor",
@@ -3633,7 +4033,10 @@
       "type": "Тяжёлая броня",
       "formId": "00013952",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 31,
+      "weight": 35,
+      "value": 275
     },
     {
       "id": "armor-00013951-steel-cuffed-boots",
@@ -3642,7 +4045,10 @@
       "type": "Тяжёлая броня",
       "formId": "00013951",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 12,
+      "weight": 8,
+      "value": 55
     },
     {
       "id": "armor-00013953-steel-nordic-gauntlets",
@@ -3651,7 +4057,10 @@
       "type": "Тяжёлая броня",
       "formId": "00013953",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 12,
+      "weight": 4,
+      "value": 55
     },
     {
       "id": "armor-00013954-steel-helmet",
@@ -3669,7 +4078,10 @@
       "type": "Тяжёлая броня",
       "formId": "00013955",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 24,
+      "weight": 12,
+      "value": 150
     },
     {
       "id": "armor-0001394d-dwarven-armor",
@@ -3678,7 +4090,10 @@
       "type": "Тяжёлая броня",
       "formId": "0001394D",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 34,
+      "weight": 45,
+      "value": 400
     },
     {
       "id": "armor-0001394c-dwarven-boots",
@@ -3696,7 +4111,10 @@
       "type": "Тяжёлая броня",
       "formId": "0001394E",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 13,
+      "weight": 8,
+      "value": 85
     },
     {
       "id": "armor-0001394f-dwarven-helmet",
@@ -3714,7 +4132,10 @@
       "type": "Тяжёлая броня",
       "formId": "00013950",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 26,
+      "weight": 12,
+      "value": 225
     },
     {
       "id": "armor-00013957-orcish-armor",
@@ -3723,7 +4144,10 @@
       "type": "Тяжёлая броня",
       "formId": "00013957",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 40,
+      "weight": 35,
+      "value": 1000
     },
     {
       "id": "armor-00013956-orcish-boots",
@@ -3732,7 +4156,10 @@
       "type": "Тяжёлая броня",
       "formId": "00013956",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 15,
+      "weight": 7,
+      "value": 200
     },
     {
       "id": "armor-00013958-orcish-gauntlets",
@@ -3759,7 +4186,10 @@
       "type": "Тяжёлая броня",
       "formId": "00013946",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 30,
+      "weight": 14,
+      "value": 500
     },
     {
       "id": "armor-00013960-ebony-boots",
@@ -3777,7 +4207,10 @@
       "type": "Тяжёлая броня",
       "formId": "00013962",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 16,
+      "weight": 7,
+      "value": 275
     },
     {
       "id": "armor-00013963-ebony-helmet",
@@ -3795,7 +4228,10 @@
       "type": "Тяжёлая броня",
       "formId": "00013964",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 32,
+      "weight": 14,
+      "value": 750
     },
     {
       "id": "armor-00052794-ebony-mail",
@@ -3814,7 +4250,10 @@
       "type": "Тяжёлая броня",
       "formId": "0001396B",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 49,
+      "weight": 50,
+      "value": 3200
     },
     {
       "id": "armor-0001396a-daedric-boots",
@@ -3850,7 +4289,10 @@
       "type": "Тяжёлая броня",
       "formId": "0001396E",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 36,
+      "weight": 15,
+      "value": 1600
     },
     {
       "id": "armor-00013966-dragonplate-armor",
@@ -3859,7 +4301,10 @@
       "type": "Тяжёлая броня",
       "formId": "00013966",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 46,
+      "weight": 40,
+      "value": 2125
     },
     {
       "id": "armor-00013965-dragonplate-boots",
@@ -3877,7 +4322,10 @@
       "type": "Тяжёлая броня",
       "formId": "00013967",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 17,
+      "weight": 8,
+      "value": 500
     },
     {
       "id": "armor-00013969-dragonplate-helmet",
@@ -3895,7 +4343,10 @@
       "type": "Тяжёлая броня",
       "formId": "00013968",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 34,
+      "weight": 15,
+      "value": 1050
     },
     {
       "id": "armor-0004b28b-blades-armor",
@@ -3940,7 +4391,10 @@
       "type": "Тяжёлая броня",
       "formId": "0004F912",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 26,
+      "weight": 12,
+      "value": 225
     },
     {
       "id": "armor-000b83cb-falmer-armor",
@@ -3985,7 +4439,10 @@
       "type": "Тяжёлая броня",
       "formId": "0005C06C",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 28,
+      "weight": 15,
+      "value": 10
     },
     {
       "id": "armor-000136d5-imperial-armor",
@@ -4039,7 +4496,10 @@
       "type": "Тяжёлая броня",
       "formId": "0001395C",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 40,
+      "weight": 38,
+      "value": 625
     },
     {
       "id": "armor-0001395b-steel-plate-boots",
@@ -4112,7 +4572,10 @@
       "formId": "00045F96",
       "note": "Щит-артефакт Периайта.",
       "description": "Предмет из каталога экипировки Skyrim.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 38,
+      "weight": 12,
+      "value": 2775
     },
     {
       "id": "armor-000d2846-masque-of-clavicus-vile",
@@ -4252,7 +4715,10 @@
       "formId": "000EAFD3",
       "command": "player.additem 000EAFD3 1",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 7,
+      "weight": 1.5,
+      "value": 1104
     },
     {
       "id": "armor-000eafd2-gauntlets-of-the-old-gods",
@@ -4292,7 +4758,10 @@
       "formIdNote": "XX02AD34",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 13,
+      "weight": 2,
+      "value": 836
     },
     {
       "id": "armor-xx02ad32-blackguard-s-gloves",
@@ -4322,7 +4791,10 @@
       "formIdNote": "XX01CD87",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 30,
+      "weight": 4,
+      "value": 240
     },
     {
       "id": "armor-xx01cd86-chitin-boots",
@@ -4332,7 +4804,10 @@
       "formIdNote": "XX01CD86",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 8.5,
+      "weight": 2,
+      "value": 50
     },
     {
       "id": "armor-xx01cd88-chitin-bracers",
@@ -4342,7 +4817,10 @@
       "formIdNote": "XX01CD88",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 8.5,
+      "weight": 2,
+      "value": 50
     },
     {
       "id": "armor-xx01cd89-chitin-helmet",
@@ -4352,7 +4830,10 @@
       "formIdNote": "XX01CD89",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 13.5,
+      "weight": 1,
+      "value": 125
     },
     {
       "id": "armor-xx026235-chitin-shield",
@@ -4362,7 +4843,10 @@
       "formIdNote": "XX026235",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 24.5,
+      "weight": 8,
+      "value": 215
     },
     {
       "id": "armor-xx00f3fb-dawnguard-armor",
@@ -4432,7 +4916,10 @@
       "formIdNote": "XX02401A",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 11.5,
+      "weight": 2,
+      "value": 2000
     },
     {
       "id": "armor-xx02401c-deathbrand-gauntlets",
@@ -4442,7 +4929,10 @@
       "formIdNote": "XX02401C",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 16.5,
+      "weight": 2,
+      "value": 850
     },
     {
       "id": "armor-xx02401d-deathbrand-helm",
@@ -4562,7 +5052,10 @@
       "formId": "00108543",
       "command": "player.additem 00108543 1",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 11,
+      "weight": 2,
+      "value": 837
     },
     {
       "id": "armor-000108545-linwe-s-gloves",
@@ -4732,7 +5225,10 @@
       "formIdNote": "XX01CDA2",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 39,
+      "weight": 7,
+      "value": 925
     },
     {
       "id": "armor-xx01cd7e-stalhrim-light-boots",
@@ -4742,7 +5238,10 @@
       "formIdNote": "XX01CD7E",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 11.5,
+      "weight": 2,
+      "value": 215
     },
     {
       "id": "armor-xx01cda5-stalhrim-light-bracers",
@@ -4752,7 +5251,10 @@
       "formIdNote": "XX01CDA5",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 11.5,
+      "weight": 2,
+      "value": 215
     },
     {
       "id": "armor-xx01cda3-stalhrim-light-helmet",
@@ -4762,7 +5264,10 @@
       "formIdNote": "XX01CDA3",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 16.5,
+      "weight": 2,
+      "value": 465
     },
     {
       "id": "armor-xx026237-stalhrim-shield",
@@ -4772,7 +5277,10 @@
       "formIdNote": "XX026237",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 29.5,
+      "weight": 10,
+      "value": 600
     },
     {
       "id": "armor-000a6d7b-stormcloak-cuirass",
@@ -4842,7 +5350,10 @@
       "formIdNote": "XX0142C7",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 25,
+      "weight": 5,
+      "value": 175
     },
     {
       "id": "armor-xx00b5de-vampire-boots",
@@ -4852,7 +5363,10 @@
       "formIdNote": "XX00B5DE",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 7,
+      "weight": 2,
+      "value": 25
     },
     {
       "id": "armor-xx01a51f-vampire-gauntlets",
@@ -4862,7 +5376,10 @@
       "formIdNote": "XX01A51F",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 8,
+      "weight": 1.5,
+      "value": 25
     },
     {
       "id": "armor-xx00b5db-vampire-royal-armor",
@@ -4992,7 +5509,10 @@
       "formIdNote": "XX01CD93",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 32,
+      "weight": 34,
+      "value": 290
     },
     {
       "id": "armor-xx01cd92-bonemold-boots",
@@ -5002,7 +5522,10 @@
       "formIdNote": "XX01CD92",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 12,
+      "weight": 7,
+      "value": 60
     },
     {
       "id": "armor-xx01cd94-bonemold-gauntlets",
@@ -5012,7 +5535,10 @@
       "formIdNote": "XX01CD94",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 12,
+      "weight": 3.5,
+      "value": 60
     },
     {
       "id": "armor-xx037564-bonemold-guard-armor",
@@ -5052,7 +5578,10 @@
       "formIdNote": "XX026234",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 21.5,
+      "weight": 8,
+      "value": 95
     },
     {
       "id": "armor-xx01cd8a-chitin-heavy-armor",
@@ -5062,7 +5591,10 @@
       "formIdNote": "XX01CD8A",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 40,
+      "weight": 35,
+      "value": 650
     },
     {
       "id": "armor-xx01cd82-chitin-heavy-boots",
@@ -5072,7 +5604,10 @@
       "formIdNote": "XX01CD82",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 14,
+      "weight": 6,
+      "value": 135
     },
     {
       "id": "armor-xx01cd8b-chitin-heavy-gauntlets",
@@ -5152,7 +5687,10 @@
       "formIdNote": "XX0150B8",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 26,
+      "weight": 10,
+      "value": 240
     },
     {
       "id": "armor-xx03399c-dented-iron-shield",
@@ -5172,7 +5710,10 @@
       "formIdNote": "XX00E8DE",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 34,
+      "weight": 40,
+      "value": 250
     },
     {
       "id": "armor-xx00e8dd-falmer-hardened-boots",
@@ -5192,7 +5733,10 @@
       "formIdNote": "XX00E8DF",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 13,
+      "weight": 7,
+      "value": 60
     },
     {
       "id": "armor-xx00e8e0-falmer-hardened-helm",
@@ -5212,7 +5756,10 @@
       "formIdNote": "XX0023E9",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 43,
+      "weight": 35,
+      "value": 1200
     },
     {
       "id": "armor-xx0023ef-falmer-heavy-boots",
@@ -5302,7 +5849,10 @@
       "formIdNote": "XX03AB26",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 35,
+      "weight": 43,
+      "value": 290
     },
     {
       "id": "armor-xx03ab25-improved-bonemold-boots",
@@ -5322,7 +5872,10 @@
       "formIdNote": "XX03AB22",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 13,
+      "weight": 7,
+      "value": 60
     },
     {
       "id": "armor-xx03ab23-improved-bonemold-helmet",
@@ -5342,7 +5895,10 @@
       "formIdNote": "XX03AB24",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 26,
+      "weight": 11,
+      "value": 95
     },
     {
       "id": "armor-xx01cd97-nordic-carved-armor",
@@ -5352,7 +5908,10 @@
       "formIdNote": "XX01CD97",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 43,
+      "weight": 37,
+      "value": 1600
     },
     {
       "id": "armor-xx01cd96-nordic-carved-boots",
@@ -5372,7 +5931,10 @@
       "formIdNote": "XX01CD98",
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "armor": 15,
+      "weight": 6,
+      "value": 220
     },
     {
       "id": "armor-xx01cd99-nordic-carved-helmet",
