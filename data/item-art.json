@@ -170,13 +170,6 @@
       "sourceUrl": "https://www.gamingexploits.co.uk/post/all-16-daedric-artifacts-in-skyrim-ranked",
       "sourceTitle": "All 16 Daedric Artifacts in Skyrim RANKED"
     },
-    "rueful-axe": {
-      "imageUrl": "https://static.wixstatic.com/media/1bd59d_731964dc9e6447e2844cb29b51e91cdb~mv2.webp",
-      "credit": "Gaming Exploits — Liam A. Bartlett",
-      "sourceName": "Gaming Exploits — Liam A. Bartlett",
-      "sourceUrl": "https://www.gamingexploits.co.uk/post/all-16-daedric-artifacts-in-skyrim-ranked",
-      "sourceTitle": "All 16 Daedric Artifacts in Skyrim RANKED"
-    },
     "sanguine-rose": {
       "imageUrl": "https://static.wixstatic.com/media/1bd59d_b706dd85dd774e1f80be880719595811~mv2.webp",
       "alt": "Игровая карточка посоха Sanguine Rose в Skyrim.",
@@ -232,6 +225,13 @@
       "sourceName": "Einfo Games — Top 15 Daedric Artifacts",
       "sourceUrl": "https://einfogames.com/hub/top-15-daedric-artifacts-scattered-across-skyrim/",
       "sourceTitle": "Top 15 daedric artifacts scattered across Skyrim"
+    },
+    "weapon-0001c4e6-rueful-axe": {
+      "imageUrl": "https://static.wixstatic.com/media/1bd59d_731964dc9e6447e2844cb29b51e91cdb~mv2.webp",
+      "credit": "Gaming Exploits — Liam A. Bartlett",
+      "sourceName": "Gaming Exploits — Liam A. Bartlett",
+      "sourceUrl": "https://www.gamingexploits.co.uk/post/all-16-daedric-artifacts-in-skyrim-ranked",
+      "sourceTitle": "All 16 Daedric Artifacts in Skyrim RANKED"
     }
   }
 }
