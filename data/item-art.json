@@ -721,7 +721,7 @@
       "alt": "Игровой значок ингредиента «Крыло бабочки» из Skyrim.",
       "credit": "UESP",
       "sourceName": "UESP — Butterfly Wing",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Butterfly_Wing",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Blue_Butterfly_Wing",
       "sourceTitle": "Skyrim: Butterfly Wing"
     },
     "ingredient-canis-root": {
@@ -757,7 +757,7 @@
       "alt": "Игровой значок ингредиента «Куриное яйцо» из Skyrim.",
       "credit": "UESP",
       "sourceName": "UESP — Chicken's Egg",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Chicken_s_Egg",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Chicken%27s_Egg",
       "sourceTitle": "Skyrim: Chicken's Egg"
     },
     "ingredient-creep-cluster": {
@@ -811,7 +811,7 @@
       "alt": "Игровой значок ингредиента «Драконий язык» из Skyrim.",
       "credit": "UESP",
       "sourceName": "UESP — Dragon's Tongue",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Dragon_s_Tongue",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Dragons_Tongue",
       "sourceTitle": "Skyrim: Dragon's Tongue"
     },
     "ingredient-dwarven-oil": {
@@ -919,7 +919,7 @@
       "alt": "Игровой значок ингредиента «Палец великана» из Skyrim.",
       "credit": "UESP",
       "sourceName": "UESP — Giant's Toe",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Giant_s_Toe",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Giants_Toe",
       "sourceTitle": "Skyrim: Giant's Toe"
     },
     "ingredient-glow-dust": {
@@ -1126,7 +1126,7 @@
       "alt": "Игровой значок ингредиента «Гниль Намиры» из Skyrim.",
       "credit": "UESP",
       "sourceName": "UESP — Namira's Rot",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Namira_s_Rot",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Namira%27s_Rot",
       "sourceTitle": "Skyrim: Namira's Rot"
     },
     "ingredient-nightshade": {
@@ -1144,7 +1144,7 @@
       "alt": "Игровой значок ингредиента «Корень Нирна» из Skyrim.",
       "credit": "UESP",
       "sourceName": "UESP — Nirnroot",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Nirnroot",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Crimson_Nirnroot",
       "sourceTitle": "Skyrim: Nirnroot"
     },
     "ingredient-nordic-barnacle": {
