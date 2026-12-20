@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "description": "Remote in-game screenshots from official Bethesda news articles. Images are not copied into the repository; each item includes a link to its original source.",
+  "items": {
+    "bow-of-shadows": {
+      "imageUrl": "https://res.cloudinary.com/dewzjk72j/image/authenticated/s--fV1fQHWM--/c_lfill%2Cw_640/f_auto%3Aimage%2Cq_auto/v1/contentful/rporu91m20dc/PqZlSnJqHzUrVjpHurKR1/d3cdb32ddd93f864f9c6b7c4a8490e96/SKY10_Bow_in-body.png",
+      "alt": "Игровой скриншот Skyrim Anniversary Edition: персонаж держит Bow of Shadows у древних камней.",
+      "credit": "Bethesda Game Studios",
+      "sourceName": "Bethesda Game Studios — Bow of Shadows",
+      "sourceUrl": "https://elderscrolls.bethesda.net/en-AU/news/3d96X7h2O32iOztdbs3Y25/skyrim-anniversary-edition-sneak-peek-variety-1",
+      "sourceTitle": "Skyrim Anniversary Edition Sneak Peek: The Contest, Bow of Shadows, Necromantic Grimoire and More"
+    },
+    "cc-goldbrand": {
+      "imageUrl": "https://images.ctfassets.net/rporu91m20dc/3rLJZWxL942vfUy2N0RjKV/11c175c54608b6181944d4dd988e9e17/SKY10_Goldbrand_in-body.png",
+      "alt": "Игровой скриншот Skyrim Anniversary Edition: персонаж держит золотой клинок Goldbrand.",
+      "credit": "Bethesda Game Studios",
+      "sourceName": "Bethesda Game Studios — Goldbrand",
+      "sourceUrl": "https://elderscrolls.bethesda.net/en-ZA/news/skyrim-anniversary-edition-sneak-peek-variety-2",
+      "sourceTitle": "Skyrim Anniversary Edition Sneak Peek: Farming, Goldbrand, Bittercup and More"
+    },
+    "headmans-cleaver-cc": {
+      "imageUrl": "https://images.ctfassets.net/rporu91m20dc/5b7srx8Da2zHapQyKXZnCT/10cc2f4f9e4e55e40af5b567626332cb/SKY10_Headman_in-body.png",
+      "alt": "Игровой скриншот Skyrim Anniversary Edition: воин держит широкий Тесак палача.",
+      "credit": "Bethesda Game Studios",
+      "sourceName": "Bethesda Game Studios — Headman's Cleaver",
+      "sourceUrl": "https://elderscrolls.bethesda.net/en-AU/news/3d96X7h2O32iOztdbs3Y25/skyrim-anniversary-edition-sneak-peek-variety-1",
+      "sourceTitle": "Skyrim Anniversary Edition Sneak Peek: The Contest, Bow of Shadows, Necromantic Grimoire and More"
+    },
+    "chrysamere-cc": {
+      "imageUrl": "https://images.ctfassets.net/rporu91m20dc/lwj8pnh6aOWgsooYqiImY/ada8af2e90aef4a4d1b8fd71efa53d18/Skyrim_CreationClubLaunch_Chrysamere.png",
+      "alt": "Игровой скриншот Skyrim: крупный план рукояти и клинка Крисамира в руках персонажа.",
+      "credit": "Bethesda Game Studios",
+      "sourceName": "Bethesda Game Studios — Chrysamere",
+      "sourceUrl": "https://elderscrolls.bethesda.net/en-NZ/news/skyrim-creation-club-now-live",
+      "sourceTitle": "Skyrim Creation Club Now Live"
+    },
+    "madness-armor-cc": {
+      "imageUrl": "https://images.ctfassets.net/rporu91m20dc/6vsBBLEU6VSyJsIfJmR1Lf/b1405e0b5d9ac03e209006809590d654/CreationClub_Madness_Saints_Seducers.png",
+      "alt": "Игровой скриншот Skyrim: воин в комплекте брони Безумия из Saints & Seducers.",
+      "credit": "Bethesda Game Studios",
+      "sourceName": "Bethesda Game Studios — Saints & Seducers / Madness armor",
+      "sourceUrl": "https://elderscrolls.bethesda.net/en-AU/news/fxoBorhkvKlhvAjkiMBuU/golden-saints-and-dark-seducers-arrive-in-skyrim",
+      "sourceTitle": "Golden Saints & Dark Seducers Arrive in Skyrim!"
+    },
+    "cc-redguard-elite-armaments-set": {
+      "imageUrl": "https://images.ctfassets.net/rporu91m20dc/6UErpo6VR38bOobkHvl3DF/1f984edb8fbd40836ca19f11ecb4f4d6/SKY10_Redguard_in-body.png",
+      "alt": "Игровой скриншот Skyrim Anniversary Edition: трое воинов-редгардов в комплекте лёгкой брони Redguard Elite Armaments.",
+      "credit": "Bethesda Game Studios",
+      "sourceName": "Bethesda Game Studios — Redguard Elite Armaments",
+      "sourceUrl": "https://elderscrolls.bethesda.net/en-ZA/news/skyrim-anniversary-edition-sneak-peek-variety-2",
+      "sourceTitle": "Skyrim Anniversary Edition Sneak Peek: Farming, Goldbrand, Bittercup and More"
+    }
+  }
+}
