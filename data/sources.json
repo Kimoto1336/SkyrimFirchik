@@ -682,11 +682,6 @@
           "purpose": "Оригинальные инвентарные иконки брони и страницы предметов."
         },
         {
-          "name": "Nexus Mods — Moth gro-Bagol screenshot",
-          "url": "https://www.nexusmods.com/skyrimspecialedition/images/151683",
-          "purpose": "Индивидуальный игровой кадр Мота гро-Багола; автор изображения — noobz0r."
-        },
-        {
           "name": "ActiGamer — Pets of Skyrim",
           "url": "https://www.actigamer.pt/noticias/pets-of-skyrim-todos-os-locais-e-como-encontrar-os-animais-de-estimacao/",
           "purpose": "Игровые изображения Хильды, Сладкого рулета, Арахнии и Скрича; тот же материал описывает места нахождения и способы приручения питомцев."
@@ -756,7 +751,7 @@
     },
     {
       "title": "Спутники: места и условия найма",
-      "note": "Списки последователей, наёмников и спутников из DLC с их локациями и требованиями для присоединения.",
+      "note": "Для каждого спутника указаны роль и боевой профиль, место встречи, связанное задание (если оно есть) и точное условие найма. Для питомцев отдельно указаны их полезные функции.",
       "sources": [
         {
           "name": "UESP — Skyrim: Followers",
@@ -787,6 +782,31 @@
           "name": "Gamepressure — Skyrim: Followers",
           "url": "https://www.gamepressure.com/theelderscrollsvskyrim/followers/zf3705",
           "purpose": "Сводный список спутников, их локаций и условий вербовки."
+        },
+        {
+          "name": "ESO-UI — Golldir",
+          "url": "https://wiki.eso-ui.com/index.php/Skyrim:Golldir",
+          "purpose": "Голлдир: задание «Почитание предков», условия выживания и найм после Кургана Хиллгрунда."
+        },
+        {
+          "name": "Bethesda — Pets of Skyrim",
+          "url": "https://creations.bethesda.net/en/skyrim/details/613113b2-b62e-48f7-be22-87d72ab6fba1/Pets_of_Skyrim",
+          "purpose": "Официальное описание пяти питомцев Creation Club и начала задания «Питомцы Скайрима»."
+        },
+        {
+          "name": "Bethesda — Bone Wolf",
+          "url": "https://creations.bethesda.net/de/skyrim/details/5bacb4d3-2cf6-4197-bf95-82228ed50b0c/Bone_Wolf/details",
+          "purpose": "Официальное описание Костяного волка и условий начала задания «Пусть спящие волки лежат»."
+        },
+        {
+          "name": "Bethesda — Nix-Hound",
+          "url": "https://creations.bethesda.net/en/skyrim/details/7ba06034-6e1d-498e-ad57-970742b3f19d/Arenas_of_Skyrim__XB1_",
+          "purpose": "Официальное описание никс-гончей, продажи у Ревуса Сарвани и Гельдиса Садри."
+        },
+        {
+          "name": "Bethesda — Dwarven Armored Mudcrab",
+          "url": "https://mods.bethesda.net/en/skyrim/mod-detail/4329769",
+          "purpose": "Официальное описание двемерского бронированного грязевого краба и покупки у Калсельмо."
         }
       ]
     },
