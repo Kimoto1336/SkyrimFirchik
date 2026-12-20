@@ -192,7 +192,8 @@
       const sourceName = esc(artwork.sourceName || 'Источник');
       const credit = esc(artwork.credit || 'Правообладатель не указан');
       const sourceLink = sourceUrl
-        ? '<a data-art-source href="' + sourceUrl + '" target="_blank" rel="noopener noreferrer">источник ↗</a>'
+        ? '<a data-art-source href="' + sourceUrl + '" target="_blank" rel="noopener noreferrer" title="' +
+          esc(artwork.sourceTitle || 'Открыть первоисточник') + '">' + sourceName + ' ↗</a>'
         : '';
       return '<figure class="' + frameClass + '">' +
         '<img src="' + esc(artwork.imageUrl) + '" alt="' + esc(artwork.alt || item.name) +
@@ -249,7 +250,7 @@
         const label = item.type || item.school || item.category || 'Справочник';
         const visual = itemVisualMarkup(key, item, 'catalog');
         return '<article class="item" tabindex="0" role="link" data-id="' +
-          esc(item.id) + '">' + visual + '<div class="item-heading"><div class="item-heading-text"><div class="item-top"><span>'
+          esc(item.id) + '">' + visual + '<div class="item-heading"><div class="item-heading-text"><div class="item-top"><span>' +
           esc(label) + '</span><span>' + esc(item.dlc || 'SKYRIM') +
           '</span></div><h3>' + esc(item.name) + '</h3><div class="original">' +
           esc(item.originalName || '') + '</div></div></div><p class="desc">' +
@@ -356,7 +357,7 @@
     const detailVisual = itemVisualMarkup(page, item, 'detail');
     app.innerHTML = '<a class="back" href="#' + page + '">← Назад в каталог</a>' +
       '<section class="detail"><div class="detail-heading">' + detailVisual +
-      '<div class="detail-title"><div class="kicker">КАРТОЧКА СПРАВОЧНИКА</div><h1>'
+      '<div class="detail-title"><div class="kicker">КАРТОЧКА СПРАВОЧНИКА</div><h1>' +
       esc(item.name) + '</h1><div class="original">' + esc(item.originalName || '') +
       '</div></div></div><p>' + esc(desc) + '</p><div class="facts">' +
       facts.map((fact) => '<div class="fact"><small>' + esc(fact[0]) +
