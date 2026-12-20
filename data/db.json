@@ -5306,6 +5306,637 @@
       "command": "player.addshout 0002F7BB\nplayer.addshout 0002F7BC\nplayer.addshout 0002F7BD",
       "formIdNote": "0002F7BB · 0002F7BC · 0002F7BD",
       "sourceUrl": "https://skyrimcommands.com/spells"
+    },
+    {
+      "id": "spell-arniel-s-convection",
+      "name": "Конвекция Арниэля",
+      "originalName": "Arniel's Convection",
+      "school": "Разрушение",
+      "level": "Эксперт",
+      "description": "Особое заклинание Арниэля, наносит урон при касании.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0006A104",
+      "command": "player.addspell 0006A104"
+    },
+    {
+      "id": "spell-banish-daedra",
+      "name": "Изгнание даэдра",
+      "originalName": "Banish Daedra",
+      "school": "Колдовство",
+      "level": "Адепт",
+      "description": "Изгоняет призванных даэдра.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0006D22C",
+      "command": "player.addspell 0006D22C"
+    },
+    {
+      "id": "spell-call-to-arms",
+      "name": "Призыв к оружию",
+      "originalName": "Call to Arms",
+      "school": "Иллюзия",
+      "level": "Мастер",
+      "description": "Повышает боевые характеристики союзников.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0007E8DD",
+      "command": "player.addspell 0007E8DD"
+    },
+    {
+      "id": "spell-command-daedra",
+      "name": "Подчинение даэдра",
+      "originalName": "Command Daedra",
+      "school": "Колдовство",
+      "level": "Адепт",
+      "description": "Обращает даэдра подходящего уровня в союзника.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0006F953",
+      "command": "player.addspell 0006F953"
+    },
+    {
+      "id": "spell-conjure-dragon-priest",
+      "name": "Призыв драконьего жреца",
+      "originalName": "Conjure Dragon Priest",
+      "school": "Колдовство",
+      "level": "Особое",
+      "description": "Призывает драконьего жреца.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0010FC16",
+      "command": "player.addspell 0010FC16"
+    },
+    {
+      "id": "spell-conjure-dremora-lord",
+      "name": "Призыв повелителя дремора",
+      "originalName": "Conjure Dremora Lord",
+      "school": "Колдовство",
+      "level": "Эксперт",
+      "description": "Призывает могущественного дремора.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0010DDEC",
+      "command": "player.addspell 0010DDEC"
+    },
+    {
+      "id": "spell-dread-zombie",
+      "name": "Ужасающий зомби",
+      "originalName": "Dread Zombie",
+      "school": "Колдовство",
+      "level": "Эксперт",
+      "description": "Поднимает сильного павшего противника.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "00096D95",
+      "command": "player.addspell 00096D95"
+    },
+    {
+      "id": "spell-ebonyflesh",
+      "name": "Эбонитовая плоть",
+      "originalName": "Ebonyflesh",
+      "school": "Изменение",
+      "level": "Эксперт",
+      "description": "Сильно повышает показатель брони.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0005AD5E",
+      "command": "player.addspell 0005AD5E"
+    },
+    {
+      "id": "spell-equilibrium",
+      "name": "Равновесие",
+      "originalName": "Equilibrium",
+      "school": "Изменение",
+      "level": "Особое",
+      "description": "Преобразует здоровье в магию.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "000DA746",
+      "command": "player.addspell 000DA746"
+    },
+    {
+      "id": "spell-expel-daedra",
+      "name": "Изгнание даэдра",
+      "originalName": "Expel Daedra",
+      "school": "Колдовство",
+      "level": "Эксперт",
+      "description": "Изгоняет могущественных даэдра.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0006F952",
+      "command": "player.addspell 0006F952"
+    },
+    {
+      "id": "spell-flame-thrall",
+      "name": "Огненный раб",
+      "originalName": "Flame Thrall",
+      "school": "Колдовство",
+      "level": "Мастер",
+      "description": "Призывает постоянного огненного атронаха.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0007E5D5",
+      "command": "player.addspell 0007E5D5"
+    },
+    {
+      "id": "spell-flaming-familiar",
+      "name": "Пылающий фамильяр",
+      "originalName": "Flaming Familiar",
+      "school": "Колдовство",
+      "level": "Ученик",
+      "description": "Призывает взрывающегося огненного духа.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0009CE26",
+      "command": "player.addspell 0009CE26"
+    },
+    {
+      "id": "spell-frost-thrall",
+      "name": "Ледяной раб",
+      "originalName": "Frost Thrall",
+      "school": "Колдовство",
+      "level": "Мастер",
+      "description": "Призывает постоянного ледяного атронаха.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0007E5D6",
+      "command": "player.addspell 0007E5D6"
+    },
+    {
+      "id": "spell-fury",
+      "name": "Ярость",
+      "originalName": "Fury",
+      "school": "Иллюзия",
+      "level": "Новичок",
+      "description": "Заставляет слабого противника атаковать ближайших существ.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0004DEEB",
+      "command": "player.addspell 0004DEEB"
+    },
+    {
+      "id": "spell-greater-ward",
+      "name": "Большой оберег",
+      "originalName": "Greater Ward",
+      "school": "Восстановление",
+      "level": "Адепт",
+      "description": "Создаёт мощный магический щит.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "000211F0",
+      "command": "player.addspell 000211F0"
+    },
+    {
+      "id": "spell-guardian-circle",
+      "name": "Круг стража",
+      "originalName": "Guardian Circle",
+      "school": "Восстановление",
+      "level": "Мастер",
+      "description": "Создаёт защитный круг, отпугивающий нежить.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "000E0CCF",
+      "command": "player.addspell 000E0CCF"
+    },
+    {
+      "id": "spell-harmony",
+      "name": "Гармония",
+      "originalName": "Harmony",
+      "school": "Иллюзия",
+      "level": "Мастер",
+      "description": "Успокаивает противников в большом радиусе.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0007E8DB",
+      "command": "player.addspell 0007E8DB"
+    },
+    {
+      "id": "spell-magelight",
+      "name": "Магический свет",
+      "originalName": "Magelight",
+      "school": "Изменение",
+      "level": "Ученик",
+      "description": "Создаёт светящуюся сферу на выбранной поверхности.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "00043323",
+      "command": "player.addspell 00043323"
+    },
+    {
+      "id": "spell-muffle",
+      "name": "Приглушение шагов",
+      "originalName": "Muffle",
+      "school": "Иллюзия",
+      "level": "Ученик",
+      "description": "Заглушает шаги заклинателя.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0008F3EB",
+      "command": "player.addspell 0008F3EB"
+    },
+    {
+      "id": "spell-pacify",
+      "name": "Умиротворение",
+      "originalName": "Pacify",
+      "school": "Иллюзия",
+      "level": "Адепт",
+      "description": "Успокаивает противников подходящего уровня.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0004DEED",
+      "command": "player.addspell 0004DEED"
+    },
+    {
+      "id": "spell-paralyze",
+      "name": "Паралич",
+      "originalName": "Paralyze",
+      "school": "Изменение",
+      "level": "Эксперт",
+      "description": "Парализует цель на короткое время.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0005AD5F",
+      "command": "player.addspell 0005AD5F"
+    },
+    {
+      "id": "spell-raise-zombie",
+      "name": "Поднять зомби",
+      "originalName": "Raise Zombie",
+      "school": "Колдовство",
+      "level": "Новичок",
+      "description": "Поднимает слабого павшего противника.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0007E8E1",
+      "command": "player.addspell 0007E8E1"
+    },
+    {
+      "id": "spell-rally",
+      "name": "Сплочение",
+      "originalName": "Rally",
+      "school": "Иллюзия",
+      "level": "Адепт",
+      "description": "Повышает боевой дух и характеристики союзников.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0004DEEC",
+      "command": "player.addspell 0004DEEC"
+    },
+    {
+      "id": "spell-repel-lesser-undead",
+      "name": "Отпугивание слабой нежити",
+      "originalName": "Repel Lesser Undead",
+      "school": "Восстановление",
+      "level": "Адепт",
+      "description": "Отпугивает слабую нежить.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0004D3F8",
+      "command": "player.addspell 0004D3F8"
+    },
+    {
+      "id": "spell-repel-undead",
+      "name": "Отпугивание нежити",
+      "originalName": "Repel Undead",
+      "school": "Восстановление",
+      "level": "Эксперт",
+      "description": "Отпугивает нежить.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0005DD60",
+      "command": "player.addspell 0005DD60"
+    },
+    {
+      "id": "spell-turn-greater-undead",
+      "name": "Обращение сильной нежити",
+      "originalName": "Turn Greater Undead",
+      "school": "Восстановление",
+      "level": "Эксперт",
+      "description": "Заставляет сильную нежить бежать.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0005DD5E",
+      "command": "player.addspell 0005DD5E"
+    },
+    {
+      "id": "spell-turn-lesser-undead",
+      "name": "Обращение слабой нежити",
+      "originalName": "Turn Lesser Undead",
+      "school": "Восстановление",
+      "level": "Ученик",
+      "description": "Заставляет слабую нежить бежать.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0004B146",
+      "command": "player.addspell 0004B146"
+    },
+    {
+      "id": "spell-turn-undead",
+      "name": "Обращение нежити",
+      "originalName": "Turn Undead",
+      "school": "Восстановление",
+      "level": "Новичок",
+      "description": "Заставляет нежить бежать.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0005DD5D",
+      "command": "player.addspell 0005DD5D"
+    },
+    {
+      "id": "spell-telekinesis",
+      "name": "Телекинез",
+      "originalName": "Telekinesis",
+      "school": "Изменение",
+      "level": "Адепт",
+      "description": "Позволяет перемещать предметы силой мысли.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0001A4CC",
+      "command": "player.addspell 0001A4CC"
+    },
+    {
+      "id": "spell-lightning-bolt",
+      "name": "Молния",
+      "originalName": "Lightning Bolt",
+      "school": "Разрушение",
+      "level": "Ученик",
+      "description": "Метает электрический снаряд.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0002DD29",
+      "command": "player.addspell 0002DD29"
+    },
+    {
+      "id": "spell-lightning-cloak",
+      "name": "Электрический плащ",
+      "originalName": "Lightning Cloak",
+      "school": "Разрушение",
+      "level": "Адепт",
+      "description": "Окружает заклинателя электрической аурой.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0003AEA3",
+      "command": "player.addspell 0003AEA3"
+    },
+    {
+      "id": "spell-lightning-rune",
+      "name": "Руна молнии",
+      "originalName": "Lightning Rune",
+      "school": "Разрушение",
+      "level": "Адепт",
+      "description": "Руна поражает электричеством при приближении врага.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "00067970",
+      "command": "player.addspell 00067970"
+    },
+    {
+      "id": "spell-lightning-storm",
+      "name": "Грозовой шторм",
+      "originalName": "Lightning Storm",
+      "school": "Разрушение",
+      "level": "Мастер",
+      "description": "Направляет непрерывный поток молний.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0007E8E5",
+      "command": "player.addspell 0007E8E5"
+    },
+    {
+      "id": "spell-frost-rune",
+      "name": "Морозная руна",
+      "originalName": "Frost Rune",
+      "school": "Разрушение",
+      "level": "Адепт",
+      "description": "Руна взрывается морозной волной.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0006796F",
+      "command": "player.addspell 0006796F"
+    },
+    {
+      "id": "spell-blizzard",
+      "name": "Метель",
+      "originalName": "Blizzard",
+      "school": "Разрушение",
+      "level": "Мастер",
+      "description": "Создаёт мощную снежную бурю вокруг заклинателя.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0007E8E4",
+      "command": "player.addspell 0007E8E4"
+    },
+    {
+      "id": "spell-wall-of-storms",
+      "name": "Стена молний",
+      "originalName": "Wall of Storms",
+      "school": "Разрушение",
+      "level": "Эксперт",
+      "description": "Создаёт полосу электрического урона.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "00035D81",
+      "command": "player.addspell 00035D81"
+    },
+    {
+      "id": "spell-transmute",
+      "name": "Трансмутация руды",
+      "originalName": "Transmute",
+      "school": "Изменение",
+      "level": "Ученик",
+      "description": "Преобразует железную руду в серебряную, затем в золотую.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "00109111",
+      "command": "player.addspell 00109111"
+    },
+    {
+      "id": "spell-spectral-arrow",
+      "name": "Призрачная стрела",
+      "originalName": "Spectral Arrow",
+      "school": "Колдовство",
+      "level": "Особое",
+      "description": "Выпускает магическую стрелу.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "000AB23D",
+      "command": "player.addspell 000AB23D"
+    },
+    {
+      "id": "spell-summon-arniel-s-shade",
+      "name": "Призыв тени Арниэля",
+      "originalName": "Summon Arniel's Shade",
+      "school": "Колдовство",
+      "level": "Особое",
+      "description": "Призывает призрачного помощника.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0006A153",
+      "command": "player.addspell 0006A153"
+    },
+    {
+      "id": "spell-vampiric-drain",
+      "name": "Вампирское высасывание",
+      "originalName": "Vampiric Drain",
+      "school": "Разрушение",
+      "level": "Особое",
+      "description": "Поглощает здоровье цели; версии зависят от стадии вампиризма.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formId": "0008D5BF",
+      "command": "player.addspell 0008D5BF"
+    },
+    {
+      "id": "spell-heal-undead",
+      "name": "Исцеление нежити",
+      "originalName": "Heal Undead",
+      "school": "Восстановление",
+      "level": "Эксперт",
+      "description": "Лечит нежить; ID зависит от Dawnguard.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formIdNote": "XX00E8D4",
+      "dlc": "Dawnguard / DLC"
+    },
+    {
+      "id": "spell-summon-arvak",
+      "name": "Призыв Арвака",
+      "originalName": "Summon Arvak",
+      "school": "Колдовство",
+      "level": "Особое",
+      "description": "Призывает призрачного коня; ID зависит от Dawnguard.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formIdNote": "XX00C600",
+      "dlc": "Dawnguard / DLC"
+    },
+    {
+      "id": "spell-stendarr-s-aura",
+      "name": "Аура Стендарра",
+      "originalName": "Stendarr's Aura",
+      "school": "Восстановление",
+      "level": "Адепт",
+      "description": "Окружает заклинателя аурой, наносящей урон нежити.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formIdNote": "XX0038B5",
+      "dlc": "Dawnguard / DLC"
+    },
+    {
+      "id": "spell-sun-fire",
+      "name": "Солнечный огонь",
+      "originalName": "Sun Fire",
+      "school": "Восстановление",
+      "level": "Ученик",
+      "description": "Наносит солнечный урон нежити.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formIdNote": "XX003F52",
+      "dlc": "Dawnguard / DLC"
+    },
+    {
+      "id": "spell-vampire-s-bane",
+      "name": "Проклятие вампира",
+      "originalName": "Vampire's Bane",
+      "school": "Восстановление",
+      "level": "Адепт",
+      "description": "Наносит солнечный урон области нежити.",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "formIdNote": "XX0038B6",
+      "dlc": "Dawnguard / DLC"
+    },
+    {
+      "id": "shout-marked-for-death",
+      "name": "Метка смерти",
+      "originalName": "Marked For Death",
+      "school": "Драконий крик",
+      "level": "Три слова",
+      "effect": "Ту'ум",
+      "description": "Ослабляет броню и здоровье противников.",
+      "formIds": [
+        "00060297",
+        "00060298",
+        "00060299"
+      ],
+      "formIdNote": "00060297 · 00060298 · 00060299",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "command": "player.addshout 00060297\nplayer.addshout 00060298\nplayer.addshout 00060299"
+    },
+    {
+      "id": "shout-bend-will",
+      "name": "Подчинение воли",
+      "originalName": "Bend Will",
+      "school": "Драконий крик",
+      "level": "Три слова",
+      "effect": "Ту'ум",
+      "description": "Позволяет подчинять существ и драконов; Dragonborn.",
+      "formIds": [
+        "XX0179D9",
+        "XX0179DA",
+        "XX0179DB"
+      ],
+      "formIdNote": "XX0179D9 · XX0179DA · XX0179DB",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "dlc": "DLC — индекс зависит от порядка загрузки"
+    },
+    {
+      "id": "shout-dragon-aspect",
+      "name": "Облик дракона",
+      "originalName": "Dragon Aspect",
+      "school": "Драконий крик",
+      "level": "Три слова",
+      "effect": "Ту'ум",
+      "description": "Временно усиливает Довакина; Dragonborn.",
+      "formIds": [
+        "XX01DF93",
+        "XX01DF94",
+        "XX01DF95"
+      ],
+      "formIdNote": "XX01DF93 · XX01DF94 · XX01DF95",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "dlc": "DLC — индекс зависит от порядка загрузки"
+    },
+    {
+      "id": "shout-cyclone",
+      "name": "Циклон",
+      "originalName": "Cyclone",
+      "school": "Драконий крик",
+      "level": "Три слова",
+      "effect": "Ту'ум",
+      "description": "Поднимает противников вихрем; Dragonborn.",
+      "formIds": [
+        "XX0200C2",
+        "XX0200C3",
+        "XX0200C4"
+      ],
+      "formIdNote": "XX0200C2 · XX0200C3 · XX0200C4",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "dlc": "DLC — индекс зависит от порядка загрузки"
+    },
+    {
+      "id": "shout-drain-vitality",
+      "name": "Похищение жизненной силы",
+      "originalName": "Drain Vitality",
+      "school": "Драконий крик",
+      "level": "Три слова",
+      "effect": "Ту'ум",
+      "description": "Поглощает здоровье, магию и запас сил; Dawnguard.",
+      "formIds": [
+        "XX008A63",
+        "XX008A64",
+        "XX008A65"
+      ],
+      "formIdNote": "XX008A63 · XX008A64 · XX008A65",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "dlc": "DLC — индекс зависит от порядка загрузки"
+    },
+    {
+      "id": "shout-soul-tear",
+      "name": "Разрыв души",
+      "originalName": "Soul Tear",
+      "school": "Драконий крик",
+      "level": "Три слова",
+      "effect": "Ту'ум",
+      "description": "Наносит урон и может поднять павшего врага; Dawnguard.",
+      "formIds": [
+        "XX007CB7",
+        "XX007CB8",
+        "XX007CB9"
+      ],
+      "formIdNote": "XX007CB7 · XX007CB8 · XX007CB9",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "dlc": "DLC — индекс зависит от порядка загрузки"
+    },
+    {
+      "id": "shout-summon-durnehviir",
+      "name": "Призыв Дурневира",
+      "originalName": "Summon Durnehviir",
+      "school": "Драконий крик",
+      "level": "Три слова",
+      "effect": "Ту'ум",
+      "description": "Призывает дракона из Каирна Душ; Dawnguard.",
+      "formIds": [
+        "XX0030D4",
+        "XX0030D6",
+        "XX0030D7"
+      ],
+      "formIdNote": "XX0030D4 · XX0030D6 · XX0030D7",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "dlc": "DLC — индекс зависит от порядка загрузки"
+    },
+    {
+      "id": "shout-battle-fury",
+      "name": "Боевая ярость",
+      "originalName": "Battle Fury",
+      "school": "Драконий крик",
+      "level": "Три слова",
+      "effect": "Ту'ум",
+      "description": "Ускоряет оружие союзников; Dragonborn.",
+      "formIds": [
+        "XX0200E4",
+        "XX0200E5",
+        "XX0200E6"
+      ],
+      "formIdNote": "XX0200E4 · XX0200E5 · XX0200E6",
+      "sourceUrl": "https://skyrimcommands.com/spells",
+      "dlc": "DLC — индекс зависит от порядка загрузки"
     }
   ],
   "alchemy": [
@@ -5316,15 +5947,21 @@
       "type": "Ингредиент",
       "formId": "00106E1B",
       "effects": [
-        "Weakness to Frost",
-        "Fortify Sneak",
-        "Weakness to Poison",
-        "Fortify Restoration"
+        "Уязвимость к морозу",
+        "Усиление скрытности",
+        "Уязвимость к яду",
+        "Усиление восстановления"
       ],
       "weight": 0.5,
       "value": 15,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Weakness to Frost",
+        "Fortify Sneak",
+        "Weakness to Poison",
+        "Fortify Restoration"
+      ]
     },
     {
       "id": "ingredient-bear-claws",
@@ -5333,15 +5970,21 @@
       "type": "Ингредиент",
       "formId": "0006BC02",
       "effects": [
-        "Restore Stamina",
-        "Fortify Health",
-        "Fortify One-handed",
-        "Damage Magicka Regen"
+        "Восстановление запаса сил",
+        "Усиление здоровья",
+        "Усиление одноручного оружия",
+        "Повреждение регенерации магии"
       ],
       "weight": 0.1,
       "value": 2,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Stamina",
+        "Fortify Health",
+        "Fortify One-handed",
+        "Damage Magicka Regen"
+      ]
     },
     {
       "id": "ingredient-bee",
@@ -5350,15 +5993,21 @@
       "type": "Ингредиент",
       "formId": "000A9195",
       "effects": [
-        "Restore Stamina",
-        "Ravage Stamina",
-        "Regenerate Stamina",
-        "Weakness to Shock"
+        "Восстановление запаса сил",
+        "Ослабление запаса сил",
+        "Регенерация запаса сил",
+        "Уязвимость к электричеству"
       ],
       "weight": 0.1,
       "value": 3,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Stamina",
+        "Ravage Stamina",
+        "Regenerate Stamina",
+        "Weakness to Shock"
+      ]
     },
     {
       "id": "ingredient-beehive-husk",
@@ -5367,15 +6016,21 @@
       "type": "Ингредиент",
       "formId": "000A9191",
       "effects": [
-        "Resist Poison",
-        "Fortify Light Armor",
-        "Fortify Sneak",
-        "Fortify Destruction"
+        "Сопротивление яду",
+        "Усиление лёгкой брони",
+        "Усиление скрытности",
+        "Усиление разрушения"
       ],
       "weight": 1,
       "value": 5,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Resist Poison",
+        "Fortify Light Armor",
+        "Fortify Sneak",
+        "Fortify Destruction"
+      ]
     },
     {
       "id": "ingredient-bleeding-crown",
@@ -5384,15 +6039,21 @@
       "type": "Ингредиент",
       "formId": "0004DA20",
       "effects": [
-        "Weakness to Fire",
-        "Fortify Block",
-        "Weakness to Poison",
-        "Resist Magic"
+        "Уязвимость к огню",
+        "Усиление блока",
+        "Уязвимость к яду",
+        "Сопротивление магии"
       ],
       "weight": 0.3,
       "value": 10,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Weakness to Fire",
+        "Fortify Block",
+        "Weakness to Poison",
+        "Resist Magic"
+      ]
     },
     {
       "id": "ingredient-blisterwort",
@@ -5401,15 +6062,21 @@
       "type": "Ингредиент",
       "formId": "0004DA25",
       "effects": [
-        "Damage Stamina",
-        "Frenzy",
-        "Restore Health",
-        "Fortify Smithing"
+        "Повреждение запаса сил",
+        "Бешенство",
+        "Восстановление здоровья",
+        "Усиление кузнечного дела"
       ],
       "weight": 0.2,
       "value": 12,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Stamina",
+        "Frenzy",
+        "Restore Health",
+        "Fortify Smithing"
+      ]
     },
     {
       "id": "ingredient-blue-butterfly-wing",
@@ -5418,15 +6085,21 @@
       "type": "Ингредиент",
       "formId": "000727DE",
       "effects": [
-        "Damage Stamina",
-        "Fortify Conjuration",
-        "Damage Magicka Regen",
-        "Fortify Enchanting"
+        "Повреждение запаса сил",
+        "Усиление колдовства",
+        "Повреждение регенерации магии",
+        "Усиление зачарования"
       ],
       "weight": 0.1,
       "value": 2,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Stamina",
+        "Fortify Conjuration",
+        "Damage Magicka Regen",
+        "Fortify Enchanting"
+      ]
     },
     {
       "id": "ingredient-blue-dartwing",
@@ -5435,15 +6108,21 @@
       "type": "Ингредиент",
       "formId": "000E4F0C",
       "effects": [
-        "Resist Shock",
-        "Fortify Pickpocket",
-        "Restore Health",
-        "Fear"
+        "Сопротивление электричеству",
+        "Усиление карманных краж",
+        "Восстановление здоровья",
+        "Страх"
       ],
       "weight": 0.1,
       "value": 1,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Resist Shock",
+        "Fortify Pickpocket",
+        "Restore Health",
+        "Fear"
+      ]
     },
     {
       "id": "ingredient-blue-mountain-flower",
@@ -5452,15 +6131,21 @@
       "type": "Ингредиент",
       "formId": "00077E1C",
       "effects": [
-        "Restore Health",
-        "Fortify Conjuration",
-        "Fortify Health",
-        "Damage Magicka Regen"
+        "Восстановление здоровья",
+        "Усиление колдовства",
+        "Усиление здоровья",
+        "Повреждение регенерации магии"
       ],
       "weight": 0.1,
       "value": 2,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Health",
+        "Fortify Conjuration",
+        "Fortify Health",
+        "Damage Magicka Regen"
+      ]
     },
     {
       "id": "ingredient-bone-meal",
@@ -5469,15 +6154,21 @@
       "type": "Ингредиент",
       "formId": "00034CDD",
       "effects": [
-        "Damage Stamina",
-        "Resist Fire",
-        "Fortify Conjuration",
-        "Ravage Stamina"
+        "Повреждение запаса сил",
+        "Сопротивление огню",
+        "Усиление колдовства",
+        "Ослабление запаса сил"
       ],
       "weight": 0.5,
       "value": 5,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Stamina",
+        "Resist Fire",
+        "Fortify Conjuration",
+        "Ravage Stamina"
+      ]
     },
     {
       "id": "ingredient-briar-heart",
@@ -5486,15 +6177,21 @@
       "type": "Ингредиент",
       "formId": "0003AD61",
       "effects": [
-        "Restore Magicka",
-        "Fortify Block",
-        "Paralysis",
-        "Fortify Magicka"
+        "Восстановление магии",
+        "Усиление блока",
+        "Паралич",
+        "Усиление магии"
       ],
       "weight": 0.5,
       "value": 20,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Magicka",
+        "Fortify Block",
+        "Paralysis",
+        "Fortify Magicka"
+      ]
     },
     {
       "id": "ingredient-butterfly-wing",
@@ -5503,15 +6200,21 @@
       "type": "Ингредиент",
       "formId": "000727E0",
       "effects": [
-        "Restore Health",
-        "Fortify Barter",
-        "Lingering Damage Stamina",
-        "Damage Magicka"
+        "Восстановление здоровья",
+        "Усиление торговли",
+        "Продолжительный урон запасу сил",
+        "Повреждение магии"
       ],
       "weight": 0.1,
       "value": 3,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Health",
+        "Fortify Barter",
+        "Lingering Damage Stamina",
+        "Damage Magicka"
+      ]
     },
     {
       "id": "ingredient-canis-root",
@@ -5520,15 +6223,21 @@
       "type": "Ингредиент",
       "formId": "0006ABCB",
       "effects": [
-        "Damage Stamina",
-        "Fortify One-handed",
-        "Fortify Marksman",
-        "Paralysis"
+        "Повреждение запаса сил",
+        "Усиление одноручного оружия",
+        "Усиление стрельбы",
+        "Паралич"
       ],
       "weight": 0.1,
       "value": 5,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Stamina",
+        "Fortify One-handed",
+        "Fortify Marksman",
+        "Paralysis"
+      ]
     },
     {
       "id": "ingredient-charred-skeever-hide",
@@ -5537,15 +6246,21 @@
       "type": "Ингредиент",
       "formId": "00052695",
       "effects": [
-        "Restore Stamina",
-        "Cure Disease",
-        "Resist Poison",
-        "Restore Health"
+        "Восстановление запаса сил",
+        "Излечение болезней",
+        "Сопротивление яду",
+        "Восстановление здоровья"
       ],
       "weight": 0.5,
       "value": 1,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Stamina",
+        "Cure Disease",
+        "Resist Poison",
+        "Restore Health"
+      ]
     },
     {
       "id": "ingredient-chaurus-eggs",
@@ -5554,15 +6269,21 @@
       "type": "Ингредиент",
       "formId": "0003AD56",
       "effects": [
-        "Weakness to Poison",
-        "Fortify Stamina",
-        "Damage Magicka",
-        "Invisibility"
+        "Уязвимость к яду",
+        "Усиление запаса сил",
+        "Повреждение магии",
+        "Невидимость"
       ],
       "weight": 0.2,
       "value": 10,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Weakness to Poison",
+        "Fortify Stamina",
+        "Damage Magicka",
+        "Invisibility"
+      ]
     },
     {
       "id": "ingredient-chicken-s-egg",
@@ -5571,15 +6292,21 @@
       "type": "Ингредиент",
       "formId": "00023D77",
       "effects": [
-        "Resist Magic",
-        "Damage Magicka Regen",
-        "Waterbreathing",
-        "Lingering Damage Stamina"
+        "Сопротивление магии",
+        "Повреждение регенерации магии",
+        "Водное дыхание",
+        "Продолжительный урон запасу сил"
       ],
       "weight": 0.5,
       "value": 2,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Resist Magic",
+        "Damage Magicka Regen",
+        "Waterbreathing",
+        "Lingering Damage Stamina"
+      ]
     },
     {
       "id": "ingredient-creep-cluster",
@@ -5588,15 +6315,21 @@
       "type": "Ингредиент",
       "formId": "000B2183",
       "effects": [
-        "Restore Magicka",
-        "Damage Stamina Regen",
-        "Fortify Carry Weight",
-        "Weakness to Magic"
+        "Восстановление магии",
+        "Повреждение регенерации запаса сил",
+        "Увеличение переносимого веса",
+        "Уязвимость к магии"
       ],
       "weight": 0.2,
       "value": 1,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Magicka",
+        "Damage Stamina Regen",
+        "Fortify Carry Weight",
+        "Weakness to Magic"
+      ]
     },
     {
       "id": "ingredient-crimson-nirnroot",
@@ -5605,15 +6338,21 @@
       "type": "Ингредиент",
       "formId": "000B701A",
       "effects": [
-        "Damage Health",
-        "Damage Stamina",
-        "Invisibility",
-        "Resist Magic"
+        "Повреждение здоровья",
+        "Повреждение запаса сил",
+        "Невидимость",
+        "Сопротивление магии"
       ],
       "weight": 0.2,
       "value": 10,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Health",
+        "Damage Stamina",
+        "Invisibility",
+        "Resist Magic"
+      ]
     },
     {
       "id": "ingredient-cyrodilic-spadetail",
@@ -5622,15 +6361,21 @@
       "type": "Ингредиент",
       "formId": "00106E19",
       "effects": [
-        "Damage Stamina",
-        "Fortify Restoration",
-        "Fear",
-        "Ravage Health"
+        "Повреждение запаса сил",
+        "Усиление восстановления",
+        "Страх",
+        "Ослабление здоровья"
       ],
       "weight": 0.25,
       "value": 15,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Stamina",
+        "Fortify Restoration",
+        "Fear",
+        "Ravage Health"
+      ]
     },
     {
       "id": "ingredient-daedra-heart",
@@ -5639,15 +6384,21 @@
       "type": "Ингредиент",
       "formId": "0003AD5B",
       "effects": [
-        "Restore Health",
-        "Damage Stamina Regen",
-        "Damage Magicka",
-        "Fear"
+        "Восстановление здоровья",
+        "Повреждение регенерации запаса сил",
+        "Повреждение магии",
+        "Страх"
       ],
       "weight": 0.5,
       "value": 250,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Health",
+        "Damage Stamina Regen",
+        "Damage Magicka",
+        "Fear"
+      ]
     },
     {
       "id": "ingredient-deathbell",
@@ -5656,15 +6407,21 @@
       "type": "Ингредиент",
       "formId": "000516C8",
       "effects": [
-        "Damage Health",
-        "Ravage Stamina",
-        "Slow",
-        "Weakness to Poison"
+        "Повреждение здоровья",
+        "Ослабление запаса сил",
+        "Замедление",
+        "Уязвимость к яду"
       ],
       "weight": 0.1,
       "value": 4,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Health",
+        "Ravage Stamina",
+        "Slow",
+        "Weakness to Poison"
+      ]
     },
     {
       "id": "ingredient-dragon-s-tongue",
@@ -5673,15 +6430,21 @@
       "type": "Ингредиент",
       "formId": "000889A2",
       "effects": [
-        "Resist Fire",
-        "Fortify Barter",
-        "Fortify Illusion",
-        "Fortify Two-handed"
+        "Сопротивление огню",
+        "Усиление торговли",
+        "Усиление иллюзии",
+        "Усиление двуручного оружия"
       ],
       "weight": 0.1,
       "value": 5,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Resist Fire",
+        "Fortify Barter",
+        "Fortify Illusion",
+        "Fortify Two-handed"
+      ]
     },
     {
       "id": "ingredient-dwarven-oil",
@@ -5690,15 +6453,21 @@
       "type": "Ингредиент",
       "formId": "000F11C0",
       "effects": [
-        "Weakness to Magic",
-        "Fortify Illusion",
-        "Regenerate Magicka",
-        "Restore Magicka"
+        "Уязвимость к магии",
+        "Усиление иллюзии",
+        "Регенерация магии",
+        "Восстановление магии"
       ],
       "weight": 0.25,
       "value": 15,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Weakness to Magic",
+        "Fortify Illusion",
+        "Regenerate Magicka",
+        "Restore Magicka"
+      ]
     },
     {
       "id": "ingredient-ectoplasm",
@@ -5707,15 +6476,21 @@
       "type": "Ингредиент",
       "formId": "0003AD63",
       "effects": [
-        "Restore Magicka",
-        "Fortify Destruction",
-        "Fortify Magicka",
-        "Damage Health"
+        "Восстановление магии",
+        "Усиление разрушения",
+        "Усиление магии",
+        "Повреждение здоровья"
       ],
       "weight": 0.1,
       "value": 25,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Magicka",
+        "Fortify Destruction",
+        "Fortify Magicka",
+        "Damage Health"
+      ]
     },
     {
       "id": "ingredient-elves-ear",
@@ -5724,15 +6499,21 @@
       "type": "Ингредиент",
       "formId": "00034D31",
       "effects": [
-        "Restore Magicka",
-        "Fortify Marksman",
-        "Weakness to Frost",
-        "Resist Fire"
+        "Восстановление магии",
+        "Усиление стрельбы",
+        "Уязвимость к морозу",
+        "Сопротивление огню"
       ],
       "weight": 0.1,
       "value": 10,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Magicka",
+        "Fortify Marksman",
+        "Weakness to Frost",
+        "Resist Fire"
+      ]
     },
     {
       "id": "ingredient-eye-of-sabre-cat",
@@ -5741,15 +6522,21 @@
       "type": "Ингредиент",
       "formId": "0006BC07",
       "effects": [
-        "Restore Stamina",
-        "Ravage Health",
-        "Damage Magicka",
-        "Restore Health"
+        "Восстановление запаса сил",
+        "Ослабление здоровья",
+        "Повреждение магии",
+        "Восстановление здоровья"
       ],
       "weight": 0.1,
       "value": 2,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Stamina",
+        "Ravage Health",
+        "Damage Magicka",
+        "Restore Health"
+      ]
     },
     {
       "id": "ingredient-falmer-ear",
@@ -5758,15 +6545,21 @@
       "type": "Ингредиент",
       "formId": "0003AD5D",
       "effects": [
-        "Damage Health",
-        "Frenzy",
-        "Resist Poison",
-        "Fortify Lockpicking"
+        "Повреждение здоровья",
+        "Бешенство",
+        "Сопротивление яду",
+        "Усиление взлома"
       ],
       "weight": 0.2,
       "value": 10,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Health",
+        "Frenzy",
+        "Resist Poison",
+        "Fortify Lockpicking"
+      ]
     },
     {
       "id": "ingredient-fire-salts",
@@ -5775,15 +6568,21 @@
       "type": "Ингредиент",
       "formId": "0003AD5E",
       "effects": [
-        "Weakness to Frost",
-        "Resist Fire",
-        "Restore Magicka",
-        "Regenerate Magicka"
+        "Уязвимость к морозу",
+        "Сопротивление огню",
+        "Восстановление магии",
+        "Регенерация магии"
       ],
       "weight": 0.25,
       "value": 50,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Weakness to Frost",
+        "Resist Fire",
+        "Restore Magicka",
+        "Regenerate Magicka"
+      ]
     },
     {
       "id": "ingredient-fly-amanita",
@@ -5792,15 +6591,21 @@
       "type": "Ингредиент",
       "formId": "0004DA00",
       "effects": [
-        "Resist Fire",
-        "Fortify Two-handed",
-        "Frenzy",
-        "Regenerate Stamina"
+        "Сопротивление огню",
+        "Усиление двуручного оружия",
+        "Бешенство",
+        "Регенерация запаса сил"
       ],
       "weight": 0.1,
       "value": 2,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Resist Fire",
+        "Fortify Two-handed",
+        "Frenzy",
+        "Regenerate Stamina"
+      ]
     },
     {
       "id": "ingredient-frost-mirriam",
@@ -5809,15 +6614,21 @@
       "type": "Ингредиент",
       "formId": "00034D32",
       "effects": [
-        "Resist Frost",
-        "Fortify Sneak",
-        "Ravage Magicka",
-        "Damage Stamina Regen"
+        "Сопротивление морозу",
+        "Усиление скрытности",
+        "Ослабление магии",
+        "Повреждение регенерации запаса сил"
       ],
       "weight": 0.1,
       "value": 1,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Resist Frost",
+        "Fortify Sneak",
+        "Ravage Magicka",
+        "Damage Stamina Regen"
+      ]
     },
     {
       "id": "ingredient-frost-salts",
@@ -5826,15 +6637,21 @@
       "type": "Ингредиент",
       "formId": "0003AD5F",
       "effects": [
-        "Weakness to Fire",
-        "Resist Frost",
-        "Restore Magicka",
-        "Fortify Conjuration"
+        "Уязвимость к огню",
+        "Сопротивление морозу",
+        "Восстановление магии",
+        "Усиление колдовства"
       ],
       "weight": 0.25,
       "value": 100,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Weakness to Fire",
+        "Resist Frost",
+        "Restore Magicka",
+        "Fortify Conjuration"
+      ]
     },
     {
       "id": "ingredient-garlic",
@@ -5843,15 +6660,21 @@
       "type": "Ингредиент",
       "formId": "00034D22",
       "effects": [
-        "Resist Poison",
-        "Fortify Stamina",
-        "Regenerate Magicka",
-        "Regenerate Health"
+        "Сопротивление яду",
+        "Усиление запаса сил",
+        "Регенерация магии",
+        "Регенерация здоровья"
       ],
       "weight": 0.25,
       "value": 1,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Resist Poison",
+        "Fortify Stamina",
+        "Regenerate Magicka",
+        "Regenerate Health"
+      ]
     },
     {
       "id": "ingredient-giant-lichen",
@@ -5860,15 +6683,21 @@
       "type": "Ингредиент",
       "formId": "0007E8C1",
       "effects": [
-        "Weakness to Shock",
-        "Ravage Health",
-        "Weakness to Poison",
-        "Restore Magicka"
+        "Уязвимость к электричеству",
+        "Ослабление здоровья",
+        "Уязвимость к яду",
+        "Восстановление магии"
       ],
       "weight": 0.25,
       "value": 5,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Weakness to Shock",
+        "Ravage Health",
+        "Weakness to Poison",
+        "Restore Magicka"
+      ]
     },
     {
       "id": "ingredient-giant-s-toe",
@@ -5877,15 +6706,21 @@
       "type": "Ингредиент",
       "formId": "0003AD64",
       "effects": [
-        "Damage Stamina",
-        "Fortify Health",
-        "Fortify Carry Weight",
-        "Damage Stamina Regen"
+        "Повреждение запаса сил",
+        "Усиление здоровья",
+        "Увеличение переносимого веса",
+        "Повреждение регенерации запаса сил"
       ],
       "weight": 1,
       "value": 20,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Stamina",
+        "Fortify Health",
+        "Fortify Carry Weight",
+        "Damage Stamina Regen"
+      ]
     },
     {
       "id": "ingredient-glow-dust",
@@ -5894,15 +6729,21 @@
       "type": "Ингредиент",
       "formId": "0003AD73",
       "effects": [
-        "Damage Magicka",
-        "Damage Magicka Regen",
-        "Fortify Destruction",
-        "Resist Shock"
+        "Повреждение магии",
+        "Повреждение регенерации магии",
+        "Усиление разрушения",
+        "Сопротивление электричеству"
       ],
       "weight": 0.5,
       "value": 20,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Magicka",
+        "Damage Magicka Regen",
+        "Fortify Destruction",
+        "Resist Shock"
+      ]
     },
     {
       "id": "ingredient-glowing-mushroom",
@@ -5911,15 +6752,21 @@
       "type": "Ингредиент",
       "formId": "0007EE01",
       "effects": [
-        "Resist Shock",
-        "Fortify Destruction",
-        "Fortify Smithing",
-        "Fortify Health"
+        "Сопротивление электричеству",
+        "Усиление разрушения",
+        "Усиление кузнечного дела",
+        "Усиление здоровья"
       ],
       "weight": 0.2,
       "value": 5,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Resist Shock",
+        "Fortify Destruction",
+        "Fortify Smithing",
+        "Fortify Health"
+      ]
     },
     {
       "id": "ingredient-grass-pod",
@@ -5928,15 +6775,21 @@
       "type": "Ингредиент",
       "formId": "00083E64",
       "effects": [
-        "Resist Poison",
-        "Ravage Magicka",
+        "Сопротивление яду",
+        "Ослабление магии",
         "Fortify Alteration",
-        "Restore Magicka"
+        "Восстановление магии"
       ],
       "weight": 0.1,
       "value": 1,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Resist Poison",
+        "Ravage Magicka",
+        "Fortify Alteration",
+        "Restore Magicka"
+      ]
     },
     {
       "id": "ingredient-hagraven-claw",
@@ -5945,15 +6798,21 @@
       "type": "Ингредиент",
       "formId": "0006B689",
       "effects": [
-        "Resist Magic",
+        "Сопротивление магии",
         "Lingering Damage Magicka",
-        "Fortify Enchanting",
-        "Fortify Barter"
+        "Усиление зачарования",
+        "Усиление торговли"
       ],
       "weight": 0.25,
       "value": 20,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Resist Magic",
+        "Lingering Damage Magicka",
+        "Fortify Enchanting",
+        "Fortify Barter"
+      ]
     },
     {
       "id": "ingredient-hagraven-feathers",
@@ -5962,15 +6821,21 @@
       "type": "Ингредиент",
       "formId": "0003AD66",
       "effects": [
-        "Damage Magicka",
-        "Fortify Conjuration",
-        "Frenzy",
-        "Weakness to Shock"
+        "Повреждение магии",
+        "Усиление колдовства",
+        "Бешенство",
+        "Уязвимость к электричеству"
       ],
       "weight": 0.1,
       "value": 20,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Magicka",
+        "Fortify Conjuration",
+        "Frenzy",
+        "Weakness to Shock"
+      ]
     },
     {
       "id": "ingredient-hanging-moss",
@@ -5979,15 +6844,21 @@
       "type": "Ингредиент",
       "formId": "00057F91",
       "effects": [
-        "Damage Magicka",
-        "Fortify Health",
-        "Damage Magicka Regen",
-        "Fortify One-handed"
+        "Повреждение магии",
+        "Усиление здоровья",
+        "Повреждение регенерации магии",
+        "Усиление одноручного оружия"
       ],
       "weight": 0.25,
       "value": 1,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Magicka",
+        "Fortify Health",
+        "Damage Magicka Regen",
+        "Fortify One-handed"
+      ]
     },
     {
       "id": "ingredient-hawk-beak",
@@ -5996,15 +6867,21 @@
       "type": "Ингредиент",
       "formId": "000E7EBC",
       "effects": [
-        "Restore Stamina",
-        "Resist Frost",
-        "Fortify Carry Weight",
-        "Resist Shock"
+        "Восстановление запаса сил",
+        "Сопротивление морозу",
+        "Увеличение переносимого веса",
+        "Сопротивление электричеству"
       ],
       "weight": 0.25,
       "value": 15,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Stamina",
+        "Resist Frost",
+        "Fortify Carry Weight",
+        "Resist Shock"
+      ]
     },
     {
       "id": "ingredient-hawk-feathers",
@@ -6013,15 +6890,21 @@
       "type": "Ингредиент",
       "formId": "000E7ED0",
       "effects": [
-        "Cure Disease",
-        "Fortify Light Armor",
-        "Fortify One-handed",
-        "Fortify Sneak"
+        "Излечение болезней",
+        "Усиление лёгкой брони",
+        "Усиление одноручного оружия",
+        "Усиление скрытности"
       ],
       "weight": 0.1,
       "value": 15,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Cure Disease",
+        "Fortify Light Armor",
+        "Fortify One-handed",
+        "Fortify Sneak"
+      ]
     },
     {
       "id": "ingredient-histcarp",
@@ -6030,15 +6913,21 @@
       "type": "Ингредиент",
       "formId": "00106E18",
       "effects": [
-        "Restore Stamina",
-        "Fortify Magicka",
-        "Damage Stamina Regen",
-        "Waterbreathing"
+        "Восстановление запаса сил",
+        "Усиление магии",
+        "Повреждение регенерации запаса сил",
+        "Водное дыхание"
       ],
       "weight": 0.25,
       "value": 6,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Stamina",
+        "Fortify Magicka",
+        "Damage Stamina Regen",
+        "Waterbreathing"
+      ]
     },
     {
       "id": "ingredient-honeycomb",
@@ -6047,15 +6936,21 @@
       "type": "Ингредиент",
       "formId": "000B08C5",
       "effects": [
-        "Restore Stamina",
-        "Fortify Block",
-        "Fortify Light Armor",
-        "Ravage Stamina"
+        "Восстановление запаса сил",
+        "Усиление блока",
+        "Усиление лёгкой брони",
+        "Ослабление запаса сил"
       ],
       "weight": 1,
       "value": 5,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Stamina",
+        "Fortify Block",
+        "Fortify Light Armor",
+        "Ravage Stamina"
+      ]
     },
     {
       "id": "ingredient-human-flesh",
@@ -6064,15 +6959,21 @@
       "type": "Ингредиент",
       "formId": "001016B3",
       "effects": [
-        "Damage Health",
-        "Paralysis",
-        "Restore Magicka",
-        "Fortify Sneak"
+        "Повреждение здоровья",
+        "Паралич",
+        "Восстановление магии",
+        "Усиление скрытности"
       ],
       "weight": 0.25,
       "value": 1,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Health",
+        "Paralysis",
+        "Restore Magicka",
+        "Fortify Sneak"
+      ]
     },
     {
       "id": "ingredient-human-heart",
@@ -6081,15 +6982,21 @@
       "type": "Ингредиент",
       "formId": "000B18CD",
       "effects": [
-        "Damage Health",
-        "Damage Magicka",
-        "Damage Magicka Regen",
-        "Frenzy"
+        "Повреждение здоровья",
+        "Повреждение магии",
+        "Повреждение регенерации магии",
+        "Бешенство"
       ],
       "weight": 1,
       "value": 0,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Health",
+        "Damage Magicka",
+        "Damage Magicka Regen",
+        "Frenzy"
+      ]
     },
     {
       "id": "ingredient-ice-wraith-teeth",
@@ -6098,15 +7005,21 @@
       "type": "Ингредиент",
       "formId": "0003AD6A",
       "effects": [
-        "Weakness to Frost",
+        "Уязвимость к морозу",
         "Fortify Heavy Armor",
-        "Invisibility",
-        "Weakness to Fire"
+        "Невидимость",
+        "Уязвимость к огню"
       ],
       "weight": 0.25,
       "value": 30,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Weakness to Frost",
+        "Fortify Heavy Armor",
+        "Invisibility",
+        "Weakness to Fire"
+      ]
     },
     {
       "id": "ingredient-imp-stool",
@@ -6115,15 +7028,21 @@
       "type": "Ингредиент",
       "formId": "0004DA23",
       "effects": [
-        "Damage Health",
-        "Lingering Damage Health",
-        "Paralysis",
-        "Restore Health"
+        "Повреждение здоровья",
+        "Продолжительный урон здоровью",
+        "Паралич",
+        "Восстановление здоровья"
       ],
       "weight": 0.3,
       "value": 0,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Health",
+        "Lingering Damage Health",
+        "Paralysis",
+        "Restore Health"
+      ]
     },
     {
       "id": "ingredient-jazbay-grapes",
@@ -6132,15 +7051,21 @@
       "type": "Ингредиент",
       "formId": "0006AC4A",
       "effects": [
-        "Weakness to Magic",
-        "Fortify Magicka",
-        "Regenerate Magicka",
-        "Ravage Health"
+        "Уязвимость к магии",
+        "Усиление магии",
+        "Регенерация магии",
+        "Ослабление здоровья"
       ],
       "weight": 0.2,
       "value": 1,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Weakness to Magic",
+        "Fortify Magicka",
+        "Regenerate Magicka",
+        "Ravage Health"
+      ]
     },
     {
       "id": "ingredient-juniper-berries",
@@ -6149,15 +7074,21 @@
       "type": "Ингредиент",
       "formId": "0005076E",
       "effects": [
-        "Weakness to Fire",
-        "Fortify Marksman",
-        "Regenerate Health",
-        "Damage Stamina Regen"
+        "Уязвимость к огню",
+        "Усиление стрельбы",
+        "Регенерация здоровья",
+        "Повреждение регенерации запаса сил"
       ],
       "weight": 0.1,
       "value": 1,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Weakness to Fire",
+        "Fortify Marksman",
+        "Regenerate Health",
+        "Damage Stamina Regen"
+      ]
     },
     {
       "id": "ingredient-large-antlers",
@@ -6166,15 +7097,21 @@
       "type": "Ингредиент",
       "formId": "0006BC0A",
       "effects": [
-        "Restore Stamina",
-        "Fortify Stamina",
-        "Slow",
-        "Damage Stamina Regen"
+        "Восстановление запаса сил",
+        "Усиление запаса сил",
+        "Замедление",
+        "Повреждение регенерации запаса сил"
       ],
       "weight": 0.1,
       "value": 2,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Stamina",
+        "Fortify Stamina",
+        "Slow",
+        "Damage Stamina Regen"
+      ]
     },
     {
       "id": "ingredient-lavender",
@@ -6183,15 +7120,21 @@
       "type": "Ингредиент",
       "formId": "00045C28",
       "effects": [
-        "Resist Magic",
-        "Fortify Stamina",
-        "Ravage Magicka",
-        "Fortify Conjuration"
+        "Сопротивление магии",
+        "Усиление запаса сил",
+        "Ослабление магии",
+        "Усиление колдовства"
       ],
       "weight": 0.1,
       "value": 1,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Resist Magic",
+        "Fortify Stamina",
+        "Ravage Magicka",
+        "Fortify Conjuration"
+      ]
     },
     {
       "id": "ingredient-luna-moth-wing",
@@ -6200,15 +7143,21 @@
       "type": "Ингредиент",
       "formId": "000727DF",
       "effects": [
-        "Damage Magicka",
-        "Fortify Light Armor",
-        "Regenerate Health",
-        "Invisibility"
+        "Повреждение магии",
+        "Усиление лёгкой брони",
+        "Регенерация здоровья",
+        "Невидимость"
       ],
       "weight": 0.1,
       "value": 5,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Magicka",
+        "Fortify Light Armor",
+        "Regenerate Health",
+        "Invisibility"
+      ]
     },
     {
       "id": "ingredient-moon-sugar",
@@ -6217,15 +7166,21 @@
       "type": "Ингредиент",
       "formId": "000D8E3F",
       "effects": [
-        "Weakness to Fire",
-        "Resist Frost",
-        "Restore Magicka",
-        "Regenerate Magicka"
+        "Уязвимость к огню",
+        "Сопротивление морозу",
+        "Восстановление магии",
+        "Регенерация магии"
       ],
       "weight": 0.25,
       "value": 50,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Weakness to Fire",
+        "Resist Frost",
+        "Restore Magicka",
+        "Regenerate Magicka"
+      ]
     },
     {
       "id": "ingredient-mora-tapinella",
@@ -6234,15 +7189,21 @@
       "type": "Ингредиент",
       "formId": "000EC870",
       "effects": [
-        "Restore Magicka",
-        "Lingering Damage Health",
-        "Regenerate Stamina",
-        "Fortify Illusion"
+        "Восстановление магии",
+        "Продолжительный урон здоровью",
+        "Регенерация запаса сил",
+        "Усиление иллюзии"
       ],
       "weight": 0.25,
       "value": 4,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Magicka",
+        "Lingering Damage Health",
+        "Regenerate Stamina",
+        "Fortify Illusion"
+      ]
     },
     {
       "id": "ingredient-mudcrab-chitin",
@@ -6251,15 +7212,21 @@
       "type": "Ингредиент",
       "formId": "0006BC00",
       "effects": [
-        "Restore Stamina",
-        "Cure Disease",
-        "Resist Poison",
-        "Resist Fire"
+        "Восстановление запаса сил",
+        "Излечение болезней",
+        "Сопротивление яду",
+        "Сопротивление огню"
       ],
       "weight": 0.25,
       "value": 2,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Stamina",
+        "Cure Disease",
+        "Resist Poison",
+        "Resist Fire"
+      ]
     },
     {
       "id": "ingredient-namira-s-rot",
@@ -6268,15 +7235,21 @@
       "type": "Ингредиент",
       "formId": "0004DA24",
       "effects": [
-        "Damage Magicka",
-        "Fortify Lockpicking",
-        "Fear",
-        "Regenerate Health"
+        "Повреждение магии",
+        "Усиление взлома",
+        "Страх",
+        "Регенерация здоровья"
       ],
       "weight": 0.25,
       "value": 0,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Magicka",
+        "Fortify Lockpicking",
+        "Fear",
+        "Regenerate Health"
+      ]
     },
     {
       "id": "ingredient-nightshade",
@@ -6285,15 +7258,21 @@
       "type": "Ингредиент",
       "formId": "0002F44C",
       "effects": [
-        "Damage Health",
-        "Damage Magicka Regen",
-        "Lingering Damage Stamina",
-        "Fortify Destruction"
+        "Повреждение здоровья",
+        "Повреждение регенерации магии",
+        "Продолжительный урон запасу сил",
+        "Усиление разрушения"
       ],
       "weight": 0.1,
       "value": 8,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Health",
+        "Damage Magicka Regen",
+        "Lingering Damage Stamina",
+        "Fortify Destruction"
+      ]
     },
     {
       "id": "ingredient-nirnroot",
@@ -6302,15 +7281,21 @@
       "type": "Ингредиент",
       "formId": "00059B86",
       "effects": [
-        "Damage Health",
-        "Damage Stamina",
-        "Invisibility",
-        "Resist Magic"
+        "Повреждение здоровья",
+        "Повреждение запаса сил",
+        "Невидимость",
+        "Сопротивление магии"
       ],
       "weight": 0.2,
       "value": 10,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Health",
+        "Damage Stamina",
+        "Invisibility",
+        "Resist Magic"
+      ]
     },
     {
       "id": "ingredient-nordic-barnacle",
@@ -6319,15 +7304,21 @@
       "type": "Ингредиент",
       "formId": "0007EDF5",
       "effects": [
-        "Damage Magicka",
-        "Waterbreathing",
-        "Regenerate Health",
-        "Fortify Pickpocket"
+        "Повреждение магии",
+        "Водное дыхание",
+        "Регенерация здоровья",
+        "Усиление карманных краж"
       ],
       "weight": 0.2,
       "value": 5,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Magicka",
+        "Waterbreathing",
+        "Regenerate Health",
+        "Fortify Pickpocket"
+      ]
     },
     {
       "id": "ingredient-orange-dartwing",
@@ -6336,15 +7327,21 @@
       "type": "Ингредиент",
       "formId": "000BB956",
       "effects": [
-        "Restore Stamina",
-        "Ravage Magicka",
-        "Fortify Pickpocket",
-        "Lingering Damage Health"
+        "Восстановление запаса сил",
+        "Ослабление магии",
+        "Усиление карманных краж",
+        "Продолжительный урон здоровью"
       ],
       "weight": 0.1,
       "value": 1,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Stamina",
+        "Ravage Magicka",
+        "Fortify Pickpocket",
+        "Lingering Damage Health"
+      ]
     },
     {
       "id": "ingredient-pearl",
@@ -6353,15 +7350,21 @@
       "type": "Ингредиент",
       "formId": "000854FE",
       "effects": [
-        "Restore Stamina",
-        "Fortify Block",
-        "Restore Magicka",
-        "Resist Shock"
+        "Восстановление запаса сил",
+        "Усиление блока",
+        "Восстановление магии",
+        "Сопротивление электричеству"
       ],
       "weight": 0.1,
       "value": 2,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Stamina",
+        "Fortify Block",
+        "Restore Magicka",
+        "Resist Shock"
+      ]
     },
     {
       "id": "ingredient-pine-thrush-egg",
@@ -6370,15 +7373,21 @@
       "type": "Ингредиент",
       "formId": "00023D6F",
       "effects": [
-        "Restore Stamina",
-        "Fortify Lockpicking",
-        "Weakness to Poison",
-        "Resist Shock"
+        "Восстановление запаса сил",
+        "Усиление взлома",
+        "Уязвимость к яду",
+        "Сопротивление электричеству"
       ],
       "weight": 0.5,
       "value": 2,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Stamina",
+        "Fortify Lockpicking",
+        "Weakness to Poison",
+        "Resist Shock"
+      ]
     },
     {
       "id": "ingredient-powdered-mammoth-tusk",
@@ -6387,15 +7396,21 @@
       "type": "Ингредиент",
       "formId": "0006BC10",
       "effects": [
-        "Restore Stamina",
-        "Fortify Sneak",
-        "Weakness to Fire",
-        "Fear"
+        "Восстановление запаса сил",
+        "Усиление скрытности",
+        "Уязвимость к огню",
+        "Страх"
       ],
       "weight": 0.1,
       "value": 2,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Stamina",
+        "Fortify Sneak",
+        "Weakness to Fire",
+        "Fear"
+      ]
     },
     {
       "id": "ingredient-purple-mountain-flower",
@@ -6404,15 +7419,21 @@
       "type": "Ингредиент",
       "formId": "00077E1E",
       "effects": [
-        "Restore Stamina",
-        "Fortify Sneak",
+        "Восстановление запаса сил",
+        "Усиление скрытности",
         "Lingering Damage Magicka",
-        "Resist Frost"
+        "Сопротивление морозу"
       ],
       "weight": 0.1,
       "value": 2,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Stamina",
+        "Fortify Sneak",
+        "Lingering Damage Magicka",
+        "Resist Frost"
+      ]
     },
     {
       "id": "ingredient-red-mountain-flower",
@@ -6421,15 +7442,21 @@
       "type": "Ингредиент",
       "formId": "00077E1D",
       "effects": [
-        "Restore Magicka",
-        "Ravage Magicka",
-        "Fortify Magicka",
-        "Damage Health"
+        "Восстановление магии",
+        "Ослабление магии",
+        "Усиление магии",
+        "Повреждение здоровья"
       ],
       "weight": 0.1,
       "value": 2,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Magicka",
+        "Ravage Magicka",
+        "Fortify Magicka",
+        "Damage Health"
+      ]
     },
     {
       "id": "ingredient-river-betty",
@@ -6438,15 +7465,21 @@
       "type": "Ингредиент",
       "formId": "00106E1A",
       "effects": [
-        "Damage Health",
+        "Повреждение здоровья",
         "Fortify Alteration",
-        "Slow",
-        "Fortify Carry Weight"
+        "Замедление",
+        "Увеличение переносимого веса"
       ],
       "weight": 0.25,
       "value": 15,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Health",
+        "Fortify Alteration",
+        "Slow",
+        "Fortify Carry Weight"
+      ]
     },
     {
       "id": "ingredient-rock-warbler-egg",
@@ -6455,15 +7488,21 @@
       "type": "Ингредиент",
       "formId": "0007E8C8",
       "effects": [
-        "Restore Health",
-        "Fortify One-handed",
-        "Damage Stamina",
-        "Weakness to Magic"
+        "Восстановление здоровья",
+        "Усиление одноручного оружия",
+        "Повреждение запаса сил",
+        "Уязвимость к магии"
       ],
       "weight": 0.5,
       "value": 2,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Health",
+        "Fortify One-handed",
+        "Damage Stamina",
+        "Weakness to Magic"
+      ]
     },
     {
       "id": "ingredient-sabre-cat-tooth",
@@ -6472,15 +7511,21 @@
       "type": "Ингредиент",
       "formId": "0006BC04",
       "effects": [
-        "Restore Stamina",
+        "Восстановление запаса сил",
         "Fortify Heavy Armor",
-        "Fortify Smithing",
-        "Weakness to Poison"
+        "Усиление кузнечного дела",
+        "Уязвимость к яду"
       ],
       "weight": 0.1,
       "value": 2,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Stamina",
+        "Fortify Heavy Armor",
+        "Fortify Smithing",
+        "Weakness to Poison"
+      ]
     },
     {
       "id": "ingredient-salt-pile",
@@ -6489,15 +7534,21 @@
       "type": "Ингредиент",
       "formId": "00034CDF",
       "effects": [
-        "Weakness to Magic",
-        "Fortify Restoration",
-        "Slow",
-        "Regenerate Magicka"
+        "Уязвимость к магии",
+        "Усиление восстановления",
+        "Замедление",
+        "Регенерация магии"
       ],
       "weight": 0.2,
       "value": 2,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Weakness to Magic",
+        "Fortify Restoration",
+        "Slow",
+        "Regenerate Magicka"
+      ]
     },
     {
       "id": "ingredient-scaly-pholiota",
@@ -6506,15 +7557,21 @@
       "type": "Ингредиент",
       "formId": "0006F950",
       "effects": [
-        "Weakness to Magic",
-        "Fortify Illusion",
-        "Regenerate Stamina",
-        "Fortify Carry Weight"
+        "Уязвимость к магии",
+        "Усиление иллюзии",
+        "Регенерация запаса сил",
+        "Увеличение переносимого веса"
       ],
       "weight": 0.25,
       "value": 4,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Weakness to Magic",
+        "Fortify Illusion",
+        "Regenerate Stamina",
+        "Fortify Carry Weight"
+      ]
     },
     {
       "id": "ingredient-silverside-perch",
@@ -6523,15 +7580,21 @@
       "type": "Ингредиент",
       "formId": "00106E1C",
       "effects": [
-        "Restore Stamina",
-        "Damage Stamina Regen",
-        "Ravage Health",
-        "Resist Frost"
+        "Восстановление запаса сил",
+        "Повреждение регенерации запаса сил",
+        "Ослабление здоровья",
+        "Сопротивление морозу"
       ],
       "weight": 0.25,
       "value": 15,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Stamina",
+        "Damage Stamina Regen",
+        "Ravage Health",
+        "Resist Frost"
+      ]
     },
     {
       "id": "ingredient-skeever-tail",
@@ -6540,15 +7603,21 @@
       "type": "Ингредиент",
       "formId": "0003AD6F",
       "effects": [
-        "Damage Stamina Regen",
-        "Ravage Health",
-        "Damage Health",
-        "Fortify Light Armor"
+        "Повреждение регенерации запаса сил",
+        "Ослабление здоровья",
+        "Повреждение здоровья",
+        "Усиление лёгкой брони"
       ],
       "weight": 0.2,
       "value": 3,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Stamina Regen",
+        "Ravage Health",
+        "Damage Health",
+        "Fortify Light Armor"
+      ]
     },
     {
       "id": "ingredient-slaughterfish-egg",
@@ -6557,15 +7626,21 @@
       "type": "Ингредиент",
       "formId": "0007E8C5",
       "effects": [
-        "Resist Poison",
-        "Fortify Pickpocket",
-        "Lingering Damage Health",
-        "Fortify Stamina"
+        "Сопротивление яду",
+        "Усиление карманных краж",
+        "Продолжительный урон здоровью",
+        "Усиление запаса сил"
       ],
       "weight": 0.2,
       "value": 3,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Resist Poison",
+        "Fortify Pickpocket",
+        "Lingering Damage Health",
+        "Fortify Stamina"
+      ]
     },
     {
       "id": "ingredient-slaughterfish-scales",
@@ -6574,15 +7649,21 @@
       "type": "Ингредиент",
       "formId": "0003AD70",
       "effects": [
-        "Resist Frost",
-        "Lingering Damage Health",
+        "Сопротивление морозу",
+        "Продолжительный урон здоровью",
         "Fortify Heavy Armor",
-        "Fortify Block"
+        "Усиление блока"
       ],
       "weight": 0.1,
       "value": 3,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Resist Frost",
+        "Lingering Damage Health",
+        "Fortify Heavy Armor",
+        "Fortify Block"
+      ]
     },
     {
       "id": "ingredient-small-antlers",
@@ -6591,15 +7672,21 @@
       "type": "Ингредиент",
       "formId": "0006BC0B",
       "effects": [
-        "Weakness to Poison",
-        "Fortify Restoration",
-        "Lingering Damage Stamina",
-        "Damage Health"
+        "Уязвимость к яду",
+        "Усиление восстановления",
+        "Продолжительный урон запасу сил",
+        "Повреждение здоровья"
       ],
       "weight": 0.1,
       "value": 2,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Weakness to Poison",
+        "Fortify Restoration",
+        "Lingering Damage Stamina",
+        "Damage Health"
+      ]
     },
     {
       "id": "ingredient-small-pearl",
@@ -6608,15 +7695,21 @@
       "type": "Ингредиент",
       "formId": "00085500",
       "effects": [
-        "Restore Stamina",
-        "Fortify One-handed",
-        "Fortify Restoration",
-        "Resist Frost"
+        "Восстановление запаса сил",
+        "Усиление одноручного оружия",
+        "Усиление восстановления",
+        "Сопротивление морозу"
       ],
       "weight": 0.1,
       "value": 2,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Stamina",
+        "Fortify One-handed",
+        "Fortify Restoration",
+        "Resist Frost"
+      ]
     },
     {
       "id": "ingredient-snowberries",
@@ -6625,15 +7718,21 @@
       "type": "Ингредиент",
       "formId": "0001B3BD",
       "effects": [
-        "Resist Fire",
-        "Fortify Enchanting",
-        "Resist Frost",
-        "Resist Shock"
+        "Сопротивление огню",
+        "Усиление зачарования",
+        "Сопротивление морозу",
+        "Сопротивление электричеству"
       ],
       "weight": 0.1,
       "value": 4,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Resist Fire",
+        "Fortify Enchanting",
+        "Resist Frost",
+        "Resist Shock"
+      ]
     },
     {
       "id": "ingredient-spider-egg",
@@ -6642,15 +7741,21 @@
       "type": "Ингредиент",
       "formId": "0009151B",
       "effects": [
-        "Damage Stamina",
-        "Damage Magicka Regen",
-        "Fortify Lockpicking",
-        "Fortify Marksman"
+        "Повреждение запаса сил",
+        "Повреждение регенерации магии",
+        "Усиление взлома",
+        "Усиление стрельбы"
       ],
       "weight": 0.2,
       "value": 5,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Stamina",
+        "Damage Magicka Regen",
+        "Fortify Lockpicking",
+        "Fortify Marksman"
+      ]
     },
     {
       "id": "ingredient-spriggan-sap",
@@ -6659,15 +7764,21 @@
       "type": "Ингредиент",
       "formId": "00063B5F",
       "effects": [
-        "Damage Magicka Regen",
-        "Fortify Enchanting",
-        "Fortify Smithing",
+        "Повреждение регенерации магии",
+        "Усиление зачарования",
+        "Усиление кузнечного дела",
         "Fortify Alteration"
       ],
       "weight": 0.2,
       "value": 15,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Damage Magicka Regen",
+        "Fortify Enchanting",
+        "Fortify Smithing",
+        "Fortify Alteration"
+      ]
     },
     {
       "id": "ingredient-swamp-fungal-pod",
@@ -6676,15 +7787,21 @@
       "type": "Ингредиент",
       "formId": "0007E8B7",
       "effects": [
-        "Resist Shock",
+        "Сопротивление электричеству",
         "Lingering Damage Magicka",
-        "Paralysis",
-        "Restore Health"
+        "Паралич",
+        "Восстановление здоровья"
       ],
       "weight": 0.25,
       "value": 5,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Resist Shock",
+        "Lingering Damage Magicka",
+        "Paralysis",
+        "Restore Health"
+      ]
     },
     {
       "id": "ingredient-taproot",
@@ -6693,15 +7810,21 @@
       "type": "Ингредиент",
       "formId": "0003AD71",
       "effects": [
-        "Weakness to Magic",
-        "Fortify Illusion",
-        "Regenerate Magicka",
-        "Restore Magicka"
+        "Уязвимость к магии",
+        "Усиление иллюзии",
+        "Регенерация магии",
+        "Восстановление магии"
       ],
       "weight": 0.5,
       "value": 15,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Weakness to Magic",
+        "Fortify Illusion",
+        "Regenerate Magicka",
+        "Restore Magicka"
+      ]
     },
     {
       "id": "ingredient-thistle-branch",
@@ -6710,15 +7833,21 @@
       "type": "Ингредиент",
       "formId": "000134AA",
       "effects": [
-        "Resist Frost",
-        "Ravage Stamina",
-        "Resist Poison",
+        "Сопротивление морозу",
+        "Ослабление запаса сил",
+        "Сопротивление яду",
         "Fortify Heavy Armor"
       ],
       "weight": 0.1,
       "value": 1,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Resist Frost",
+        "Ravage Stamina",
+        "Resist Poison",
+        "Fortify Heavy Armor"
+      ]
     },
     {
       "id": "ingredient-torchbug-thorax",
@@ -6727,15 +7856,21 @@
       "type": "Ингредиент",
       "formId": "0004DA73",
       "effects": [
-        "Restore Stamina",
+        "Восстановление запаса сил",
         "Lingering Damage Magicka",
-        "Weakness to Magic",
-        "Fortify Stamina"
+        "Уязвимость к магии",
+        "Усиление запаса сил"
       ],
       "weight": 0.1,
       "value": 1,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Stamina",
+        "Lingering Damage Magicka",
+        "Weakness to Magic",
+        "Fortify Stamina"
+      ]
     },
     {
       "id": "ingredient-troll-fat",
@@ -6744,15 +7879,21 @@
       "type": "Ингредиент",
       "formId": "0003AD72",
       "effects": [
-        "Resist Poison",
-        "Fortify Two-handed",
-        "Frenzy",
-        "Damage Health"
+        "Сопротивление яду",
+        "Усиление двуручного оружия",
+        "Бешенство",
+        "Повреждение здоровья"
       ],
       "weight": 1,
       "value": 15,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Resist Poison",
+        "Fortify Two-handed",
+        "Frenzy",
+        "Damage Health"
+      ]
     },
     {
       "id": "ingredient-tundra-cotton",
@@ -6761,15 +7902,21 @@
       "type": "Ингредиент",
       "formId": "0003F7F8",
       "effects": [
-        "Resist Magic",
-        "Fortify Magicka",
-        "Fortify Block",
-        "Fortify Barter"
+        "Сопротивление магии",
+        "Усиление магии",
+        "Усиление блока",
+        "Усиление торговли"
       ],
       "weight": 0.1,
       "value": 1,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Resist Magic",
+        "Fortify Magicka",
+        "Fortify Block",
+        "Fortify Barter"
+      ]
     },
     {
       "id": "ingredient-vampire-dust",
@@ -6778,15 +7925,21 @@
       "type": "Ингредиент",
       "formId": "0003AD76",
       "effects": [
-        "Invisibility",
-        "Restore Magicka",
-        "Regenerate Health",
-        "Cure Disease"
+        "Невидимость",
+        "Восстановление магии",
+        "Регенерация здоровья",
+        "Излечение болезней"
       ],
       "weight": 0.2,
       "value": 25,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Invisibility",
+        "Restore Magicka",
+        "Regenerate Health",
+        "Cure Disease"
+      ]
     },
     {
       "id": "ingredient-void-salts",
@@ -6795,15 +7948,21 @@
       "type": "Ингредиент",
       "formId": "0003AD60",
       "effects": [
-        "Weakness to Shock",
-        "Resist Magic",
-        "Damage Health",
-        "Fortify Magicka"
+        "Уязвимость к электричеству",
+        "Сопротивление магии",
+        "Повреждение здоровья",
+        "Усиление магии"
       ],
       "weight": 0.2,
       "value": 125,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Weakness to Shock",
+        "Resist Magic",
+        "Damage Health",
+        "Fortify Magicka"
+      ]
     },
     {
       "id": "ingredient-wheat",
@@ -6812,15 +7971,21 @@
       "type": "Ингредиент",
       "formId": "0004B0BA",
       "effects": [
-        "Restore Health",
-        "Fortify Health",
-        "Damage Stamina Regen",
+        "Восстановление здоровья",
+        "Усиление здоровья",
+        "Повреждение регенерации запаса сил",
         "Lingering Damage Magicka"
       ],
       "weight": 0.1,
       "value": 5,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Health",
+        "Fortify Health",
+        "Damage Stamina Regen",
+        "Lingering Damage Magicka"
+      ]
     },
     {
       "id": "ingredient-white-cap",
@@ -6829,15 +7994,21 @@
       "type": "Ингредиент",
       "formId": "0004DA22",
       "effects": [
-        "Weakness to Frost",
+        "Уязвимость к морозу",
         "Fortify Heavy Armor",
-        "Restore Magicka",
-        "Ravage Magicka"
+        "Восстановление магии",
+        "Ослабление магии"
       ],
       "weight": 0.3,
       "value": 0,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Weakness to Frost",
+        "Fortify Heavy Armor",
+        "Restore Magicka",
+        "Ravage Magicka"
+      ]
     },
     {
       "id": "ingredient-wisp-wrappings",
@@ -6846,15 +8017,21 @@
       "type": "Ингредиент",
       "formId": "0006BC0E",
       "effects": [
-        "Restore Stamina",
-        "Fortify Destruction",
-        "Fortify Carry Weight",
-        "Resist Magic"
+        "Восстановление запаса сил",
+        "Усиление разрушения",
+        "Увеличение переносимого веса",
+        "Сопротивление магии"
       ],
       "weight": 0.1,
       "value": 2,
       "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "effectsOriginal": [
+        "Restore Stamina",
+        "Fortify Destruction",
+        "Fortify Carry Weight",
+        "Resist Magic"
+      ]
     }
   ],
   "collectibles": [
