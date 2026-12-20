@@ -3188,7 +3188,9 @@
       "weight": 5,
       "value": 60,
       "description": "Базовый тяжёлый шлем из железа.",
-      "region": "whiterun"
+      "region": "whiterun",
+      "formId": "00012E4D",
+      "command": "player.additem 00012E4D 1"
     },
     {
       "id": "steel-armor",
@@ -3200,7 +3202,9 @@
       "value": 275,
       "description": "Классический комплект тяжёлой брони.",
       "region": "whiterun",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Armor"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Armor",
+      "formId": "00013952",
+      "command": "player.additem 00013952 1"
     },
     {
       "id": "armor-00013961-ebony-armor",
