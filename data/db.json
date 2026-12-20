@@ -1365,8 +1365,8 @@
       "originalName": "Dragonbone Bow",
       "type": "Луки",
       "formIdNote": "XX0176F1",
-      "dlc": "Dawnguard",
-      "description": "Предмет из каталога оружия Skyrim.",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
       "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
     },
     {
@@ -1394,6 +1394,528 @@
       "type": "Луки",
       "formId": "000DEED8",
       "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-xx014fcb-dragonbone-dagger",
+      "name": "Драконий костяной кинжал",
+      "originalName": "Dragonbone Dagger",
+      "type": "Кинжалы",
+      "formIdNote": "XX014FCB",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000ae087-bow-of-the-hunt",
+      "name": "Лук охотника",
+      "originalName": "Bow of the Hunt",
+      "type": "Луки",
+      "formId": "000AE087",
+      "command": "player.additem 000AE087 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0e0068eb-spectral-bow",
+      "name": "Призрачный лук",
+      "originalName": "Spectral Bow",
+      "type": "Луки",
+      "formId": "0E0068EB",
+      "command": "player.additem 0E0068EB 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000647ac-amren-s-family-sword",
+      "name": "Семейный меч Амрена",
+      "originalName": "Amren's Family Sword",
+      "type": "Одноручные мечи",
+      "formId": "000647AC",
+      "command": "player.additem 000647AC 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0008adfc-ceremonial-sword",
+      "name": "Церемониальный меч",
+      "originalName": "Ceremonial Sword",
+      "type": "Одноручные мечи",
+      "formId": "0008ADFC",
+      "command": "player.additem 0008ADFC 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00053379-grimsever",
+      "name": "Гримсевер",
+      "originalName": "Grimsever",
+      "type": "Одноручные мечи",
+      "formId": "00053379",
+      "command": "player.additem 00053379 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0006f6ff-honed-falmer-sword",
+      "name": "Закалённый фалмерский меч",
+      "originalName": "Honed Falmer Sword",
+      "type": "Одноручные мечи",
+      "formId": "0006F6FF",
+      "command": "player.additem 0006F6FF 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-xx014fce-dragonbone-sword",
+      "name": "Драконий костяной меч",
+      "originalName": "Dragonbone Sword",
+      "type": "Одноручные мечи",
+      "formIdNote": "XX014FCE",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f8313-chillrend-1-10",
+      "name": "Хладнокровие (уровень 1–10)",
+      "originalName": "Chillrend (уровень 1–10)",
+      "type": "Одноручные мечи",
+      "formId": "000F8313",
+      "command": "player.additem 000F8313 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f8314-chillrend-11-18",
+      "name": "Хладнокровие (уровень 11–18)",
+      "originalName": "Chillrend (уровень 11–18)",
+      "type": "Одноручные мечи",
+      "formId": "000F8314",
+      "command": "player.additem 000F8314 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f8315-chillrend-19-26",
+      "name": "Хладнокровие (уровень 19–26)",
+      "originalName": "Chillrend (уровень 19–26)",
+      "type": "Одноручные мечи",
+      "formId": "000F8315",
+      "command": "player.additem 000F8315 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f8316-chillrend-27-35",
+      "name": "Хладнокровие (уровень 27–35)",
+      "originalName": "Chillrend (уровень 27–35)",
+      "type": "Одноручные мечи",
+      "formId": "000F8316",
+      "command": "player.additem 000F8316 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f8317-chillrend-36-45",
+      "name": "Хладнокровие (уровень 36–45)",
+      "originalName": "Chillrend (уровень 36–45)",
+      "type": "Одноручные мечи",
+      "formId": "000F8317",
+      "command": "player.additem 000F8317 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f1ac1-dragonbane-1-18",
+      "name": "Погибель драконов (уровень 1–18)",
+      "originalName": "Dragonbane (уровень 1–18)",
+      "type": "Одноручные мечи",
+      "formId": "000F1AC1",
+      "command": "player.additem 000F1AC1 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f71cd-dragonbane-19-26",
+      "name": "Погибель драконов (уровень 19–26)",
+      "originalName": "Dragonbane (уровень 19–26)",
+      "type": "Одноручные мечи",
+      "formId": "000F71CD",
+      "command": "player.additem 000F71CD 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f71ce-dragonbane-27-35",
+      "name": "Погибель драконов (уровень 27–35)",
+      "originalName": "Dragonbane (уровень 27–35)",
+      "type": "Одноручные мечи",
+      "formId": "000F71CE",
+      "command": "player.additem 000F71CE 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f71cf-dragonbane-36-45",
+      "name": "Погибель драконов (уровень 36–45)",
+      "originalName": "Dragonbane (уровень 36–45)",
+      "type": "Одноручные мечи",
+      "formId": "000F71CF",
+      "command": "player.additem 000F71CF 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f5d1a-gauldur-blackblade-12-18",
+      "name": "Чёрный клинок Голдура (уровень 12–18)",
+      "originalName": "Gauldur Blackblade (уровень 12–18)",
+      "type": "Одноручные мечи",
+      "formId": "000F5D1A",
+      "command": "player.additem 000F5D1A 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f5d1b-gauldur-blackblade-19-26",
+      "name": "Чёрный клинок Голдура (уровень 19–26)",
+      "originalName": "Gauldur Blackblade (уровень 19–26)",
+      "type": "Одноручные мечи",
+      "formId": "000F5D1B",
+      "command": "player.additem 000F5D1B 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f5d1c-gauldur-blackblade-27-35",
+      "name": "Чёрный клинок Голдура (уровень 27–35)",
+      "originalName": "Gauldur Blackblade (уровень 27–35)",
+      "type": "Одноручные мечи",
+      "formId": "000F5D1C",
+      "command": "player.additem 000F5D1C 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f5d1d-gauldur-blackblade-36",
+      "name": "Чёрный клинок Голдура (уровень 36+)",
+      "originalName": "Gauldur Blackblade (уровень 36+)",
+      "type": "Одноручные мечи",
+      "formId": "000F5D1D",
+      "command": "player.additem 000F5D1D 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0007a917-nightingale-blade-1-18",
+      "name": "Клинок Соловья (уровень 1–18)",
+      "originalName": "Nightingale Blade (уровень 1–18)",
+      "type": "Одноручные мечи",
+      "formId": "0007A917",
+      "command": "player.additem 0007A917 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f6524-nightingale-blade-19-26",
+      "name": "Клинок Соловья (уровень 19–26)",
+      "originalName": "Nightingale Blade (уровень 19–26)",
+      "type": "Одноручные мечи",
+      "formId": "000F6524",
+      "command": "player.additem 000F6524 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f6525-nightingale-blade-27-35",
+      "name": "Клинок Соловья (уровень 27–35)",
+      "originalName": "Nightingale Blade (уровень 27–35)",
+      "type": "Одноручные мечи",
+      "formId": "000F6525",
+      "command": "player.additem 000F6525 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f6526-nightingale-blade-36-45",
+      "name": "Клинок Соловья (уровень 36–45)",
+      "originalName": "Nightingale Blade (уровень 36–45)",
+      "type": "Одноручные мечи",
+      "formId": "000F6526",
+      "command": "player.additem 000F6526 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000d37ce-the-pale-blade-1-5",
+      "name": "Бледный клинок (уровень 1–5)",
+      "originalName": "The Pale Blade (уровень 1–5)",
+      "type": "Одноручные мечи",
+      "formId": "000D37CE",
+      "command": "player.additem 000D37CE 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f5d2a-the-pale-blade-6-11",
+      "name": "Бледный клинок (уровень 6–11)",
+      "originalName": "The Pale Blade (уровень 6–11)",
+      "type": "Одноручные мечи",
+      "formId": "000F5D2A",
+      "command": "player.additem 000F5D2A 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f5d2b-the-pale-blade-12-18",
+      "name": "Бледный клинок (уровень 12–18)",
+      "originalName": "The Pale Blade (уровень 12–18)",
+      "type": "Одноручные мечи",
+      "formId": "000F5D2B",
+      "command": "player.additem 000F5D2B 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f5d2c-the-pale-blade-19-26",
+      "name": "Бледный клинок (уровень 19–26)",
+      "originalName": "The Pale Blade (уровень 19–26)",
+      "type": "Одноручные мечи",
+      "formId": "000F5D2C",
+      "command": "player.additem 000F5D2C 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f5d2d-the-pale-blade-27",
+      "name": "Бледный клинок (уровень 27+)",
+      "originalName": "The Pale Blade (уровень 27+)",
+      "type": "Одноручные мечи",
+      "formId": "000F5D2D",
+      "command": "player.additem 000F5D2D 1",
+      "description": "Уровневая версия.",
+      "note": "Уровневая версия.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000946fc-balgruuf-s-greatsword",
+      "name": "Двуручный меч Балгруфа",
+      "originalName": "Balgruuf's Greatsword",
+      "type": "Двуручные мечи",
+      "formId": "000946FC",
+      "command": "player.additem 000946FC 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-xx014fcc-dragonbone-greatsword",
+      "name": "Драконий костяной двуручный меч",
+      "originalName": "Dragonbone Greatsword",
+      "type": "Двуручные мечи",
+      "formIdNote": "XX014FCC",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000ea29c-ebony-blade",
+      "name": "Эбонитовый клинок (альтернативная версия)",
+      "originalName": "Ebony Blade (альтернативная версия)",
+      "type": "Двуручные мечи",
+      "formId": "000EA29C",
+      "command": "player.additem 000EA29C 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000896f6-blessed-iron-greatsword",
+      "name": "Благословенный железный двуручный меч",
+      "originalName": "Blessed Iron Greatsword",
+      "type": "Двуручные мечи",
+      "formId": "000896F6",
+      "command": "player.additem 000896F6 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000a699f-blessed-steel-greatsword",
+      "name": "Благословенный стальной двуручный меч",
+      "originalName": "Blessed Steel Greatsword",
+      "type": "Двуручные мечи",
+      "formId": "000A699F",
+      "command": "player.additem 000A699F 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000a69c3-blessed-steel-mace",
+      "name": "Благословенная стальная булава",
+      "originalName": "Blessed Steel Mace",
+      "type": "Булавы",
+      "formId": "000A69C3",
+      "command": "player.additem 000A69C3 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00022f0f-rusty-mace",
+      "name": "Ржавая булава",
+      "originalName": "Rusty Mace",
+      "type": "Булавы",
+      "formId": "00022F0F",
+      "command": "player.additem 00022F0F 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000223fb-shagrol-s-warhammer",
+      "name": "Боевой молот Шагрола",
+      "originalName": "Shagrol's Warhammer",
+      "type": "Боевые молоты",
+      "formId": "000223FB",
+      "command": "player.additem 000223FB 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0008abfd-ceremonial-axe",
+      "name": "Церемониальный топор",
+      "originalName": "Ceremonial Axe",
+      "type": "Боевые топоры",
+      "formId": "0008ABFD",
+      "command": "player.additem 0008ABFD 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-xx00d098-dawnguard-war-axe",
+      "name": "Боевой топор Стражи Рассвета",
+      "originalName": "Dawnguard War Axe",
+      "type": "Боевые топоры",
+      "formIdNote": "XX00D098",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-xx014fcf-dragonbone-war-axe",
+      "name": "Драконий костяной боевой топор",
+      "originalName": "Dragonbone War Axe",
+      "type": "Боевые топоры",
+      "formIdNote": "XX014FCF",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0006a8fd-ghorbash-s-ancestral-axe",
+      "name": "Родовой топор Горбаша",
+      "originalName": "Ghorbash's Ancestral Axe",
+      "type": "Боевые топоры",
+      "formId": "0006A8FD",
+      "command": "player.additem 0006A8FD 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0005bf15-honed-draugr-war-axe",
+      "name": "Закалённый драугрский боевой топор",
+      "originalName": "Honed Draugr War Axe",
+      "type": "Боевые топоры",
+      "formId": "0005BF15",
+      "command": "player.additem 0005BF15 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0006f700-honed-falmer-war-axe",
+      "name": "Закалённый фалмерский боевой топор",
+      "originalName": "Honed Falmer War Axe",
+      "type": "Боевые топоры",
+      "formId": "0006F700",
+      "command": "player.additem 0006F700 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000e7a31-illusory-war-axe",
+      "name": "Призрачный боевой топор",
+      "originalName": "Illusory War Axe",
+      "type": "Боевые топоры",
+      "formId": "000E7A31",
+      "command": "player.additem 000E7A31 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000e3c16-pickaxe",
+      "name": "Кирка",
+      "originalName": "Pickaxe",
+      "type": "Инструменты",
+      "formId": "000E3C16",
+      "command": "player.additem 000E3C16 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0002f2f4-woodcutter-s-axe",
+      "name": "Дровосекский топор",
+      "originalName": "Woodcutter's Axe",
+      "type": "Инструменты",
+      "formId": "0002F2F4",
+      "command": "player.additem 0002F2F4 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f82fa-drainblood-battleaxe",
+      "name": "Секира Похитителя крови",
+      "originalName": "Drainblood Battleaxe",
+      "type": "Секиры",
+      "formId": "000F82FA",
+      "command": "player.additem 000F82FA 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-xx014fc3-dragonbone-battleaxe",
+      "name": "Драконья костяная секира",
+      "originalName": "Dragonbone Battleaxe",
+      "type": "Секиры",
+      "formIdNote": "XX014FC3",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00022265-the-woodsman-s-friend",
+      "name": "Друг лесоруба",
+      "originalName": "The Woodsman's Friend",
+      "type": "Секиры",
+      "formId": "00022265",
+      "command": "player.additem 00022265 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
       "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
     }
   ],
@@ -2657,6 +3179,1246 @@
       "formId": "00061CC2",
       "note": "Маска драконьего жреца.",
       "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx00c815-ancient-falmer-boots",
+      "name": "Сапоги древних фалмеров",
+      "originalName": "Ancient Falmer Boots",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX00C815",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx00c814-ancient-falmer-crown",
+      "name": "Корона древних фалмеров",
+      "originalName": "Ancient Falmer Crown",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX00C814",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx00c816-ancient-falmer-cuirass",
+      "name": "Кираса древних фалмеров",
+      "originalName": "Ancient Falmer Cuirass",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX00C816",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx00c817-ancient-falmer-gauntlets",
+      "name": "Перчатки древних фалмеров",
+      "originalName": "Ancient Falmer Gauntlets",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX00C817",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000eafd0-armor-of-the-old-gods",
+      "name": "Броня Старых богов",
+      "originalName": "Armor of the Old Gods",
+      "type": "Лёгкая броня",
+      "formId": "000EAFD0",
+      "command": "player.additem 000EAFD0 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000eafd3-boots-of-the-old-gods",
+      "name": "Сапоги Старых богов",
+      "originalName": "Boots of the Old Gods",
+      "type": "Лёгкая броня",
+      "formId": "000EAFD3",
+      "command": "player.additem 000EAFD3 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000eafd2-gauntlets-of-the-old-gods",
+      "name": "Перчатки Старых богов",
+      "originalName": "Gauntlets of the Old Gods",
+      "type": "Лёгкая броня",
+      "formId": "000EAFD2",
+      "command": "player.additem 000EAFD2 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000eafd1-helmet-of-the-old-gods",
+      "name": "Шлем Старых богов",
+      "originalName": "Helmet of the Old Gods",
+      "type": "Лёгкая броня",
+      "formId": "000EAFD1",
+      "command": "player.additem 000EAFD1 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx02ad33-blackguard-s-armor",
+      "name": "Броня Чёрного стража",
+      "originalName": "Blackguard's Armor",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX02AD33",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx02ad34-blackguard-s-boots",
+      "name": "Сапоги Чёрного стража",
+      "originalName": "Blackguard's Boots",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX02AD34",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx02ad32-blackguard-s-gloves",
+      "name": "Перчатки Чёрного стража",
+      "originalName": "Blackguard's Gloves",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX02AD32",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx02ad31-blackguard-s-hood",
+      "name": "Капюшон Чёрного стража",
+      "originalName": "Blackguard's Hood",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX02AD31",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01cd87-chitin-armor",
+      "name": "Хитиновая броня",
+      "originalName": "Chitin Armor",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX01CD87",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01cd86-chitin-boots",
+      "name": "Хитиновые сапоги",
+      "originalName": "Chitin Boots",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX01CD86",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01cd88-chitin-bracers",
+      "name": "Хитиновые наручи",
+      "originalName": "Chitin Bracers",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX01CD88",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01cd89-chitin-helmet",
+      "name": "Хитиновый шлем",
+      "originalName": "Chitin Helmet",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX01CD89",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx026235-chitin-shield",
+      "name": "Хитиновый щит",
+      "originalName": "Chitin Shield",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX026235",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx00f3fb-dawnguard-armor",
+      "name": "Броня Стражи Рассвета",
+      "originalName": "Dawnguard Armor",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX00F3FB",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx00f400-dawnguard-boots",
+      "name": "Сапоги Стражи Рассвета",
+      "originalName": "Dawnguard Boots",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX00F400",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx00f3fe-dawnguard-gauntlets",
+      "name": "Перчатки Стражи Рассвета",
+      "originalName": "Dawnguard Gauntlets",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX00F3FE",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01989e-dawnguard-helmet",
+      "name": "Шлем Стражи Рассвета",
+      "originalName": "Dawnguard Helmet",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX01989E",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx011baf-dawnguard-rune-shield",
+      "name": "Рунный щит Стражи Рассвета",
+      "originalName": "Dawnguard Rune Shield",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX011BAF",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx02401b-deathbrand-armor",
+      "name": "Броня Погибели драконов",
+      "originalName": "Deathbrand Armor",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX02401B",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx02401a-deathbrand-boots",
+      "name": "Сапоги Погибели драконов",
+      "originalName": "Deathbrand Boots",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX02401A",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx02401c-deathbrand-gauntlets",
+      "name": "Перчатки Погибели драконов",
+      "originalName": "Deathbrand Gauntlets",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX02401C",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx02401d-deathbrand-helm",
+      "name": "Шлем Погибели драконов",
+      "originalName": "Deathbrand Helm",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX02401D",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000f9904-diadem-of-the-savant",
+      "name": "Диадема знатока",
+      "originalName": "Diadem of the Savant",
+      "type": "Лёгкая броня",
+      "formId": "000F9904",
+      "command": "player.additem 000F9904 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0002151e-falkreath-guard-s-armor",
+      "name": "Броня стражи Фолкрита",
+      "originalName": "Falkreath Guard's Armor",
+      "type": "Лёгкая броня",
+      "formId": "0002151E",
+      "command": "player.additem 0002151E 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00021520-hjaalmarch-guard-s-armor",
+      "name": "Броня стражи Хьялмарка",
+      "originalName": "Hjaalmarch Guard's Armor",
+      "type": "Лёгкая броня",
+      "formId": "00021520",
+      "command": "player.additem 00021520 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00021508-markarth-guard-s-armor",
+      "name": "Броня стражи Маркарта",
+      "originalName": "Markarth Guard's Armor",
+      "type": "Лёгкая броня",
+      "formId": "00021508",
+      "command": "player.additem 00021508 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00021525-pale-guard-s-armor",
+      "name": "Броня стражи Белого Берега",
+      "originalName": "Pale Guard's Armor",
+      "type": "Лёгкая броня",
+      "formId": "00021525",
+      "command": "player.additem 00021525 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00021507-riften-guard-s-armor",
+      "name": "Броня стражи Рифтена",
+      "originalName": "Riften Guard's Armor",
+      "type": "Лёгкая броня",
+      "formId": "00021507",
+      "command": "player.additem 00021507 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000c7f5b-solitude-guard-s-armor",
+      "name": "Броня стражи Солитьюда",
+      "originalName": "Solitude Guard's Armor",
+      "type": "Лёгкая броня",
+      "formId": "000C7F5B",
+      "command": "player.additem 000C7F5B 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0002150d-whiterun-guard-s-armor",
+      "name": "Броня стражи Вайтрана",
+      "originalName": "Whiterun Guard's Armor",
+      "type": "Лёгкая броня",
+      "formId": "0002150D",
+      "command": "player.additem 0002150D 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00021522-winterhold-guard-s-armor",
+      "name": "Броня стражи Винтерхолда",
+      "originalName": "Winterhold Guard's Armor",
+      "type": "Лёгкая броня",
+      "formId": "00021522",
+      "command": "player.additem 00021522 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000108544-linwe-s-armor",
+      "name": "Броня Линви",
+      "originalName": "Linwe's Armor",
+      "type": "Лёгкая броня",
+      "formId": "000108544",
+      "command": "player.additem 000108544 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000108543-linwe-s-boots",
+      "name": "Сапоги Линви",
+      "originalName": "Linwe's Boots",
+      "type": "Лёгкая броня",
+      "formId": "000108543",
+      "command": "player.additem 000108543 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000108545-linwe-s-gloves",
+      "name": "Перчатки Линви",
+      "originalName": "Linwe's Gloves",
+      "type": "Лёгкая броня",
+      "formId": "000108545",
+      "command": "player.additem 000108545 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000108546-linwe-s-hood",
+      "name": "Капюшон Линви",
+      "originalName": "Linwe's Hood",
+      "type": "Лёгкая броня",
+      "formId": "000108546",
+      "command": "player.additem 000108546 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx018b91-locket-of-saint-jiub",
+      "name": "Медальон святого Джуба",
+      "originalName": "Locket of Saint Jiub",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX018B91",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx0292ac-morag-tong-armor",
+      "name": "Броня Мо́раг Тонг",
+      "originalName": "Morag Tong Armor",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX0292AC",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx0292ab-morag-tong-boots",
+      "name": "Сапоги Мо́раг Тонг",
+      "originalName": "Morag Tong Boots",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX0292AB",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx0292ad-morag-tong-bracers",
+      "name": "Наручи Мо́раг Тонг",
+      "originalName": "Morag Tong Bracers",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX0292AD",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx0292ae-morag-tong-hood",
+      "name": "Капюшон Мо́раг Тонг",
+      "originalName": "Morag Tong Hood",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX0292AE",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00096d9b-movarth-s-boots",
+      "name": "Сапоги Моварта",
+      "originalName": "Movarth's Boots",
+      "type": "Лёгкая броня",
+      "formId": "00096D9B",
+      "command": "player.additem 00096D9B 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000d3ea0-penitus-oculatus-armor",
+      "name": "Броня Пенитус Окулатус",
+      "originalName": "Penitus Oculatus Armor",
+      "type": "Лёгкая броня",
+      "formId": "000D3EA0",
+      "command": "player.additem 000D3EA0 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000d3ea7-penitus-oculatus-boots",
+      "name": "Сапоги Пенитус Окулатус",
+      "originalName": "Penitus Oculatus Boots",
+      "type": "Лёгкая броня",
+      "formId": "000D3EA7",
+      "command": "player.additem 000D3EA7 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000d3eab-penitus-oculatus-bracers",
+      "name": "Наручи Пенитус Окулатус",
+      "originalName": "Penitus Oculatus Bracers",
+      "type": "Лёгкая броня",
+      "formId": "000D3EAB",
+      "command": "player.additem 000D3EAB 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000d3eaa-penitus-oculatus-helmet",
+      "name": "Шлем Пенитус Окулатус",
+      "originalName": "Penitus Oculatus Helmet",
+      "type": "Лёгкая броня",
+      "formId": "000D3EAA",
+      "command": "player.additem 000D3EAA 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx039112-skaal-boots",
+      "name": "Сапоги скалов",
+      "originalName": "Skaal Boots",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX039112",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx03910e-skaal-coat",
+      "name": "Одежда скалов",
+      "originalName": "Skaal Coat",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX03910E",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx039110-skaal-gloves",
+      "name": "Перчатки скалов",
+      "originalName": "Skaal Gloves",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX039110",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx039114-skaal-hat",
+      "name": "Шапка скалов",
+      "originalName": "Skaal Hat",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX039114",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01cda2-stalhrim-light-armor",
+      "name": "Лёгкая сталгримовая броня",
+      "originalName": "Stalhrim Light Armor",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX01CDA2",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01cd7e-stalhrim-light-boots",
+      "name": "Лёгкие сталгримовые сапоги",
+      "originalName": "Stalhrim Light Boots",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX01CD7E",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01cda5-stalhrim-light-bracers",
+      "name": "Лёгкие сталгримовые наручи",
+      "originalName": "Stalhrim Light Bracers",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX01CDA5",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01cda3-stalhrim-light-helmet",
+      "name": "Лёгкий сталгримовый шлем",
+      "originalName": "Stalhrim Light Helmet",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX01CDA3",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx026237-stalhrim-shield",
+      "name": "Сталгримовый щит",
+      "originalName": "Stalhrim Shield",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX026237",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000a6d7b-stormcloak-cuirass",
+      "name": "Кираса Братьев Бури",
+      "originalName": "Stormcloak Cuirass",
+      "type": "Лёгкая броня",
+      "formId": "000A6D7B",
+      "command": "player.additem 000A6D7B 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000a6d79-stormcloak-helmet",
+      "name": "Шлем Братьев Бури",
+      "originalName": "Stormcloak Helmet",
+      "type": "Лёгкая броня",
+      "formId": "000A6D79",
+      "command": "player.additem 000A6D79 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0008697e-stormcloak-officer-armor",
+      "name": "Офицерская броня Братьев Бури",
+      "originalName": "Stormcloak Officer Armor",
+      "type": "Лёгкая броня",
+      "formId": "0008697E",
+      "command": "player.additem 0008697E 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00086981-stormcloak-officer-boots",
+      "name": "Сапоги офицера Братьев Бури",
+      "originalName": "Stormcloak Officer Boots",
+      "type": "Лёгкая броня",
+      "formId": "00086981",
+      "command": "player.additem 00086981 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00086983-stormcloak-officer-bracers",
+      "name": "Наручи офицера Братьев Бури",
+      "originalName": "Stormcloak Officer Bracers",
+      "type": "Лёгкая броня",
+      "formId": "00086983",
+      "command": "player.additem 00086983 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00086985-stormcloak-officer-helmet",
+      "name": "Шлем офицера Братьев Бури",
+      "originalName": "Stormcloak Officer Helmet",
+      "type": "Лёгкая броня",
+      "formId": "00086985",
+      "command": "player.additem 00086985 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx0142c7-vampire-armor",
+      "name": "Доспехи вампира",
+      "originalName": "Vampire Armor",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX0142C7",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx00b5de-vampire-boots",
+      "name": "Сапоги вампира",
+      "originalName": "Vampire Boots",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX00B5DE",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01a51f-vampire-gauntlets",
+      "name": "Перчатки вампира",
+      "originalName": "Vampire Gauntlets",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX01A51F",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx00b5db-vampire-royal-armor",
+      "name": "Королевская броня вампира",
+      "originalName": "Vampire Royal Armor",
+      "type": "Лёгкая броня",
+      "formIdNote": "XX00B5DB",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0010eb5b-worn-shrouded-armor",
+      "name": "Изношенная броня Тёмного Братства",
+      "originalName": "Worn Shrouded Armor",
+      "type": "Лёгкая броня",
+      "formId": "0010EB5B",
+      "command": "player.additem 0010EB5B 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0010eb5c-worn-shrouded-boots",
+      "name": "Изношенные сапоги Тёмного Братства",
+      "originalName": "Worn Shrouded Boots",
+      "type": "Лёгкая броня",
+      "formId": "0010EB5C",
+      "command": "player.additem 0010EB5C 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0010eb5d-worn-shrouded-cowl",
+      "name": "Изношенный капюшон Тёмного Братства",
+      "originalName": "Worn Shrouded Cowl",
+      "type": "Лёгкая броня",
+      "formId": "0010EB5D",
+      "command": "player.additem 0010EB5D 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0010eb5e-worn-shrouded-gloves",
+      "name": "Изношенные перчатки Тёмного Братства",
+      "originalName": "Worn Shrouded Gloves",
+      "type": "Лёгкая броня",
+      "formId": "0010EB5E",
+      "command": "player.additem 0010EB5E 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx005759-aetherial-shield",
+      "name": "Эфирный щит",
+      "originalName": "Aetherial Shield",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX005759",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01db97-ahzidal-s-armor-of-retribution",
+      "name": "Броня возмездия Азидала",
+      "originalName": "Ahzidal's Armor of Retribution",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX01DB97",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01c655-ahzidal-s-boots-of-waterwalking",
+      "name": "Сапоги хождения по воде Азидала",
+      "originalName": "Ahzidal's Boots of Waterwalking",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX01C655",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01db99-ahzidal-s-gauntlets-of-warding",
+      "name": "Перчатки защиты Азидала",
+      "originalName": "Ahzidal's Gauntlets of Warding",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX01DB99",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01db98-ahzidal-s-helm-of-vision",
+      "name": "Шлем прозрения Азидала",
+      "originalName": "Ahzidal's Helm of Vision",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX01DB98",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000f494e-ancient-helmet-of-the-unburned",
+      "name": "Древний шлем Неподверженного огню",
+      "originalName": "Ancient Helmet of the Unburned",
+      "type": "Тяжёлая броня",
+      "formId": "000F494E",
+      "command": "player.additem 000F494E 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx00284d-auriel-s-shield",
+      "name": "Щит Ауриэля",
+      "originalName": "Auriel's Shield",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX00284D",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01cd93-bonemold-armor",
+      "name": "Костяная броня",
+      "originalName": "Bonemold Armor",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX01CD93",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01cd92-bonemold-boots",
+      "name": "Костяные сапоги",
+      "originalName": "Bonemold Boots",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX01CD92",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01cd94-bonemold-gauntlets",
+      "name": "Костяные перчатки",
+      "originalName": "Bonemold Gauntlets",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX01CD94",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx037564-bonemold-guard-armor",
+      "name": "Костяная броня стражи",
+      "originalName": "Bonemold Guard Armor",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX037564",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01cd95-bonemold-helmet",
+      "name": "Костяной шлем",
+      "originalName": "Bonemold Helmet",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX01CD95",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx037563-bonemold-pauldron-armor",
+      "name": "Костяная броня с наплечниками",
+      "originalName": "Bonemold Pauldron Armor",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX037563",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx026234-bonemold-shield",
+      "name": "Костяной щит",
+      "originalName": "Bonemold Shield",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX026234",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01cd8a-chitin-heavy-armor",
+      "name": "Тяжёлая хитиновая броня",
+      "originalName": "Chitin Heavy Armor",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX01CD8A",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01cd82-chitin-heavy-boots",
+      "name": "Тяжёлые хитиновые сапоги",
+      "originalName": "Chitin Heavy Boots",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX01CD82",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01cd8b-chitin-heavy-gauntlets",
+      "name": "Тяжёлые хитиновые перчатки",
+      "originalName": "Chitin Heavy Gauntlets",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX01CD8B",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01cd8c-chitin-heavy-helmet",
+      "name": "Тяжёлый хитиновый шлем",
+      "originalName": "Chitin Heavy Helmet",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX01CD8C",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx037b88-cultist-mask",
+      "name": "Маска культиста",
+      "originalName": "Cultist Mask",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX037B88",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx0050d0-dawnguard-full-helmet",
+      "name": "Полный шлем Стражи Рассвета",
+      "originalName": "Dawnguard Full Helmet",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX0050D0",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx00f3f7-dawnguard-heavy-armor",
+      "name": "Тяжёлая броня Стражи Рассвета",
+      "originalName": "Dawnguard Heavy Armor",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX00F3F7",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx014757-dawnguard-heavy-boots",
+      "name": "Тяжёлые сапоги Стражи Рассвета",
+      "originalName": "Dawnguard Heavy Boots",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX014757",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx014758-dawnguard-heavy-gauntlets",
+      "name": "Тяжёлые перчатки Стражи Рассвета",
+      "originalName": "Dawnguard Heavy Gauntlets",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX014758",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx0150b8-dawnguard-shield",
+      "name": "Щит Стражи Рассвета",
+      "originalName": "Dawnguard Shield",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX0150B8",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx03399c-dented-iron-shield",
+      "name": "Помятый железный щит",
+      "originalName": "Dented Iron Shield",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX03399C",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx00e8de-falmer-hardened-armor",
+      "name": "Укреплённая фалмерская броня",
+      "originalName": "Falmer Hardened Armor",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX00E8DE",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx00e8dd-falmer-hardened-boots",
+      "name": "Укреплённые фалмерские сапоги",
+      "originalName": "Falmer Hardened Boots",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX00E8DD",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx00e8df-falmer-hardened-gauntlets",
+      "name": "Укреплённые фалмерские перчатки",
+      "originalName": "Falmer Hardened Gauntlets",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX00E8DF",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx00e8e0-falmer-hardened-helm",
+      "name": "Укреплённый фалмерский шлем",
+      "originalName": "Falmer Hardened Helm",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX00E8E0",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx0023e9-falmer-heavy-armor",
+      "name": "Тяжёлая фалмерская броня",
+      "originalName": "Falmer Heavy Armor",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX0023E9",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx0023ef-falmer-heavy-boots",
+      "name": "Тяжёлые фалмерские сапоги",
+      "originalName": "Falmer Heavy Boots",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX0023EF",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx0023ed-falmer-heavy-gauntlets",
+      "name": "Тяжёлые фалмерские перчатки",
+      "originalName": "Falmer Heavy Gauntlets",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX0023ED",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx0023eb-falmer-heavy-helm",
+      "name": "Тяжёлый фалмерский шлем",
+      "originalName": "Falmer Heavy Helm",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX0023EB",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0005cbfe-general-tullius-armor",
+      "name": "Броня генерала Туллия",
+      "originalName": "General Tullius' Armor",
+      "type": "Тяжёлая броня",
+      "formId": "0005CBFE",
+      "command": "player.additem 0005CBFE 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000940d5-helm-of-winterhold",
+      "name": "Шлем Винтерхолда",
+      "originalName": "Helm of Winterhold",
+      "type": "Тяжёлая броня",
+      "formId": "000940D5",
+      "command": "player.additem 000940D5 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000295f3-helm-of-yngol",
+      "name": "Шлем Ингола",
+      "originalName": "Helm of Yngol",
+      "type": "Тяжёлая броня",
+      "formId": "000295F3",
+      "command": "player.additem 000295F3 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0009610d-imperial-helmet-closed",
+      "name": "Имперский закрытый шлем",
+      "originalName": "Imperial Helmet (Closed)",
+      "type": "Тяжёлая броня",
+      "formId": "0009610D",
+      "command": "player.additem 0009610D 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000136cf-imperial-officer-s-helmet",
+      "name": "Шлем имперского офицера",
+      "originalName": "Imperial Officer's Helmet",
+      "type": "Тяжёлая броня",
+      "formId": "000136CF",
+      "command": "player.additem 000136CF 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx03ab26-improved-bonemold-armor",
+      "name": "Улучшенная костяная броня",
+      "originalName": "Improved Bonemold Armor",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX03AB26",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx03ab25-improved-bonemold-boots",
+      "name": "Улучшенные костяные сапоги",
+      "originalName": "Improved Bonemold Boots",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX03AB25",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx03ab22-improved-bonemold-gauntlets",
+      "name": "Улучшенные костяные перчатки",
+      "originalName": "Improved Bonemold Gauntlets",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX03AB22",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx03ab23-improved-bonemold-helmet",
+      "name": "Улучшенный костяной шлем",
+      "originalName": "Improved Bonemold Helmet",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX03AB23",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx03ab24-improved-bonemold-shield",
+      "name": "Улучшенный костяной щит",
+      "originalName": "Improved Bonemold Shield",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX03AB24",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01cd97-nordic-carved-armor",
+      "name": "Резная нордская броня",
+      "originalName": "Nordic Carved Armor",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX01CD97",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01cd96-nordic-carved-boots",
+      "name": "Резные нордские сапоги",
+      "originalName": "Nordic Carved Boots",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX01CD96",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01cd98-nordic-carved-gauntlets",
+      "name": "Резные нордские перчатки",
+      "originalName": "Nordic Carved Gauntlets",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX01CD98",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx01cd99-nordic-carved-helmet",
+      "name": "Резной нордский шлем",
+      "originalName": "Nordic Carved Helmet",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX01CD99",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx026236-nordic-shield",
+      "name": "Нордский щит",
+      "originalName": "Nordic Shield",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX026236",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx012e8a-shellbug-helmet",
+      "name": "Шлем панцирника",
+      "originalName": "Shellbug Helmet",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX012E8A",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000fc5bf-targe-of-the-blooded",
+      "name": "Щит Кровавой метки",
+      "originalName": "Targe of the Blooded",
+      "type": "Тяжёлая броня",
+      "formId": "000FC5BF",
+      "command": "player.additem 000FC5BF 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000da750-the-jagged-crown",
+      "name": "Зубчатая корона",
+      "originalName": "The Jagged Crown",
+      "type": "Тяжёлая броня",
+      "formId": "000DA750",
+      "command": "player.additem 000DA750 1",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-xx038add-visage-of-mzund",
+      "name": "Лик Мзунда",
+      "originalName": "Visage of Mzund",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX038ADD",
+      "dlc": "DLC — индекс зависит от порядка загрузки",
+      "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
       "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
     }
   ],
