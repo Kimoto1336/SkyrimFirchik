@@ -6296,6 +6296,90 @@
       "quest": "Задание Divine Crusader",
       "sourceUrl": "https://elderscrolls.bethesda.net/en-NZ/news/skyrim-creation-club-now-live",
       "note": "Карточка объединяет комплектную иллюстрацию; она не заменяет отдельные записи частей брони и оружия."
+    },
+    {
+      "id": "mask-morokei",
+      "name": "Морокей",
+      "originalName": "Morokei",
+      "type": "Маски драконьих жрецов",
+      "formId": "00061C8B",
+      "description": "Маска драконьего жреца Морокея из основной игры. Значительно усиливает восстановление магии.",
+      "dlc": "Skyrim",
+      "armor": 5,
+      "weight": 4,
+      "value": 637
+    },
+    {
+      "id": "mask-vokun",
+      "name": "Вокун",
+      "originalName": "Vokun",
+      "type": "Маски драконьих жрецов",
+      "formId": "00061CC9",
+      "description": "Маска драконьего жреца Вокуна из основной игры.",
+      "dlc": "Skyrim",
+      "armor": 23,
+      "weight": 9,
+      "value": 2182
+    },
+    {
+      "id": "mask-wooden-mask",
+      "name": "Деревянная маска",
+      "originalName": "Wooden Mask",
+      "type": "Маски драконьих жрецов",
+      "formId": "00061CCA",
+      "description": "Древняя деревянная маска из Лабиринтиана. Позволяет попасть к святилищу драконьих жрецов.",
+      "dlc": "Skyrim",
+      "armor": 1,
+      "weight": 2,
+      "value": 51
+    },
+    {
+      "id": "mask-ahzidal",
+      "name": "Маска Азидала",
+      "originalName": "Ahzidal",
+      "type": "Маски драконьих жрецов",
+      "formIdNote": "XX0240FE",
+      "description": "Маска драконьего жреца Азидала из дополнения Dragonborn.",
+      "dlc": "Dragonborn",
+      "armor": 23,
+      "weight": 9,
+      "value": 1165
+    },
+    {
+      "id": "mask-dukaan",
+      "name": "Маска Дукана",
+      "originalName": "Dukaan",
+      "type": "Маски драконьих жрецов",
+      "formIdNote": "XX0240FF",
+      "description": "Маска драконьего жреца Дукана из дополнения Dragonborn.",
+      "dlc": "Dragonborn",
+      "armor": 23,
+      "weight": 9,
+      "value": 1202
+    },
+    {
+      "id": "mask-miraak",
+      "name": "Маска Мирака",
+      "originalName": "Miraak",
+      "type": "Маски драконьих жрецов",
+      "formIdNote": "XX039D2B / XX039D2E / XX039D2F / XX039FA1 / XX039FA2 / XX039FA3 — варианты по уровню и типу брони",
+      "description": "Маска Мирака из дополнения Dragonborn. В игре существуют варианты с разными Form ID, зависящими от уровня и типа брони.",
+      "dlc": "Dragonborn",
+      "armor": 27,
+      "weight": 9,
+      "value": 849
+    },
+    {
+      "id": "mask-zahkriisos",
+      "name": "Маска Захкриисоша",
+      "originalName": "Zahkriisos",
+      "type": "Маски драконьих жрецов",
+      "formIdNote": "XX024037",
+      "description": "Маска драконьего жреца Захкриисоша из дополнения Dragonborn.",
+      "dlc": "Dragonborn",
+      "armor": 23,
+      "weight": 9,
+      "value": 1239
     }
   ],
   "spells": [
