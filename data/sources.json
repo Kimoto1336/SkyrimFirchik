@@ -120,6 +120,16 @@
       "name": "UESP — Skyrim: Daedric Quests",
       "url": "https://en.uesp.net/wiki/Skyrim:Daedric_Quests",
       "purpose": "Сверка заданий и способов получения даэдрических артефактов."
+    },
+    {
+      "name": "ESO-UI — Skyrim ranged weapons, arrows and crossbows",
+      "url": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Ranged_Weapons",
+      "purpose": "Form ID и характеристики луков, арбалетов, стрел и болтов."
+    },
+    {
+      "name": "Nexus Mods Forum — Dawnguard item codes",
+      "url": "https://forums.nexusmods.com/topic/748231-anyone-found-dawnguard-item-codes-for-the-console-yet/",
+      "purpose": "Сверка Form ID Dawnguard bolts, arrows и crossbow ammo; коды хранятся как load-order dependent."
     }
   ]
 }
