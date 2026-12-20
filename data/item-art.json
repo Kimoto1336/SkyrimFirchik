@@ -6648,32 +6648,22 @@
       "detailImageUrl": "https://img.eso-ui.com/e/e1/Skyrim_Blades_Boots.webp"
     },
     "armor-0004b28d-blades-gauntlets": {
-      "imageUrl": "https://images.uesp.net/a/ac/SR-icon-armor-Blades_Gauntlets.png",
+      "imageUrl": "https://images.uesp.net/5/5c/SR-icon-armor-BladesGauntlets.png",
       "imageType": "icon",
       "alt": "Игровая инвентарная иконка Skyrim: Перчатки Клинков.",
       "credit": "UESP",
       "sourceName": "UESP — Blades Gauntlets",
       "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Blades_Gauntlets",
-      "sourceTitle": "Страница предмета Blades Gauntlets в UESP",
-      "fallbackImageUrls": [
-        "https://images.uesp.net/5/5c/SR-icon-armor-BladesGauntlets.png",
-        "https://en.uesp.net/wiki/Special:FilePath/SR-icon-armor-Blades_Gauntlets.png",
-        "https://en.uesp.net/wiki/Special:FilePath/SR-icon-armor-BladesGauntlets.png"
-      ]
+      "sourceTitle": "Страница предмета Blades Gauntlets в UESP"
     },
     "armor-0004b28f-blades-helmet": {
-      "imageUrl": "https://images.uesp.net/c/cb/SR-icon-armor-Blades_Helmet.png",
+      "imageUrl": "https://images.uesp.net/0/0e/SR-icon-armor-BladesHelmet.png",
       "imageType": "icon",
       "alt": "Игровая инвентарная иконка Skyrim: Шлем Клинков.",
       "credit": "UESP",
       "sourceName": "UESP — Blades Helmet",
       "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Blades_Helmet",
-      "sourceTitle": "Страница предмета Blades Helmet в UESP",
-      "fallbackImageUrls": [
-        "https://images.uesp.net/0/0e/SR-icon-armor-BladesHelmet.png",
-        "https://en.uesp.net/wiki/Special:FilePath/SR-icon-armor-Blades_Helmet.png",
-        "https://en.uesp.net/wiki/Special:FilePath/SR-icon-armor-BladesHelmet.png"
-      ]
+      "sourceTitle": "Страница предмета Blades Helmet в UESP"
     },
     "armor-0004f912-blades-shield": {
       "imageUrl": "https://img.eso-ui.com/thumb/0/0b/Skyrim_Blades_Shield.webp/128px-Skyrim_Blades_Shield.webp",
@@ -6705,18 +6695,13 @@
       "detailImageUrl": "https://img.eso-ui.com/4/46/Skyrim_Falmer_Boots.webp"
     },
     "armor-000b83cf-falmer-gauntlets": {
-      "imageUrl": "https://images.uesp.net/5/5f/SR-icon-armor-Falmer_Gauntlets.png",
+      "imageUrl": "https://images.uesp.net/f/f6/SR-icon-armor-FalmerGauntlets.png",
       "imageType": "icon",
       "alt": "Игровая инвентарная иконка Skyrim: Фалмерские перчатки.",
       "credit": "UESP",
       "sourceName": "UESP — Falmer Gauntlets",
       "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Falmer_Gauntlets",
-      "sourceTitle": "Страница предмета Falmer Gauntlets в UESP",
-      "fallbackImageUrls": [
-        "https://images.uesp.net/f/f6/SR-icon-armor-FalmerGauntlets.png",
-        "https://en.uesp.net/wiki/Special:FilePath/SR-icon-armor-Falmer_Gauntlets.png",
-        "https://en.uesp.net/wiki/Special:FilePath/SR-icon-armor-FalmerGauntlets.png"
-      ]
+      "sourceTitle": "Страница предмета Falmer Gauntlets в UESP"
     },
     "armor-0004c3cb-falmer-helmet": {
       "imageUrl": "https://images1.wikia.nocookie.net/__cb20121010205248/elderscrolls/images/7/76/Falmer_Helmet.png",
@@ -6767,18 +6752,14 @@
       "detailImageUrl": "https://img.eso-ui.com/0/01/Skyrim_Steel_Imperial_Gauntlets.webp"
     },
     "armor-00013edc-imperial-helmet": {
-      "imageUrl": "https://images.uesp.net/b/bb/SR-icon-armor-Imperial_Helmet.png",
-      "imageType": "icon",
-      "alt": "Игровая инвентарная иконка Skyrim: Имперский шлем.",
-      "credit": "UESP",
-      "sourceName": "UESP — Imperial Helmet",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Imperial_Helmet",
-      "sourceTitle": "Страница предмета Imperial Helmet в UESP",
-      "fallbackImageUrls": [
-        "https://images.uesp.net/2/2d/SR-icon-armor-ImperialHelmet.png",
-        "https://en.uesp.net/wiki/Special:FilePath/SR-icon-armor-Imperial_Helmet.png",
-        "https://en.uesp.net/wiki/Special:FilePath/SR-icon-armor-ImperialHelmet.png"
-      ]
+      "imageUrl": "https://duskworld.ru/images/skyrim/helmets/Imperial-Helmets.png",
+      "imageType": "model",
+      "alt": "Игровая модель Skyrim: Имперский шлем.",
+      "credit": "Bethesda / DuskWorld",
+      "sourceName": "DuskWorld — Imperial Helmet",
+      "sourceUrl": "https://duskworld.ru/skyrim/helmets.php",
+      "sourceTitle": "Шлемы в Скайриме — DuskWorld",
+      "detailImageUrl": "https://duskworld.ru/images/skyrim/helmets/Imperial-Helmet.png"
     },
     "armor-000135ba-imperial-shield": {
       "imageUrl": "https://img.eso-ui.com/thumb/3/3e/Skyrim_Imperial_Shield.webp/128px-Skyrim_Imperial_Shield.webp",
@@ -6850,18 +6831,13 @@
       "detailImageUrl": "https://img.eso-ui.com/0/0c/Skyrim_Ancient_Nord_Boots.webp"
     },
     "armor-00056b17-ancient-nord-gauntlets": {
-      "imageUrl": "https://images.uesp.net/2/2f/SR-icon-armor-Ancient_Nord_Gauntlets.png",
+      "imageUrl": "https://images.uesp.net/e/ee/SR-icon-armor-AncientNordGauntlets.png",
       "imageType": "icon",
       "alt": "Игровая инвентарная иконка Skyrim: Древние нордские перчатки.",
       "credit": "UESP",
       "sourceName": "UESP — Ancient Nord Gauntlets",
       "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ancient_Nord_Gauntlets",
-      "sourceTitle": "Страница предмета Ancient Nord Gauntlets в UESP",
-      "fallbackImageUrls": [
-        "https://images.uesp.net/e/ee/SR-icon-armor-AncientNordGauntlets.png",
-        "https://en.uesp.net/wiki/Special:FilePath/SR-icon-armor-Ancient_Nord_Gauntlets.png",
-        "https://en.uesp.net/wiki/Special:FilePath/SR-icon-armor-AncientNordGauntlets.png"
-      ]
+      "sourceTitle": "Страница предмета Ancient Nord Gauntlets в UESP"
     },
     "armor-00056a9e-ancient-nord-helmet": {
       "imageUrl": "https://vignette.wikia.nocookie.net/elderscrolls/images/b/b6/Ancient_Nord_Helmet.png/revision/latest/scale-to-width-down/2000?cb=20170829105209",
@@ -8138,18 +8114,14 @@
       "detailImageUrl": "https://img.eso-ui.com/1/18/Skyrim_Dawnguard_Heavy_Boots.webp"
     },
     "armor-xx014758-dawnguard-heavy-gauntlets": {
-      "imageUrl": "https://images.uesp.net/0/04/SR-icon-armor-Dawnguard_Heavy_Gauntlets.png",
-      "imageType": "icon",
-      "alt": "Игровая инвентарная иконка Skyrim: Тяжёлые перчатки Стражи Рассвета.",
-      "credit": "UESP",
-      "sourceName": "UESP — Dawnguard Heavy Gauntlets",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Dawnguard_Heavy_Gauntlets",
-      "sourceTitle": "Страница предмета Dawnguard Heavy Gauntlets в UESP",
-      "fallbackImageUrls": [
-        "https://images.uesp.net/f/f9/SR-icon-armor-DawnguardHeavyGauntlets.png",
-        "https://en.uesp.net/wiki/Special:FilePath/SR-icon-armor-Dawnguard_Heavy_Gauntlets.png",
-        "https://en.uesp.net/wiki/Special:FilePath/SR-icon-armor-DawnguardHeavyGauntlets.png"
-      ]
+      "imageUrl": "https://img.eso-ui.com/thumb/4/4c/Skyrim_Dawnguard_Heavy_Gauntlets.webp/128px-Skyrim_Dawnguard_Heavy_Gauntlets.webp",
+      "imageType": "model",
+      "alt": "Игровая модель Skyrim: Тяжёлые перчатки Стражи Рассвета.",
+      "credit": "Bethesda / ESO-UI Wiki",
+      "sourceName": "ESO-UI Wiki — Dawnguard Heavy Gauntlets",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Dawnguard_Heavy_Gauntlets",
+      "sourceTitle": "Источник изображения: Dawnguard Heavy Gauntlets (ESO-UI Wiki)",
+      "detailImageUrl": "https://img.eso-ui.com/4/4c/Skyrim_Dawnguard_Heavy_Gauntlets.webp"
     },
     "armor-xx0150b8-dawnguard-shield": {
       "imageUrl": "https://img.eso-ui.com/thumb/8/80/Skyrim_Dawnguard_Shield.webp/128px-Skyrim_Dawnguard_Shield.webp",
@@ -8349,19 +8321,14 @@
       "sourceTitle": "Изображение Imperial Helmet (Closed)"
     },
     "armor-000136cf-imperial-officer-s-helmet": {
-      "imageUrl": "https://images.uesp.net/a/aa/SR-icon-armor-Imperial_Officers_Helmet.png",
-      "imageType": "icon",
-      "alt": "Игровая инвентарная иконка Skyrim: Шлем имперского офицера.",
-      "credit": "UESP",
-      "sourceName": "UESP — Imperial Officer's Helmet",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Imperial_Officer%27s_Helmet",
-      "sourceTitle": "Страница предмета Imperial Officer's Helmet в UESP",
-      "fallbackImageUrls": [
-        "https://images.uesp.net/1/16/SR-icon-armor-ImperialOfficersHelmet.png",
-        "https://images.uesp.net/5/56/SR-icon-armor-Imperial_Officer's_Helmet.png",
-        "https://en.uesp.net/wiki/Special:FilePath/SR-icon-armor-Imperial_Officers_Helmet.png",
-        "https://en.uesp.net/wiki/Special:FilePath/SR-icon-armor-ImperialOfficersHelmet.png"
-      ]
+      "imageUrl": "https://duskworld.ru/images/skyrim/helmets/Imperial-Officers-Helmets.png",
+      "imageType": "model",
+      "alt": "Игровая модель Skyrim: Шлем имперского офицера.",
+      "credit": "Bethesda / DuskWorld",
+      "sourceName": "DuskWorld — Imperial Officer's Helmet",
+      "sourceUrl": "https://duskworld.ru/skyrim/helmets.php",
+      "sourceTitle": "Шлемы в Скайриме — DuskWorld",
+      "detailImageUrl": "https://duskworld.ru/images/skyrim/helmets/Imperial-Officers-Helmet.png"
     },
     "armor-xx03ab26-improved-bonemold-armor": {
       "imageUrl": "https://img.eso-ui.com/thumb/b/bf/Skyrim_Improved_Bonemold_Armor.webp/128px-Skyrim_Improved_Bonemold_Armor.webp",
