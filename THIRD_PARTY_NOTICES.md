@@ -23,3 +23,7 @@ The Elder Scrolls, Skyrim, Anniversary Edition, Bethesda, ZeniMax and related na
 ## Form ID caveat
 
 Form IDs with `XX` or `FExxx` prefixes are load-order dependent. They are shown as reference patterns only and are not universal executable IDs. The game console can reveal the local ID for an installed item using `help "Item Name" 0`.
+
+## Original catalog icon artwork
+
+`assets/icons/skyrim.svg` contains original vector glyphs drawn specifically for SkyrimFirchik to distinguish weapon classes, armor slots, ammunition, alchemy and magic schools. These are not extracted Bethesda game textures or redistributed mod assets. They are visual category markers in a restrained Skyrim-inspired inventory style; an icon indicates the item's class or magic school, not a unique 3D render of the exact item.
