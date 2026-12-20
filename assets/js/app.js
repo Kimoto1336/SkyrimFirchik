@@ -263,9 +263,14 @@
         ? '<a data-art-source href="' + sourceUrl + '" target="_blank" rel="noopener noreferrer" title="' +
           esc(artwork.sourceTitle || 'Открыть первоисточник') + '">' + sourceName + ' ↗</a>'
         : '';
+      const fallbackUrls = Array.isArray(artwork.fallbackImageUrls)
+        ? artwork.fallbackImageUrls.filter((url) => typeof url === 'string' && url && url !== artwork.imageUrl)
+        : [];
       return '<figure class="' + frameClass + '" data-icon="' + iconKey + '" data-material="' + material + '">' +
         '<img src="' + esc(artwork.imageUrl) + '" alt="' + esc(artwork.alt || item.name) +
-        '" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(&quot;is-missing&quot;);this.nextElementSibling.hidden=false">' +
+        '" data-fallback-urls="' + esc(fallbackUrls.join('|')) +
+        '" loading="lazy" decoding="async" referrerpolicy="strict-origin-when-cross-origin" ' +
+        'onerror="var urls=(this.dataset.fallbackUrls||&quot;&quot;).split(&quot;|&quot;).filter(Boolean);if(urls.length){this.dataset.fallbackUrls=urls.slice(1).join(&quot;|&quot;);this.src=urls[0];}else{this.parentNode.classList.add(&quot;is-missing&quot;);this.nextElementSibling.hidden=false;}">' +
         fallback +
         '<figcaption><span>' + visualLabel + ' · ' + credit + '</span>' + sourceLink +
         '</figcaption></figure>';
