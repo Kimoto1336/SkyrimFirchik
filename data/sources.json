@@ -55,6 +55,16 @@
       "name": "UESP — Skyrim: Ingredients",
       "url": "https://en.uesp.net/wiki/Skyrim:Ingredients",
       "purpose": "Первичный справочник по ингредиентам и алхимическим эффектам."
+    },
+    {
+      "name": "Skyrim Commands — Spell & Shout IDs",
+      "url": "https://skyrimcommands.com/spells",
+      "purpose": "Сверка Form ID заклинаний, слов драконьих криков и переменных DLC-кодов."
+    },
+    {
+      "name": "UESP — Skyrim: Spells",
+      "url": "https://en.uesp.net/wiki/Skyrim:Spells",
+      "purpose": "Справочник школ магии и игровых заклинаний."
     }
   ]
 }
