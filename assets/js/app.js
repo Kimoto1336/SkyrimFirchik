@@ -260,7 +260,7 @@
         : '';
       return '<figure class="' + frameClass + '" data-icon="' + iconKey + '" data-material="' + material + '">' +
         '<img src="' + esc(artwork.imageUrl) + '" alt="' + esc(artwork.alt || item.name) +
-        '" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(&quot;is-missing&quot;)">' +
+        '" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(&quot;is-missing&quot;);this.nextElementSibling.hidden=false">' +
         fallback +
         '<figcaption><span>' + visualLabel + ' · ' + credit + '</span>' + sourceLink +
         '</figcaption></figure>';
