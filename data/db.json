@@ -1,1 +1,4304 @@
-{"meta":{"title":"SkyrimFirchik — Skyrim Anniversary Edition","edition":"The Elder Scrolls V: Skyrim Anniversary Edition","schemaVersion":1,"regions":[{"id":"whiterun","name":"Вайтран и окрестности","description":"Вайтран, Ривервуд и центральные земли."},{"id":"reach","name":"Предел","description":"Маркарт и западные горные районы."},{"id":"pale","name":"Белый Берег","description":"Данстар и северные земли."},{"id":"winterhold","name":"Винтерхолд","description":"Коллегия Винтерхолда и северо-восток."},{"id":"rift","name":"Разлом","description":"Рифтен и юго-восточные земли."},{"id":"haafingar","name":"Хаафингар","description":"Солитьюд и северо-западное побережье."},{"id":"falkreath","name":"Фолкрит","description":"Южные леса."},{"id":"eastmarch","name":"Истмарк","description":"Виндхельм и восточные земли."}]},"commands":[{"id":"tgm","name":"Режим бога","command":"tgm","category":"Персонаж"},{"id":"tcl","name":"Прохождение сквозь объекты","command":"tcl","category":"Мир"},{"id":"tmm","name":"Метки на карте","command":"tmm 1","category":"Мир"},{"id":"showracemenu","name":"Редактор персонажа","command":"showracemenu","category":"Персонаж"},{"id":"psb","name":"Все заклинания","command":"psb","category":"Магия"},{"id":"level","name":"Повышение уровня","command":"player.advlevel","category":"Персонаж"},{"id":"gold","name":"Добавить золото","command":"player.additem 0000000F 1000","category":"Предметы"}],"weapons":[{"id":"iron-sword","name":"Железный меч","originalName":"Iron Sword","type":"Одноручные мечи","damage":7,"weight":9,"value":25,"formId":"00012EB7","description":"Обычный одноручный меч из железа.","region":"whiterun"},{"id":"steel-sword","name":"Стальной меч","originalName":"Steel Sword","type":"Одноручные мечи","damage":8,"weight":10,"value":45,"formId":"00013989","description":"Распространённый стальной меч.","region":"whiterun"},{"id":"daedric-sword","name":"Даэдрический меч","originalName":"Daedric Sword","type":"Одноручные мечи","damage":14,"weight":16,"value":1250,"formId":"000139B9","description":"Мощный одноручный меч даэдрического качества.","region":"rift"},{"id":"dawnbreaker","name":"Сияние Рассвета","originalName":"Dawnbreaker","type":"Одноручные мечи","damage":12,"weight":10,"value":740,"formId":"0004E4EE","description":"Артефакт Меридии, особенно полезный против нежити.","region":"haafingar","quest":"Рассвет"},{"id":"zephyr","name":"Зефир","originalName":"Zephyr","type":"Луки","damage":12,"weight":10,"value":670,"formIdNote":"XX00CFB6","dlc":"Dawnguard","description":"Двемерский лук с повышенной скоростью натяжения.","region":"reach"},{"id":"ebony-blade","name":"Эбонитовый клинок","originalName":"Ebony Blade","type":"Двуручные мечи","damage":11,"weight":10,"value":2000,"formId":"0004A38F","description":"Даэдрический артефакт Мефалы.","region":"whiterun"}],"armor":[{"id":"iron-helmet","name":"Железный шлем","originalName":"Iron Helmet","type":"Шлемы","armor":15,"weight":5,"value":60,"description":"Базовый тяжёлый шлем из железа.","region":"whiterun"},{"id":"steel-armor","name":"Стальная броня","originalName":"Steel Armor","type":"Тяжёлая броня","armor":31,"weight":35,"value":275,"description":"Классический комплект тяжёлой брони.","region":"whiterun"},{"id":"ebony-armor","name":"Эбонитовая броня","originalName":"Ebony Armor","type":"Тяжёлая броня","armor":43,"weight":38,"value":1500,"formId":"00013961","description":"Тяжёлая броня из эбонита.","region":"eastmarch"},{"id":"glass-armor","name":"Стеклянная броня","originalName":"Glass Armor","type":"Лёгкая броня","armor":38,"weight":7,"value":900,"formId":"00013939","description":"Лёгкая броня из стеклянного материала.","region":"rift"}],"spells":[{"id":"flames","name":"Пламя","originalName":"Flames","school":"Разрушение","level":"Новичок","effect":"Огненный урон","description":"Непрерывный поток огня на короткой дистанции."},{"id":"healing","name":"Исцеление","originalName":"Healing","school":"Восстановление","level":"Новичок","effect":"Восстановление здоровья","description":"Восстанавливает здоровье заклинателя."},{"id":"unrelenting-force","name":"Безжалостная сила","originalName":"Unrelenting Force","school":"Крик","level":"Три слова","effect":"Отбрасывание","description":"Драконий крик, отбрасывающий противников."},{"id":"become-ethereal","name":"Становление эфиром","originalName":"Become Ethereal","school":"Крик","level":"Три слова","effect":"Временная неуязвимость","description":"На время делает героя неуязвимым к обычным повреждениям."}],"alchemy":[{"id":"blue-mountain-flower","name":"Голубой горноцвет","originalName":"Blue Mountain Flower","type":"Ингредиент","effects":["Восстановление здоровья","Усиление призыва","Усиление здоровья","Повреждение регенерации магии"],"description":"Распространённый цветок, растущий вдоль дорог и в предгорьях."},{"id":"wheat","name":"Пшеница","originalName":"Wheat","type":"Ингредиент","effects":["Восстановление здоровья","Усиление здоровья","Повреждение регенерации выносливости","Длительное повреждение магии"],"description":"Сельскохозяйственный ингредиент, встречающийся на фермах."},{"id":"giants-toe","name":"Палец великана","originalName":"Giant's Toe","type":"Ингредиент","effects":["Повреждение выносливости","Усиление здоровья","Увеличение переносимого веса","Повреждение регенерации выносливости"],"description":"Редкий алхимический ингредиент, добываемый с великанов."},{"id":"salmon-roe","name":"Икра лосося","originalName":"Salmon Roe","type":"Ингредиент","effects":["Восстановление выносливости","Водное дыхание","Усиление магии","Регенерация магии"],"description":"Ингредиент из прыгающего лосося; добавлен дополнением Hearthfire.","dlc":"Hearthfire","formIdNote":"XX003545"}],"collectibles":[{"id":"barenziah-stones","name":"Камни Барензии","type":"Коллекция","category":"Редкие предметы","description":"24 камня, разбросанных по Скайриму; полный набор связан с Гильдией воров.","location":"Разные локации Скайрима","region":"whiterun"},{"id":"dragon-priest-masks","name":"Маски драконьих жрецов","type":"Коллекция","category":"Артефакты","description":"Особые маски, которые можно получить у драконьих жрецов в древних гробницах.","location":"Нордские руины","region":"pale"},{"id":"black-books","name":"Чёрные книги","type":"Коллекция","category":"Книги","description":"Даэдрические книги, связанные с Хермеусом Морой и Солстхеймом.","location":"Солстхейм","region":"eastmarch","dlc":"Dragonborn"}],"companions":[{"id":"lydia","name":"Лидия","race":"Норд","role":"Воин","location":"Драконий Предел, Вайтран","description":"Хускарл ярла Балгруфа; может сопровождать Довакина после получения титула тана Вайтрана.","region":"whiterun"},{"id":"faendal","name":"Фендал","race":"Босмер","role":"Лучник","location":"Ривервуд","description":"Лучник из Ривервуда, доступный в спутники после разрешения конфликта со Свеном.","region":"whiterun"},{"id":"serana","name":"Серана","race":"Вампир","role":"Некромант","location":"Крепость Волкихар","description":"Сюжетный персонаж дополнения Dawnguard.","region":"haafingar","dlc":"Dawnguard"}]}
+{
+  "meta": {
+    "title": "SkyrimFirchik — Skyrim Anniversary Edition",
+    "edition": "The Elder Scrolls V: Skyrim Anniversary Edition",
+    "schemaVersion": 1,
+    "regions": [
+      {
+        "id": "whiterun",
+        "name": "Вайтран и окрестности",
+        "description": "Вайтран, Ривервуд и центральные земли."
+      },
+      {
+        "id": "reach",
+        "name": "Предел",
+        "description": "Маркарт и западные горные районы."
+      },
+      {
+        "id": "pale",
+        "name": "Белый Берег",
+        "description": "Данстар и северные земли."
+      },
+      {
+        "id": "winterhold",
+        "name": "Винтерхолд",
+        "description": "Коллегия Винтерхолда и северо-восток."
+      },
+      {
+        "id": "rift",
+        "name": "Разлом",
+        "description": "Рифтен и юго-восточные земли."
+      },
+      {
+        "id": "haafingar",
+        "name": "Хаафингар",
+        "description": "Солитьюд и северо-западное побережье."
+      },
+      {
+        "id": "falkreath",
+        "name": "Фолкрит",
+        "description": "Южные леса."
+      },
+      {
+        "id": "eastmarch",
+        "name": "Истмарк",
+        "description": "Виндхельм и восточные земли."
+      }
+    ]
+  },
+  "commands": [
+    {
+      "id": "tgm",
+      "name": "Режим бога",
+      "command": "tgm",
+      "category": "Персонаж"
+    },
+    {
+      "id": "tcl",
+      "name": "Прохождение сквозь объекты",
+      "command": "tcl",
+      "category": "Мир"
+    },
+    {
+      "id": "tmm",
+      "name": "Метки на карте",
+      "command": "tmm 1",
+      "category": "Мир"
+    },
+    {
+      "id": "showracemenu",
+      "name": "Редактор персонажа",
+      "command": "showracemenu",
+      "category": "Персонаж"
+    },
+    {
+      "id": "psb",
+      "name": "Все заклинания",
+      "command": "psb",
+      "category": "Магия"
+    },
+    {
+      "id": "level",
+      "name": "Повышение уровня",
+      "command": "player.advlevel",
+      "category": "Персонаж"
+    },
+    {
+      "id": "gold",
+      "name": "Добавить золото",
+      "command": "player.additem 0000000F 1000",
+      "category": "Предметы"
+    }
+  ],
+  "weapons": [
+    {
+      "id": "weapon-00012eb7-iron-sword",
+      "name": "Железный меч",
+      "originalName": "Iron Sword",
+      "type": "Одноручные мечи",
+      "formId": "00012EB7",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00013989-steel-sword",
+      "name": "Стальной меч",
+      "originalName": "Steel Sword",
+      "type": "Одноручные мечи",
+      "formId": "00013989",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139b9-daedric-sword",
+      "name": "Даэдрический меч",
+      "originalName": "Daedric Sword",
+      "type": "Одноручные мечи",
+      "formId": "000139B9",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0004e4ee-dawnbreaker",
+      "name": "Сияние Рассвета",
+      "originalName": "Dawnbreaker",
+      "type": "Одноручные мечи",
+      "formId": "0004E4EE",
+      "note": "Артефакт Меридии.",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-xx00cfb6-zephyr",
+      "name": "Зефир",
+      "originalName": "Zephyr",
+      "type": "Луки",
+      "formIdNote": "XX00CFB6",
+      "dlc": "Dawnguard",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0004a38f-ebony-blade",
+      "name": "Эбонитовый клинок",
+      "originalName": "Ebony Blade",
+      "type": "Двуручные мечи",
+      "formId": "0004A38F",
+      "note": "Даэдрический артефакт Мефалы.",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0001397e-iron-dagger",
+      "name": "Железный кинжал",
+      "originalName": "Iron Dagger",
+      "type": "Кинжалы",
+      "formId": "0001397E",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00013986-steel-dagger",
+      "name": "Стальной кинжал",
+      "originalName": "Steel Dagger",
+      "type": "Кинжалы",
+      "formId": "00013986",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0001398e-orcish-dagger",
+      "name": "Орочий кинжал",
+      "originalName": "Orcish Dagger",
+      "type": "Кинжалы",
+      "formId": "0001398E",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00013996-dwarven-dagger",
+      "name": "Двемерский кинжал",
+      "originalName": "Dwarven Dagger",
+      "type": "Кинжалы",
+      "formId": "00013996",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0001399e-elven-dagger",
+      "name": "Эльфийский кинжал",
+      "originalName": "Elven Dagger",
+      "type": "Кинжалы",
+      "formId": "0001399E",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139a6-glass-dagger",
+      "name": "Стеклянный кинжал",
+      "originalName": "Glass Dagger",
+      "type": "Кинжалы",
+      "formId": "000139A6",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139ae-ebony-dagger",
+      "name": "Эбонитовый кинжал",
+      "originalName": "Ebony Dagger",
+      "type": "Кинжалы",
+      "formId": "000139AE",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139b6-daedric-dagger",
+      "name": "Даэдрический кинжал",
+      "originalName": "Daedric Dagger",
+      "type": "Кинжалы",
+      "formId": "000139B6",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00043e1e-alessandra-s-dagger",
+      "name": "Кинжал Алессандры",
+      "originalName": "Alessandra's Dagger",
+      "type": "Кинжалы",
+      "formId": "00043E1E",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0009ccdc-blade-of-woe",
+      "name": "Клинок Горя",
+      "originalName": "Blade of Woe",
+      "type": "Кинжалы",
+      "formId": "0009CCDC",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00079b1d-blade-of-sacrifice",
+      "name": "Клинок Жертвоприношения",
+      "originalName": "Blade of Sacrifice",
+      "type": "Кинжалы",
+      "formId": "00079B1D",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000a4dce-bloodthorn",
+      "name": "Кровавый шип",
+      "originalName": "Bloodthorn",
+      "type": "Кинжалы",
+      "formId": "000A4DCE",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000ecd54-borvir-s-dagger",
+      "name": "Кинжал Борвира",
+      "originalName": "Borvir's Dagger",
+      "type": "Кинжалы",
+      "formId": "000ECD54",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0001c1fe-dragon-priest-dagger",
+      "name": "Кинжал драконьего жреца",
+      "originalName": "Dragon Priest Dagger",
+      "type": "Кинжалы",
+      "formId": "0001C1FE",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000d0758-kahvozein-s-fang",
+      "name": "Клык Кавозеина",
+      "originalName": "Kahvozein's Fang",
+      "type": "Кинжалы",
+      "formId": "000D0758",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0006a13c-keening",
+      "name": "Пронзатель",
+      "originalName": "Keening",
+      "type": "Кинжалы",
+      "formId": "0006A13C",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000240d2-mehrunes-razor",
+      "name": "Бритва Мерунеса",
+      "originalName": "Mehrunes' Razor",
+      "type": "Кинжалы",
+      "formId": "000240D2",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0001c492-nettlebane",
+      "name": "Крапивник",
+      "originalName": "Nettlebane",
+      "type": "Кинжалы",
+      "formId": "0001C492",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000426c8-shiv",
+      "name": "Заточка",
+      "originalName": "Shiv",
+      "type": "Кинжалы",
+      "formId": "000426C8",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0009f25d-skyforge-steel-dagger",
+      "name": "Небесный стальной кинжал",
+      "originalName": "Skyforge Steel Dagger",
+      "type": "Кинжалы",
+      "formId": "0009F25D",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000b994e-valdr-s-lucky-dagger",
+      "name": "Счастливый кинжал Вальдра",
+      "originalName": "Valdr's Lucky Dagger",
+      "type": "Кинжалы",
+      "formId": "000B994E",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00013991-orcish-sword",
+      "name": "Орочий меч",
+      "originalName": "Orcish Sword",
+      "type": "Одноручные мечи",
+      "formId": "00013991",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00013999-dwarven-sword",
+      "name": "Двемерский меч",
+      "originalName": "Dwarven Sword",
+      "type": "Одноручные мечи",
+      "formId": "00013999",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139a1-elven-sword",
+      "name": "Эльфийский меч",
+      "originalName": "Elven Sword",
+      "type": "Одноручные мечи",
+      "formId": "000139A1",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139a9-glass-sword",
+      "name": "Стеклянный меч",
+      "originalName": "Glass Sword",
+      "type": "Одноручные мечи",
+      "formId": "000139A9",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139b1-ebony-sword",
+      "name": "Эбонитовый меч",
+      "originalName": "Ebony Sword",
+      "type": "Одноручные мечи",
+      "formId": "000139B1",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0002c66f-ancient-nord-sword",
+      "name": "Древний нордский меч",
+      "originalName": "Ancient Nord Sword",
+      "type": "Одноручные мечи",
+      "formId": "0002C66F",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0003aeb9-blades-sword",
+      "name": "Меч Клинков",
+      "originalName": "Blades Sword",
+      "type": "Одноручные мечи",
+      "formId": "0003AEB9",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000c1989-bolar-s-oathblade",
+      "name": "Клятвенный клинок Болара",
+      "originalName": "Bolar's Oathblade",
+      "type": "Одноручные мечи",
+      "formId": "000C1989",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f8318-chillrend",
+      "name": "Хладнокровие",
+      "originalName": "Chillrend",
+      "type": "Одноручные мечи",
+      "formId": "000F8318",
+      "note": "Уровневая версия: Form ID меняется в зависимости от уровня получения.",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f71d0-dragonbane",
+      "name": "Погибель драконов",
+      "originalName": "Dragonbane",
+      "type": "Одноручные мечи",
+      "formId": "000F71D0",
+      "note": "Уровневая версия: несколько Form ID.",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f71dd-drainheart-sword",
+      "name": "Меч Поглотителя сердец",
+      "originalName": "Drainheart Sword",
+      "type": "Одноручные мечи",
+      "formId": "000F71DD",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0008ffdf-eduj",
+      "name": "Эдуж",
+      "originalName": "Eduj",
+      "type": "Одноручные мечи",
+      "formId": "0008FFDF",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0002e6d1-falmer-sword",
+      "name": "Фалмерский меч",
+      "originalName": "Falmer Sword",
+      "type": "Одноручные мечи",
+      "formId": "0002E6D1",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000cade9-forsworn-sword",
+      "name": "Меч Изгоев",
+      "originalName": "Forsworn Sword",
+      "type": "Одноручные мечи",
+      "formId": "000CADE9",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000ab702-gauldur-blackblade",
+      "name": "Чёрный клинок Голдура",
+      "originalName": "Gauldur Blackblade",
+      "type": "Одноручные мечи",
+      "formId": "000AB702",
+      "note": "Уровневая версия: Form ID меняется в зависимости от уровня.",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00094a2b-ghostblade",
+      "name": "Призрачный клинок",
+      "originalName": "Ghostblade",
+      "type": "Одноручные мечи",
+      "formId": "00094A2B",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-xx0067cf-harkon-s-sword",
+      "name": "Меч Харкона",
+      "originalName": "Harkon's Sword",
+      "type": "Одноручные мечи",
+      "formIdNote": "XX0067CF",
+      "dlc": "Dawnguard",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00068976-hjalti-s-sword",
+      "name": "Меч Хьялти",
+      "originalName": "Hjalti's Sword",
+      "type": "Одноручные мечи",
+      "formId": "00068976",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0005bf14-honed-ancient-nord-sword",
+      "name": "Закалённый древний нордский меч",
+      "originalName": "Honed Ancient Nord Sword",
+      "type": "Одноручные мечи",
+      "formId": "0005BF14",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000135b8-imperial-sword",
+      "name": "Имперский меч",
+      "originalName": "Imperial Sword",
+      "type": "Одноручные мечи",
+      "formId": "000135B8",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f6527-nightingale-blade",
+      "name": "Клинок Соловья",
+      "originalName": "Nightingale Blade",
+      "type": "Одноручные мечи",
+      "formId": "000F6527",
+      "note": "Уровневая версия: Form ID меняется в зависимости от уровня.",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00068c7b-nord-hero-sword",
+      "name": "Меч нордского героя",
+      "originalName": "Nord Hero Sword",
+      "type": "Одноручные мечи",
+      "formId": "00068C7B",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000771b9-phantom-sword",
+      "name": "Призрачный меч",
+      "originalName": "Phantom Sword",
+      "type": "Одноручные мечи",
+      "formId": "000771B9",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000ab85d-queen-freydis-s-sword",
+      "name": "Меч королевы Фрейдис",
+      "originalName": "Queen Freydis's Sword",
+      "type": "Одноручные мечи",
+      "formId": "000AB85D",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000ab703-red-eagle-s-bane",
+      "name": "Погибель Красного Орла",
+      "originalName": "Red Eagle's Bane",
+      "type": "Одноручные мечи",
+      "formId": "000AB703",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0009fd50-red-eagle-s-fury",
+      "name": "Ярость Красного Орла",
+      "originalName": "Red Eagle's Fury",
+      "type": "Одноручные мечи",
+      "formId": "0009FD50",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0007a91a-scimitar",
+      "name": "Скимитар",
+      "originalName": "Scimitar",
+      "type": "Одноручные мечи",
+      "formId": "0007A91A",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0010aa19-silver-sword",
+      "name": "Серебряный меч",
+      "originalName": "Silver Sword",
+      "type": "Одноручные мечи",
+      "formId": "0010AA19",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0009f25c-skyforge-steel-sword",
+      "name": "Небесный стальной меч",
+      "originalName": "Skyforge Steel Sword",
+      "type": "Одноручные мечи",
+      "formId": "0009F25C",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0006ea8b-windshear",
+      "name": "Ветровой порез",
+      "originalName": "Windshear",
+      "type": "Одноручные мечи",
+      "formId": "0006EA8B",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0001359d-iron-greatsword",
+      "name": "Железный двуручный меч",
+      "originalName": "Iron Greatsword",
+      "type": "Двуручные мечи",
+      "formId": "0001359D",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00013987-steel-greatsword",
+      "name": "Стальной двуручный меч",
+      "originalName": "Steel Greatsword",
+      "type": "Двуручные мечи",
+      "formId": "00013987",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0001398f-orcish-greatsword",
+      "name": "Орочий двуручный меч",
+      "originalName": "Orcish Greatsword",
+      "type": "Двуручные мечи",
+      "formId": "0001398F",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00013997-dwarven-greatsword",
+      "name": "Двемерский двуручный меч",
+      "originalName": "Dwarven Greatsword",
+      "type": "Двуручные мечи",
+      "formId": "00013997",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0001399f-elven-greatsword",
+      "name": "Эльфийский двуручный меч",
+      "originalName": "Elven Greatsword",
+      "type": "Двуручные мечи",
+      "formId": "0001399F",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139a7-glass-greatsword",
+      "name": "Стеклянный двуручный меч",
+      "originalName": "Glass Greatsword",
+      "type": "Двуручные мечи",
+      "formId": "000139A7",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139af-ebony-greatsword",
+      "name": "Эбонитовый двуручный меч",
+      "originalName": "Ebony Greatsword",
+      "type": "Двуручные мечи",
+      "formId": "000139AF",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139b7-daedric-greatsword",
+      "name": "Даэдрический двуручный меч",
+      "originalName": "Daedric Greatsword",
+      "type": "Двуручные мечи",
+      "formId": "000139B7",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000236a5-ancient-nord-greatsword",
+      "name": "Древний нордский двуручный меч",
+      "originalName": "Ancient Nord Greatsword",
+      "type": "Двуручные мечи",
+      "formId": "000236A5",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0005bf13-honed-ancient-nord-greatsword",
+      "name": "Закалённый древний нордский двуручный меч",
+      "originalName": "Honed Ancient Nord Greatsword",
+      "type": "Двуручные мечи",
+      "formId": "0005BF13",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000a3115-nord-hero-greatsword",
+      "name": "Двуручный меч нордского героя",
+      "originalName": "Nord Hero Greatsword",
+      "type": "Двуручные мечи",
+      "formId": "000A3115",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0010c6fb-silver-greatsword",
+      "name": "Серебряный двуручный меч",
+      "originalName": "Silver Greatsword",
+      "type": "Двуручные мечи",
+      "formId": "0010C6FB",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0009f25e-skyforge-steel-greatsword",
+      "name": "Небесный стальной двуручный меч",
+      "originalName": "Skyforge Steel Greatsword",
+      "type": "Двуручные мечи",
+      "formId": "0009F25E",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00013790-iron-war-axe",
+      "name": "Железный боевой топор",
+      "originalName": "Iron War Axe",
+      "type": "Боевые топоры",
+      "formId": "00013790",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00013983-steel-war-axe",
+      "name": "Стальной боевой топор",
+      "originalName": "Steel War Axe",
+      "type": "Боевые топоры",
+      "formId": "00013983",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0001398b-orcish-war-axe",
+      "name": "Орочий боевой топор",
+      "originalName": "Orcish War Axe",
+      "type": "Боевые топоры",
+      "formId": "0001398B",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00013993-dwarven-war-axe",
+      "name": "Двемерский боевой топор",
+      "originalName": "Dwarven War Axe",
+      "type": "Боевые топоры",
+      "formId": "00013993",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0001399b-elven-war-axe",
+      "name": "Эльфийский боевой топор",
+      "originalName": "Elven War Axe",
+      "type": "Боевые топоры",
+      "formId": "0001399B",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139a3-glass-war-axe",
+      "name": "Стеклянный боевой топор",
+      "originalName": "Glass War Axe",
+      "type": "Боевые топоры",
+      "formId": "000139A3",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139ab-ebony-war-axe",
+      "name": "Эбонитовый боевой топор",
+      "originalName": "Ebony War Axe",
+      "type": "Боевые топоры",
+      "formId": "000139AB",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139b3-daedric-war-axe",
+      "name": "Даэдрический боевой топор",
+      "originalName": "Daedric War Axe",
+      "type": "Боевые топоры",
+      "formId": "000139B3",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0002c672-ancient-nord-war-axe",
+      "name": "Древний нордский боевой топор",
+      "originalName": "Ancient Nord War Axe",
+      "type": "Боевые топоры",
+      "formId": "0002C672",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000cc829-forsworn-axe",
+      "name": "Топор Изгоев",
+      "originalName": "Forsworn Axe",
+      "type": "Боевые топоры",
+      "formId": "000CC829",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-001019d4-notched-pickaxe",
+      "name": "Зазубренная кирка",
+      "originalName": "Notched Pickaxe",
+      "type": "Боевые топоры",
+      "formId": "001019D4",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0008ffde-okin",
+      "name": "Окин",
+      "originalName": "Okin",
+      "type": "Боевые топоры",
+      "formId": "0008FFDE",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000ae086-poacher-s-axe",
+      "name": "Топор браконьера",
+      "originalName": "Poacher's Axe",
+      "type": "Боевые топоры",
+      "formId": "000AE086",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000956b5-wuuthrad",
+      "name": "Вутрад",
+      "originalName": "Wuuthrad",
+      "type": "Боевые топоры",
+      "formId": "000956B5",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00013980-iron-battleaxe",
+      "name": "Железный боевой топор (двуручный)",
+      "originalName": "Iron Battleaxe",
+      "type": "Секиры",
+      "formId": "00013980",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00013984-steel-battleaxe",
+      "name": "Стальная секира",
+      "originalName": "Steel Battleaxe",
+      "type": "Секиры",
+      "formId": "00013984",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0001398c-orcish-battleaxe",
+      "name": "Орочья секира",
+      "originalName": "Orcish Battleaxe",
+      "type": "Секиры",
+      "formId": "0001398C",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00013994-dwarven-battleaxe",
+      "name": "Двемерская секира",
+      "originalName": "Dwarven Battleaxe",
+      "type": "Секиры",
+      "formId": "00013994",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0001399c-elven-battleaxe",
+      "name": "Эльфийская секира",
+      "originalName": "Elven Battleaxe",
+      "type": "Секиры",
+      "formId": "0001399C",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139a4-glass-battleaxe",
+      "name": "Стеклянная секира",
+      "originalName": "Glass Battleaxe",
+      "type": "Секиры",
+      "formId": "000139A4",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139ac-ebony-battleaxe",
+      "name": "Эбонитовая секира",
+      "originalName": "Ebony Battleaxe",
+      "type": "Секиры",
+      "formId": "000139AC",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139b4-daedric-battleaxe",
+      "name": "Даэдрическая секира",
+      "originalName": "Daedric Battleaxe",
+      "type": "Секиры",
+      "formId": "000139B4",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0001cb64-ancient-nord-battle-axe",
+      "name": "Древняя нордская секира",
+      "originalName": "Ancient Nord Battle Axe",
+      "type": "Секиры",
+      "formId": "0001CB64",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0005bf12-honed-ancient-nord-battle-axe",
+      "name": "Закалённая древняя нордская секира",
+      "originalName": "Honed Ancient Nord Battle Axe",
+      "type": "Секиры",
+      "formId": "0005BF12",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000be25e-headsman-s-axe",
+      "name": "Топор палача",
+      "originalName": "Headsman's Axe",
+      "type": "Секиры",
+      "formId": "000BE25E",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0001c4e6-rueful-axe",
+      "name": "Скорбный топор",
+      "originalName": "Rueful Axe",
+      "type": "Секиры",
+      "formId": "0001C4E6",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0005bf19-tsun-s-battle-axe",
+      "name": "Секира Цуна",
+      "originalName": "Tsun's Battle Axe",
+      "type": "Секиры",
+      "formId": "0005BF19",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00013982-iron-mace",
+      "name": "Железная булава",
+      "originalName": "Iron Mace",
+      "type": "Булавы",
+      "formId": "00013982",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00013988-steel-mace",
+      "name": "Стальная булава",
+      "originalName": "Steel Mace",
+      "type": "Булавы",
+      "formId": "00013988",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00013990-orcish-mace",
+      "name": "Орочья булава",
+      "originalName": "Orcish Mace",
+      "type": "Булавы",
+      "formId": "00013990",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00013998-dwarven-mace",
+      "name": "Двемерская булава",
+      "originalName": "Dwarven Mace",
+      "type": "Булавы",
+      "formId": "00013998",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139a0-elven-mace",
+      "name": "Эльфийская булава",
+      "originalName": "Elven Mace",
+      "type": "Булавы",
+      "formId": "000139A0",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139a8-glass-mace",
+      "name": "Стеклянная булава",
+      "originalName": "Glass Mace",
+      "type": "Булавы",
+      "formId": "000139A8",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139b0-ebony-mace",
+      "name": "Эбонитовая булава",
+      "originalName": "Ebony Mace",
+      "type": "Булавы",
+      "formId": "000139B0",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139b8-daedric-mace",
+      "name": "Даэдрическая булава",
+      "originalName": "Daedric Mace",
+      "type": "Булавы",
+      "formId": "000139B8",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000233e3-mace-of-molag-bal",
+      "name": "Булава Молаг Бала",
+      "originalName": "Mace of Molag Bal",
+      "type": "Булавы",
+      "formId": "000233E3",
+      "note": "Даэдрический артефакт.",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00013981-iron-warhammer",
+      "name": "Железный боевой молот",
+      "originalName": "Iron Warhammer",
+      "type": "Боевые молоты",
+      "formId": "00013981",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0001398a-steel-warhammer",
+      "name": "Стальной боевой молот",
+      "originalName": "Steel Warhammer",
+      "type": "Боевые молоты",
+      "formId": "0001398A",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00013992-orcish-warhammer",
+      "name": "Орочий боевой молот",
+      "originalName": "Orcish Warhammer",
+      "type": "Боевые молоты",
+      "formId": "00013992",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0001399a-dwarven-warhammer",
+      "name": "Двемерский боевой молот",
+      "originalName": "Dwarven Warhammer",
+      "type": "Боевые молоты",
+      "formId": "0001399A",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139a2-elven-warhammer",
+      "name": "Эльфийский боевой молот",
+      "originalName": "Elven Warhammer",
+      "type": "Боевые молоты",
+      "formId": "000139A2",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139aa-glass-warhammer",
+      "name": "Стеклянный боевой молот",
+      "originalName": "Glass Warhammer",
+      "type": "Боевые молоты",
+      "formId": "000139AA",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139b2-ebony-warhammer",
+      "name": "Эбонитовый боевой молот",
+      "originalName": "Ebony Warhammer",
+      "type": "Боевые молоты",
+      "formId": "000139B2",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139ba-daedric-warhammer",
+      "name": "Даэдрический боевой молот",
+      "originalName": "Daedric Warhammer",
+      "type": "Боевые молоты",
+      "formId": "000139BA",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000d2afe-aegisbane",
+      "name": "Эгисбейн",
+      "originalName": "Aegisbane",
+      "type": "Боевые молоты",
+      "formId": "000D2AFE",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000ae085-the-longhammer",
+      "name": "Длинный молот",
+      "originalName": "The Longhammer",
+      "type": "Боевые молоты",
+      "formId": "000AE085",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0002acd2-volendrung",
+      "name": "Волендранг",
+      "originalName": "Volendrung",
+      "type": "Боевые молоты",
+      "formId": "0002ACD2",
+      "note": "Даэдрический артефакт.",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0006af63-trollsbane",
+      "name": "Гроза троллей",
+      "originalName": "Trollsbane",
+      "type": "Боевые молоты",
+      "formId": "0006AF63",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0010e2dd-hunting-bow",
+      "name": "Охотничий лук",
+      "originalName": "Hunting Bow",
+      "type": "Луки",
+      "formId": "0010E2DD",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0003b562-long-bow",
+      "name": "Длинный лук",
+      "originalName": "Long Bow",
+      "type": "Луки",
+      "formId": "0003B562",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000302ca-ancient-nord-bow",
+      "name": "Древний нордский лук",
+      "originalName": "Ancient Nord Bow",
+      "type": "Луки",
+      "formId": "000302CA",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000cc392-angi-s-bow",
+      "name": "Лук Анги",
+      "originalName": "Angi's Bow",
+      "type": "Луки",
+      "formId": "000CC392",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139b5-daedric-bow",
+      "name": "Даэдрический лук",
+      "originalName": "Daedric Bow",
+      "type": "Луки",
+      "formId": "000139B5",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00013995-dwarven-bow",
+      "name": "Двемерский лук",
+      "originalName": "Dwarven Bow",
+      "type": "Луки",
+      "formId": "00013995",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139ad-ebony-bow",
+      "name": "Эбонитовый лук",
+      "originalName": "Ebony Bow",
+      "type": "Луки",
+      "formId": "000139AD",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0001399d-elven-bow",
+      "name": "Эльфийский лук",
+      "originalName": "Elven Bow",
+      "type": "Луки",
+      "formId": "0001399D",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00038340-falmer-bow",
+      "name": "Фалмерский лук",
+      "originalName": "Falmer Bow",
+      "type": "Луки",
+      "formId": "00038340",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00083167-falmer-supple-bow",
+      "name": "Гибкий фалмерский лук",
+      "originalName": "Falmer Supple Bow",
+      "type": "Луки",
+      "formId": "00083167",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00017059-firiniel-s-end",
+      "name": "Конец Фириинель",
+      "originalName": "Firiniel's End",
+      "type": "Луки",
+      "formId": "00017059",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000cee9b-forsworn-bow",
+      "name": "Лук Изгоев",
+      "originalName": "Forsworn Bow",
+      "type": "Луки",
+      "formId": "000CEE9B",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000c0186-froki-s-bow",
+      "name": "Лук Фроки",
+      "originalName": "Froki's Bow",
+      "type": "Луки",
+      "formId": "000C0186",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000a5df0-gauldur-blackbow",
+      "name": "Чёрный лук Голдура",
+      "originalName": "Gauldur Blackbow",
+      "type": "Луки",
+      "formId": "000A5DF0",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000139a5-glass-bow",
+      "name": "Стеклянный лук",
+      "originalName": "Glass Bow",
+      "type": "Луки",
+      "formId": "000139A5",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00013841-imperial-bow",
+      "name": "Имперский лук",
+      "originalName": "Imperial Bow",
+      "type": "Луки",
+      "formId": "00013841",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f652c-nightingale-bow",
+      "name": "Лук Соловья",
+      "originalName": "Nightingale Bow",
+      "type": "Луки",
+      "formId": "000F652C",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-00068c57-nord-hero-bow",
+      "name": "Лук нордского героя",
+      "originalName": "Nord Hero Bow",
+      "type": "Луки",
+      "formId": "00068C57",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0001398d-orcish-bow",
+      "name": "Орочий лук",
+      "originalName": "Orcish Bow",
+      "type": "Луки",
+      "formId": "0001398D",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0005d179-supple-ancient-nord-bow",
+      "name": "Гибкий древний нордский лук",
+      "originalName": "Supple Ancient Nord Bow",
+      "type": "Луки",
+      "formId": "0005D179",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-xx000800-auriel-s-bow",
+      "name": "Лук Ауриэля",
+      "originalName": "Auriel's Bow",
+      "type": "Луки",
+      "formIdNote": "XX000800",
+      "dlc": "Dawnguard",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-xx0176f1-dragonbone-bow",
+      "name": "Драконий костяной лук",
+      "originalName": "Dragonbone Bow",
+      "type": "Луки",
+      "formIdNote": "XX0176F1",
+      "dlc": "Dawnguard",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000f82fc-drainspell-bow",
+      "name": "Лук Похитителя заклинаний",
+      "originalName": "Drainspell Bow",
+      "type": "Луки",
+      "formId": "000F82FC",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-0006b9ad-dravin-s-bow",
+      "name": "Лук Дравина",
+      "originalName": "Dravin's Bow",
+      "type": "Луки",
+      "formId": "0006B9AD",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "weapon-000deed8-karliah-s-bow",
+      "name": "Лук Карлии",
+      "originalName": "Karliah's Bow",
+      "type": "Луки",
+      "formId": "000DEED8",
+      "description": "Предмет из каталога оружия Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    }
+  ],
+  "armor": [
+    {
+      "id": "iron-helmet",
+      "name": "Железный шлем",
+      "originalName": "Iron Helmet",
+      "type": "Шлемы",
+      "armor": 15,
+      "weight": 5,
+      "value": 60,
+      "description": "Базовый тяжёлый шлем из железа.",
+      "region": "whiterun"
+    },
+    {
+      "id": "steel-armor",
+      "name": "Стальная броня",
+      "originalName": "Steel Armor",
+      "type": "Тяжёлая броня",
+      "armor": 31,
+      "weight": 35,
+      "value": 275,
+      "description": "Классический комплект тяжёлой брони.",
+      "region": "whiterun"
+    },
+    {
+      "id": "armor-00013961-ebony-armor",
+      "name": "Эбонитовая броня",
+      "originalName": "Ebony Armor",
+      "type": "Тяжёлая броня",
+      "formId": "00013961",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013939-glass-armor",
+      "name": "Стеклянная броня",
+      "originalName": "Glass Armor",
+      "type": "Лёгкая броня",
+      "formId": "00013939",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013911-hide-armor",
+      "name": "Шкурная броня",
+      "originalName": "Hide Armor",
+      "type": "Лёгкая броня",
+      "formId": "00013911",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013910-hide-boots",
+      "name": "Шкурные сапоги",
+      "originalName": "Hide Boots",
+      "type": "Лёгкая броня",
+      "formId": "00013910",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013912-hide-bracers",
+      "name": "Шкурные наручи",
+      "originalName": "Hide Bracers",
+      "type": "Лёгкая броня",
+      "formId": "00013912",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013913-hide-helmet",
+      "name": "Шкурный шлем",
+      "originalName": "Hide Helmet",
+      "type": "Лёгкая броня",
+      "formId": "00013913",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013914-hide-shield",
+      "name": "Шкурный щит",
+      "originalName": "Hide Shield",
+      "type": "Лёгкая броня",
+      "formId": "00013914",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0003619e-leather-armor",
+      "name": "Кожаная броня",
+      "originalName": "Leather Armor",
+      "type": "Лёгкая броня",
+      "formId": "0003619E",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013920-leather-boots",
+      "name": "Кожаные сапоги",
+      "originalName": "Leather Boots",
+      "type": "Лёгкая броня",
+      "formId": "00013920",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013921-leather-bracers",
+      "name": "Кожаные наручи",
+      "originalName": "Leather Bracers",
+      "type": "Лёгкая броня",
+      "formId": "00013921",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013922-leather-helmet",
+      "name": "Кожаный шлем",
+      "originalName": "Leather Helmet",
+      "type": "Лёгкая броня",
+      "formId": "00013922",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001b3a2-studded-armor",
+      "name": "Укреплённая кожаная броня",
+      "originalName": "Studded Armor",
+      "type": "Лёгкая броня",
+      "formId": "0001B3A2",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001b3a3-scaled-armor",
+      "name": "Чешуйчатая броня",
+      "originalName": "Scaled Armor",
+      "type": "Лёгкая броня",
+      "formId": "0001B3A3",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001b39f-scaled-boots",
+      "name": "Чешуйчатые сапоги",
+      "originalName": "Scaled Boots",
+      "type": "Лёгкая броня",
+      "formId": "0001B39F",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001b3a0-scaled-bracers",
+      "name": "Чешуйчатые наручи",
+      "originalName": "Scaled Bracers",
+      "type": "Лёгкая броня",
+      "formId": "0001B3A0",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001b3a1-scaled-helmet",
+      "name": "Чешуйчатый шлем",
+      "originalName": "Scaled Helmet",
+      "type": "Лёгкая броня",
+      "formId": "0001B3A1",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001b3a4-scaled-horn-armor",
+      "name": "Чешуйчатая броня с рогами",
+      "originalName": "Scaled Horn Armor",
+      "type": "Лёгкая броня",
+      "formId": "0001B3A4",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000896a3-elven-armor",
+      "name": "Эльфийская броня",
+      "originalName": "Elven Armor",
+      "type": "Лёгкая броня",
+      "formId": "000896A3",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001391a-elven-boots",
+      "name": "Эльфийские сапоги",
+      "originalName": "Elven Boots",
+      "type": "Лёгкая броня",
+      "formId": "0001391A",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001391c-elven-gauntlets",
+      "name": "Эльфийские перчатки",
+      "originalName": "Elven Gauntlets",
+      "type": "Лёгкая броня",
+      "formId": "0001391C",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001392a-elven-gilded-armor",
+      "name": "Позолоченная эльфийская броня",
+      "originalName": "Elven Gilded Armor",
+      "type": "Лёгкая броня",
+      "formId": "0001392A",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001391d-elven-helmet",
+      "name": "Эльфийский шлем",
+      "originalName": "Elven Helmet",
+      "type": "Лёгкая броня",
+      "formId": "0001391D",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001391e-elven-shield",
+      "name": "Эльфийский щит",
+      "originalName": "Elven Shield",
+      "type": "Лёгкая броня",
+      "formId": "0001391E",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013938-glass-boots",
+      "name": "Стеклянные сапоги",
+      "originalName": "Glass Boots",
+      "type": "Лёгкая броня",
+      "formId": "00013938",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001393a-glass-gauntlets",
+      "name": "Стеклянные перчатки",
+      "originalName": "Glass Gauntlets",
+      "type": "Лёгкая броня",
+      "formId": "0001393A",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001393b-glass-helmet",
+      "name": "Стеклянный шлем",
+      "originalName": "Glass Helmet",
+      "type": "Лёгкая броня",
+      "formId": "0001393B",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001393c-glass-shield",
+      "name": "Стеклянный щит",
+      "originalName": "Glass Shield",
+      "type": "Лёгкая броня",
+      "formId": "0001393C",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001393e-dragonscale-armor",
+      "name": "Чешуйчатая драконья броня",
+      "originalName": "Dragonscale Armor",
+      "type": "Лёгкая броня",
+      "formId": "0001393E",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001393d-dragonscale-boots",
+      "name": "Чешуйчатые драконьи сапоги",
+      "originalName": "Dragonscale Boots",
+      "type": "Лёгкая броня",
+      "formId": "0001393D",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001393f-dragonscale-gauntlets",
+      "name": "Чешуйчатые драконьи перчатки",
+      "originalName": "Dragonscale Gauntlets",
+      "type": "Лёгкая броня",
+      "formId": "0001393F",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013940-dragonscale-helmet",
+      "name": "Чешуйчатый драконий шлем",
+      "originalName": "Dragonscale Helmet",
+      "type": "Лёгкая броня",
+      "formId": "00013940",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013941-dragonscale-shield",
+      "name": "Чешуйчатый драконий щит",
+      "originalName": "Dragonscale Shield",
+      "type": "Лёгкая броня",
+      "formId": "00013941",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000d8d50-forsworn-armor",
+      "name": "Броня Изгоев",
+      "originalName": "Forsworn Armor",
+      "type": "Лёгкая броня",
+      "formId": "000D8D50",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000d8d4e-forsworn-boots",
+      "name": "Сапоги Изгоев",
+      "originalName": "Forsworn Boots",
+      "type": "Лёгкая броня",
+      "formId": "000D8D4E",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000d8d55-forsworn-gauntlets",
+      "name": "Наручи Изгоев",
+      "originalName": "Forsworn Gauntlets",
+      "type": "Лёгкая броня",
+      "formId": "000D8D55",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000d8d52-forsworn-headdress",
+      "name": "Головной убор Изгоев",
+      "originalName": "Forsworn Headdress",
+      "type": "Лёгкая броня",
+      "formId": "000D8D52",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0006f393-fur-armor",
+      "name": "Меховая броня",
+      "originalName": "Fur Armor",
+      "type": "Лёгкая броня",
+      "formId": "0006F393",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000a6d7f-fur-boots",
+      "name": "Меховые сапоги",
+      "originalName": "Fur Boots",
+      "type": "Лёгкая броня",
+      "formId": "000A6D7F",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0006f39b-fur-bracers",
+      "name": "Меховые наручи",
+      "originalName": "Fur Bracers",
+      "type": "Лёгкая броня",
+      "formId": "0006F39B",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000a6d7d-fur-gauntlets",
+      "name": "Меховые перчатки",
+      "originalName": "Fur Gauntlets",
+      "type": "Лёгкая броня",
+      "formId": "000A6D7D",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0006f39e-fur-helmet",
+      "name": "Меховой шлем",
+      "originalName": "Fur Helmet",
+      "type": "Лёгкая броня",
+      "formId": "0006F39E",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013ed9-imperial-light-armor",
+      "name": "Имперская лёгкая броня",
+      "originalName": "Imperial Light Armor",
+      "type": "Лёгкая броня",
+      "formId": "00013ED9",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013ed7-imperial-light-boots",
+      "name": "Имперские лёгкие сапоги",
+      "originalName": "Imperial Light Boots",
+      "type": "Лёгкая броня",
+      "formId": "00013ED7",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013eda-imperial-light-bracers",
+      "name": "Имперские лёгкие наручи",
+      "originalName": "Imperial Light Bracers",
+      "type": "Лёгкая броня",
+      "formId": "00013EDA",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013edb-imperial-light-helmet",
+      "name": "Имперский лёгкий шлем",
+      "originalName": "Imperial Light Helmet",
+      "type": "Лёгкая броня",
+      "formId": "00013EDB",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013ab2-imperial-light-shield",
+      "name": "Имперский лёгкий щит",
+      "originalName": "Imperial Light Shield",
+      "type": "Лёгкая броня",
+      "formId": "00013AB2",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000d3ac3-thieves-guild-armor",
+      "name": "Броня Гильдии воров",
+      "originalName": "Thieves Guild Armor",
+      "type": "Лёгкая броня",
+      "formId": "000D3AC3",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000d3ac2-thieves-guild-boots",
+      "name": "Сапоги Гильдии воров",
+      "originalName": "Thieves Guild Boots",
+      "type": "Лёгкая броня",
+      "formId": "000D3AC2",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000d3ac4-thieves-guild-gloves",
+      "name": "Перчатки Гильдии воров",
+      "originalName": "Thieves Guild Gloves",
+      "type": "Лёгкая броня",
+      "formId": "000D3AC4",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000d3ac5-thieves-guild-hood",
+      "name": "Капюшон Гильдии воров",
+      "originalName": "Thieves Guild Hood",
+      "type": "Лёгкая броня",
+      "formId": "000D3AC5",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000d3acc-guild-master-s-armor",
+      "name": "Броня главы Гильдии воров",
+      "originalName": "Guild Master's Armor",
+      "type": "Лёгкая броня",
+      "formId": "000D3ACC",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000d3acb-guild-master-s-boots",
+      "name": "Сапоги главы Гильдии воров",
+      "originalName": "Guild Master's Boots",
+      "type": "Лёгкая броня",
+      "formId": "000D3ACB",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000d3acd-guild-master-s-gloves",
+      "name": "Перчатки главы Гильдии воров",
+      "originalName": "Guild Master's Gloves",
+      "type": "Лёгкая броня",
+      "formId": "000D3ACD",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000d3ace-guild-master-s-hood",
+      "name": "Капюшон главы Гильдии воров",
+      "originalName": "Guild Master's Hood",
+      "type": "Лёгкая броня",
+      "formId": "000D3ACE",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000fcc0f-nightingale-armor",
+      "name": "Броня Соловья",
+      "originalName": "Nightingale Armor",
+      "type": "Лёгкая броня",
+      "formId": "000FCC0F",
+      "note": "Уровневая версия: ID зависит от уровня получения.",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000fcc0d-nightingale-boots",
+      "name": "Сапоги Соловья",
+      "originalName": "Nightingale Boots",
+      "type": "Лёгкая броня",
+      "formId": "000FCC0D",
+      "note": "Уровневая версия: ID зависит от уровня получения.",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000fcc11-nightingale-gloves",
+      "name": "Перчатки Соловья",
+      "originalName": "Nightingale Gloves",
+      "type": "Лёгкая броня",
+      "formId": "000FCC11",
+      "note": "Уровневая версия: ID зависит от уровня получения.",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000fcc12-nightingale-hood",
+      "name": "Капюшон Соловья",
+      "originalName": "Nightingale Hood",
+      "type": "Лёгкая броня",
+      "formId": "000FCC12",
+      "note": "Уровневая версия: ID зависит от уровня получения.",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000d2844-shrouded-armor",
+      "name": "Зачарованная броня Тёмного Братства",
+      "originalName": "Shrouded Armor",
+      "type": "Лёгкая броня",
+      "formId": "000D2844",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000d2845-shrouded-boots",
+      "name": "Сапоги Тёмного Братства",
+      "originalName": "Shrouded Boots",
+      "type": "Лёгкая броня",
+      "formId": "000D2845",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000d2842-shrouded-cowl",
+      "name": "Капюшон Тёмного Братства",
+      "originalName": "Shrouded Cowl",
+      "type": "Лёгкая броня",
+      "formId": "000D2842",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000d2843-shrouded-gloves",
+      "name": "Перчатки Тёмного Братства",
+      "originalName": "Shrouded Gloves",
+      "type": "Лёгкая броня",
+      "formId": "000D2843",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000e1f15-ancient-shrouded-armor",
+      "name": "Древняя броня Тёмного Братства",
+      "originalName": "Ancient Shrouded Armor",
+      "type": "Лёгкая броня",
+      "formId": "000E1F15",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000e1f14-ancient-shrouded-boots",
+      "name": "Древние сапоги Тёмного Братства",
+      "originalName": "Ancient Shrouded Boots",
+      "type": "Лёгкая броня",
+      "formId": "000E1F14",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000e1f17-ancient-shrouded-cowl",
+      "name": "Древний капюшон Тёмного Братства",
+      "originalName": "Ancient Shrouded Cowl",
+      "type": "Лёгкая броня",
+      "formId": "000E1F17",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000e1f16-ancient-shrouded-gloves",
+      "name": "Древние перчатки Тёмного Братства",
+      "originalName": "Ancient Shrouded Gloves",
+      "type": "Лёгкая броня",
+      "formId": "000E1F16",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0002ac61-savior-s-hide",
+      "name": "Шкура Спасителя",
+      "originalName": "Savior's Hide",
+      "type": "Лёгкая броня",
+      "formId": "0002AC61",
+      "note": "Даэдрический артефакт.",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00012e49-iron-armor",
+      "name": "Железная броня",
+      "originalName": "Iron Armor",
+      "type": "Тяжёлая броня",
+      "formId": "00012E49",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00012e4b-iron-boots",
+      "name": "Железные сапоги",
+      "originalName": "Iron Boots",
+      "type": "Тяжёлая броня",
+      "formId": "00012E4B",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00012e46-iron-gauntlets",
+      "name": "Железные перчатки",
+      "originalName": "Iron Gauntlets",
+      "type": "Тяжёлая броня",
+      "formId": "00012E46",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00012e4d-iron-helmet",
+      "name": "Железный шлем",
+      "originalName": "Iron Helmet",
+      "type": "Тяжёлая броня",
+      "formId": "00012E4D",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00012eb6-iron-shield",
+      "name": "Железный щит",
+      "originalName": "Iron Shield",
+      "type": "Тяжёлая броня",
+      "formId": "00012EB6",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013948-banded-iron-armor",
+      "name": "Укреплённая железная броня",
+      "originalName": "Banded Iron Armor",
+      "type": "Тяжёлая броня",
+      "formId": "00013948",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001394b-banded-iron-shield",
+      "name": "Укреплённый железный щит",
+      "originalName": "Banded Iron Shield",
+      "type": "Тяжёлая броня",
+      "formId": "0001394B",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013952-steel-armor",
+      "name": "Стальная броня",
+      "originalName": "Steel Armor",
+      "type": "Тяжёлая броня",
+      "formId": "00013952",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013951-steel-cuffed-boots",
+      "name": "Стальные сапоги",
+      "originalName": "Steel Cuffed Boots",
+      "type": "Тяжёлая броня",
+      "formId": "00013951",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013953-steel-nordic-gauntlets",
+      "name": "Стальные нордские перчатки",
+      "originalName": "Steel Nordic Gauntlets",
+      "type": "Тяжёлая броня",
+      "formId": "00013953",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013954-steel-helmet",
+      "name": "Стальной шлем",
+      "originalName": "Steel Helmet",
+      "type": "Тяжёлая броня",
+      "formId": "00013954",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013955-steel-shield",
+      "name": "Стальной щит",
+      "originalName": "Steel Shield",
+      "type": "Тяжёлая броня",
+      "formId": "00013955",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001394d-dwarven-armor",
+      "name": "Двемерская броня",
+      "originalName": "Dwarven Armor",
+      "type": "Тяжёлая броня",
+      "formId": "0001394D",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001394c-dwarven-boots",
+      "name": "Двемерские сапоги",
+      "originalName": "Dwarven Boots",
+      "type": "Тяжёлая броня",
+      "formId": "0001394C",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001394e-dwarven-gauntlets",
+      "name": "Двемерские перчатки",
+      "originalName": "Dwarven Gauntlets",
+      "type": "Тяжёлая броня",
+      "formId": "0001394E",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001394f-dwarven-helmet",
+      "name": "Двемерский шлем",
+      "originalName": "Dwarven Helmet",
+      "type": "Тяжёлая броня",
+      "formId": "0001394F",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013950-dwarven-shield",
+      "name": "Двемерский щит",
+      "originalName": "Dwarven Shield",
+      "type": "Тяжёлая броня",
+      "formId": "00013950",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013957-orcish-armor",
+      "name": "Орочья броня",
+      "originalName": "Orcish Armor",
+      "type": "Тяжёлая броня",
+      "formId": "00013957",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013956-orcish-boots",
+      "name": "Орочьи сапоги",
+      "originalName": "Orcish Boots",
+      "type": "Тяжёлая броня",
+      "formId": "00013956",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013958-orcish-gauntlets",
+      "name": "Орочьи перчатки",
+      "originalName": "Orcish Gauntlets",
+      "type": "Тяжёлая броня",
+      "formId": "00013958",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013959-orcish-helmet",
+      "name": "Орочий шлем",
+      "originalName": "Orcish Helmet",
+      "type": "Тяжёлая броня",
+      "formId": "00013959",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013946-orcish-shield",
+      "name": "Орочий щит",
+      "originalName": "Orcish Shield",
+      "type": "Тяжёлая броня",
+      "formId": "00013946",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013960-ebony-boots",
+      "name": "Эбонитовые сапоги",
+      "originalName": "Ebony Boots",
+      "type": "Тяжёлая броня",
+      "formId": "00013960",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013962-ebony-gauntlets",
+      "name": "Эбонитовые перчатки",
+      "originalName": "Ebony Gauntlets",
+      "type": "Тяжёлая броня",
+      "formId": "00013962",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013963-ebony-helmet",
+      "name": "Эбонитовый шлем",
+      "originalName": "Ebony Helmet",
+      "type": "Тяжёлая броня",
+      "formId": "00013963",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013964-ebony-shield",
+      "name": "Эбонитовый щит",
+      "originalName": "Ebony Shield",
+      "type": "Тяжёлая броня",
+      "formId": "00013964",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00052794-ebony-mail",
+      "name": "Эбонитовая кольчуга",
+      "originalName": "Ebony Mail",
+      "type": "Тяжёлая броня",
+      "formId": "00052794",
+      "note": "Даэдрический артефакт.",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001396b-daedric-armor",
+      "name": "Даэдрическая броня",
+      "originalName": "Daedric Armor",
+      "type": "Тяжёлая броня",
+      "formId": "0001396B",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001396a-daedric-boots",
+      "name": "Даэдрические сапоги",
+      "originalName": "Daedric Boots",
+      "type": "Тяжёлая броня",
+      "formId": "0001396A",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001396c-daedric-gauntlets",
+      "name": "Даэдрические перчатки",
+      "originalName": "Daedric Gauntlets",
+      "type": "Тяжёлая броня",
+      "formId": "0001396C",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001396d-daedric-helmet",
+      "name": "Даэдрический шлем",
+      "originalName": "Daedric Helmet",
+      "type": "Тяжёлая броня",
+      "formId": "0001396D",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001396e-daedric-shield",
+      "name": "Даэдрический щит",
+      "originalName": "Daedric Shield",
+      "type": "Тяжёлая броня",
+      "formId": "0001396E",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013966-dragonplate-armor",
+      "name": "Драконья панцирная броня",
+      "originalName": "Dragonplate Armor",
+      "type": "Тяжёлая броня",
+      "formId": "00013966",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013965-dragonplate-boots",
+      "name": "Драконьи панцирные сапоги",
+      "originalName": "Dragonplate Boots",
+      "type": "Тяжёлая броня",
+      "formId": "00013965",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013967-dragonplate-gauntlets",
+      "name": "Драконьи панцирные перчатки",
+      "originalName": "Dragonplate Gauntlets",
+      "type": "Тяжёлая броня",
+      "formId": "00013967",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013969-dragonplate-helmet",
+      "name": "Драконий панцирный шлем",
+      "originalName": "Dragonplate Helmet",
+      "type": "Тяжёлая броня",
+      "formId": "00013969",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013968-dragonplate-shield",
+      "name": "Драконий панцирный щит",
+      "originalName": "Dragonplate Shield",
+      "type": "Тяжёлая броня",
+      "formId": "00013968",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0004b28b-blades-armor",
+      "name": "Броня Клинков",
+      "originalName": "Blades Armor",
+      "type": "Тяжёлая броня",
+      "formId": "0004B28B",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0004b288-blades-boots",
+      "name": "Сапоги Клинков",
+      "originalName": "Blades Boots",
+      "type": "Тяжёлая броня",
+      "formId": "0004B288",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0004b28d-blades-gauntlets",
+      "name": "Перчатки Клинков",
+      "originalName": "Blades Gauntlets",
+      "type": "Тяжёлая броня",
+      "formId": "0004B28D",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0004b28f-blades-helmet",
+      "name": "Шлем Клинков",
+      "originalName": "Blades Helmet",
+      "type": "Тяжёлая броня",
+      "formId": "0004B28F",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0004f912-blades-shield",
+      "name": "Щит Клинков",
+      "originalName": "Blades Shield",
+      "type": "Тяжёлая броня",
+      "formId": "0004F912",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000b83cb-falmer-armor",
+      "name": "Фалмерская броня",
+      "originalName": "Falmer Armor",
+      "type": "Тяжёлая броня",
+      "formId": "000B83CB",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000b83cd-falmer-boots",
+      "name": "Фалмерские сапоги",
+      "originalName": "Falmer Boots",
+      "type": "Тяжёлая броня",
+      "formId": "000B83CD",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000b83cf-falmer-gauntlets",
+      "name": "Фалмерские перчатки",
+      "originalName": "Falmer Gauntlets",
+      "type": "Тяжёлая броня",
+      "formId": "000B83CF",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0004c3cb-falmer-helmet",
+      "name": "Фалмерский шлем",
+      "originalName": "Falmer Helmet",
+      "type": "Тяжёлая броня",
+      "formId": "0004C3CB",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0005c06c-falmer-shield",
+      "name": "Фалмерский щит",
+      "originalName": "Falmer Shield",
+      "type": "Тяжёлая броня",
+      "formId": "0005C06C",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000136d5-imperial-armor",
+      "name": "Имперская броня",
+      "originalName": "Imperial Armor",
+      "type": "Тяжёлая броня",
+      "formId": "000136D5",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000136d6-imperial-boots",
+      "name": "Имперские сапоги",
+      "originalName": "Imperial Boots",
+      "type": "Тяжёлая броня",
+      "formId": "000136D6",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000136d4-imperial-bracers",
+      "name": "Имперские наручи",
+      "originalName": "Imperial Bracers",
+      "type": "Тяжёлая броня",
+      "formId": "000136D4",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00013edc-imperial-helmet",
+      "name": "Имперский шлем",
+      "originalName": "Imperial Helmet",
+      "type": "Тяжёлая броня",
+      "formId": "00013EDC",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000135ba-imperial-shield",
+      "name": "Имперский щит",
+      "originalName": "Imperial Shield",
+      "type": "Тяжёлая броня",
+      "formId": "000135BA",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001395c-steel-plate-armor",
+      "name": "Стальная пластинчатая броня",
+      "originalName": "Steel Plate Armor",
+      "type": "Тяжёлая броня",
+      "formId": "0001395C",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001395b-steel-plate-boots",
+      "name": "Стальные пластинчатые сапоги",
+      "originalName": "Steel Plate Boots",
+      "type": "Тяжёлая броня",
+      "formId": "0001395B",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001395d-steel-plate-gauntlets",
+      "name": "Стальные пластинчатые перчатки",
+      "originalName": "Steel Plate Gauntlets",
+      "type": "Тяжёлая броня",
+      "formId": "0001395D",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-0001395e-steel-plate-helmet",
+      "name": "Стальной пластинчатый шлем",
+      "originalName": "Steel Plate Helmet",
+      "type": "Тяжёлая броня",
+      "formId": "0001395E",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00018388-ancient-nord-armor",
+      "name": "Древняя нордская броня",
+      "originalName": "Ancient Nord Armor",
+      "type": "Тяжёлая броня",
+      "formId": "00018388",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00056a9d-ancient-nord-boots",
+      "name": "Древние нордские сапоги",
+      "originalName": "Ancient Nord Boots",
+      "type": "Тяжёлая броня",
+      "formId": "00056A9D",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00056b17-ancient-nord-gauntlets",
+      "name": "Древние нордские перчатки",
+      "originalName": "Ancient Nord Gauntlets",
+      "type": "Тяжёлая броня",
+      "formId": "00056B17",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00056a9e-ancient-nord-helmet",
+      "name": "Древний нордский шлем",
+      "originalName": "Ancient Nord Helmet",
+      "type": "Тяжёлая броня",
+      "formId": "00056A9E",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00045f96-spellbreaker",
+      "name": "Разрушитель заклинаний",
+      "originalName": "Spellbreaker",
+      "type": "Тяжёлая броня",
+      "formId": "00045F96",
+      "note": "Щит-артефакт Периайта.",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-000d2846-masque-of-clavicus-vile",
+      "name": "Маска Клавикуса Вайла",
+      "originalName": "Masque of Clavicus Vile",
+      "type": "Тяжёлая броня",
+      "formId": "000D2846",
+      "note": "Даэдрический артефакт.",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00061cd6-konahrik",
+      "name": "Конарик",
+      "originalName": "Konahrik",
+      "type": "Тяжёлая броня",
+      "formId": "00061CD6",
+      "note": "Маска драконьего жреца.",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00061cb9-krosis",
+      "name": "Кrosis",
+      "originalName": "Krosis",
+      "type": "Тяжёлая броня",
+      "formId": "00061CB9",
+      "note": "Маска драконьего жреца.",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00061cab-volsung",
+      "name": "Волсунг",
+      "originalName": "Volsung",
+      "type": "Тяжёлая броня",
+      "formId": "00061CAB",
+      "note": "Маска драконьего жреца.",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00061ca5-nahkriin",
+      "name": "Накрин",
+      "originalName": "Nahkriin",
+      "type": "Тяжёлая броня",
+      "formId": "00061CA5",
+      "note": "Маска драконьего жреца.",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00061cc0-rahgot",
+      "name": "Рагот",
+      "originalName": "Rahgot",
+      "type": "Тяжёлая броня",
+      "formId": "00061CC0",
+      "note": "Маска драконьего жреца.",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00061cc1-hevnoraak",
+      "name": "Хевнораак",
+      "originalName": "Hevnoraak",
+      "type": "Тяжёлая броня",
+      "formId": "00061CC1",
+      "note": "Маска драконьего жреца.",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "armor-00061cc2-otar",
+      "name": "Отар",
+      "originalName": "Otar",
+      "type": "Тяжёлая броня",
+      "formId": "00061CC2",
+      "note": "Маска драконьего жреца.",
+      "description": "Предмет из каталога экипировки Skyrim.",
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    }
+  ],
+  "spells": [
+    {
+      "id": "flames",
+      "name": "Пламя",
+      "originalName": "Flames",
+      "school": "Разрушение",
+      "level": "Новичок",
+      "effect": "Огненный урон",
+      "description": "Непрерывный поток огня на короткой дистанции."
+    },
+    {
+      "id": "healing",
+      "name": "Исцеление",
+      "originalName": "Healing",
+      "school": "Восстановление",
+      "level": "Новичок",
+      "effect": "Восстановление здоровья",
+      "description": "Восстанавливает здоровье заклинателя."
+    },
+    {
+      "id": "unrelenting-force",
+      "name": "Безжалостная сила",
+      "originalName": "Unrelenting Force",
+      "school": "Крик",
+      "level": "Три слова",
+      "effect": "Отбрасывание",
+      "description": "Драконий крик, отбрасывающий противников."
+    },
+    {
+      "id": "become-ethereal",
+      "name": "Становление эфиром",
+      "originalName": "Become Ethereal",
+      "school": "Крик",
+      "level": "Три слова",
+      "effect": "Временная неуязвимость",
+      "description": "На время делает героя неуязвимым к обычным повреждениям."
+    }
+  ],
+  "alchemy": [
+    {
+      "id": "ingredient-abecean-longfin",
+      "name": "Абесинская длинноплавница",
+      "originalName": "Abecean Longfin",
+      "type": "Ингредиент",
+      "formId": "00106E1B",
+      "effects": [
+        "Weakness to Frost",
+        "Fortify Sneak",
+        "Weakness to Poison",
+        "Fortify Restoration"
+      ],
+      "weight": 0.5,
+      "value": 15,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-bear-claws",
+      "name": "Медвежьи когти",
+      "originalName": "Bear Claws",
+      "type": "Ингредиент",
+      "formId": "0006BC02",
+      "effects": [
+        "Restore Stamina",
+        "Fortify Health",
+        "Fortify One-handed",
+        "Damage Magicka Regen"
+      ],
+      "weight": 0.1,
+      "value": 2,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-bee",
+      "name": "Пчела",
+      "originalName": "Bee",
+      "type": "Ингредиент",
+      "formId": "000A9195",
+      "effects": [
+        "Restore Stamina",
+        "Ravage Stamina",
+        "Regenerate Stamina",
+        "Weakness to Shock"
+      ],
+      "weight": 0.1,
+      "value": 3,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-beehive-husk",
+      "name": "Пчелиные соты",
+      "originalName": "Beehive Husk",
+      "type": "Ингредиент",
+      "formId": "000A9191",
+      "effects": [
+        "Resist Poison",
+        "Fortify Light Armor",
+        "Fortify Sneak",
+        "Fortify Destruction"
+      ],
+      "weight": 1,
+      "value": 5,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-bleeding-crown",
+      "name": "Кровавая корона",
+      "originalName": "Bleeding Crown",
+      "type": "Ингредиент",
+      "formId": "0004DA20",
+      "effects": [
+        "Weakness to Fire",
+        "Fortify Block",
+        "Weakness to Poison",
+        "Resist Magic"
+      ],
+      "weight": 0.3,
+      "value": 10,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-blisterwort",
+      "name": "Вздутка",
+      "originalName": "Blisterwort",
+      "type": "Ингредиент",
+      "formId": "0004DA25",
+      "effects": [
+        "Damage Stamina",
+        "Frenzy",
+        "Restore Health",
+        "Fortify Smithing"
+      ],
+      "weight": 0.2,
+      "value": 12,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-blue-butterfly-wing",
+      "name": "Крыло синей бабочки",
+      "originalName": "Blue Butterfly Wing",
+      "type": "Ингредиент",
+      "formId": "000727DE",
+      "effects": [
+        "Damage Stamina",
+        "Fortify Conjuration",
+        "Damage Magicka Regen",
+        "Fortify Enchanting"
+      ],
+      "weight": 0.1,
+      "value": 2,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-blue-dartwing",
+      "name": "Синее крыло стрекозы",
+      "originalName": "Blue Dartwing",
+      "type": "Ингредиент",
+      "formId": "000E4F0C",
+      "effects": [
+        "Resist Shock",
+        "Fortify Pickpocket",
+        "Restore Health",
+        "Fear"
+      ],
+      "weight": 0.1,
+      "value": 1,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-blue-mountain-flower",
+      "name": "Голубой горноцвет",
+      "originalName": "Blue Mountain Flower",
+      "type": "Ингредиент",
+      "formId": "00077E1C",
+      "effects": [
+        "Restore Health",
+        "Fortify Conjuration",
+        "Fortify Health",
+        "Damage Magicka Regen"
+      ],
+      "weight": 0.1,
+      "value": 2,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-bone-meal",
+      "name": "Костная мука",
+      "originalName": "Bone Meal",
+      "type": "Ингредиент",
+      "formId": "00034CDD",
+      "effects": [
+        "Damage Stamina",
+        "Resist Fire",
+        "Fortify Conjuration",
+        "Ravage Stamina"
+      ],
+      "weight": 0.5,
+      "value": 5,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-briar-heart",
+      "name": "Вересковое сердце",
+      "originalName": "Briar Heart",
+      "type": "Ингредиент",
+      "formId": "0003AD61",
+      "effects": [
+        "Restore Magicka",
+        "Fortify Block",
+        "Paralysis",
+        "Fortify Magicka"
+      ],
+      "weight": 0.5,
+      "value": 20,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-butterfly-wing",
+      "name": "Крыло бабочки",
+      "originalName": "Butterfly Wing",
+      "type": "Ингредиент",
+      "formId": "000727E0",
+      "effects": [
+        "Restore Health",
+        "Fortify Barter",
+        "Lingering Damage Stamina",
+        "Damage Magicka"
+      ],
+      "weight": 0.1,
+      "value": 3,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-canis-root",
+      "name": "Корень собачьего корня",
+      "originalName": "Canis Root",
+      "type": "Ингредиент",
+      "formId": "0006ABCB",
+      "effects": [
+        "Damage Stamina",
+        "Fortify One-handed",
+        "Fortify Marksman",
+        "Paralysis"
+      ],
+      "weight": 0.1,
+      "value": 5,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-charred-skeever-hide",
+      "name": "Обугленная шкурка скивера",
+      "originalName": "Charred Skeever Hide",
+      "type": "Ингредиент",
+      "formId": "00052695",
+      "effects": [
+        "Restore Stamina",
+        "Cure Disease",
+        "Resist Poison",
+        "Restore Health"
+      ],
+      "weight": 0.5,
+      "value": 1,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-chaurus-eggs",
+      "name": "Яйца коруса",
+      "originalName": "Chaurus Eggs",
+      "type": "Ингредиент",
+      "formId": "0003AD56",
+      "effects": [
+        "Weakness to Poison",
+        "Fortify Stamina",
+        "Damage Magicka",
+        "Invisibility"
+      ],
+      "weight": 0.2,
+      "value": 10,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-chicken-s-egg",
+      "name": "Куриное яйцо",
+      "originalName": "Chicken's Egg",
+      "type": "Ингредиент",
+      "formId": "00023D77",
+      "effects": [
+        "Resist Magic",
+        "Damage Magicka Regen",
+        "Waterbreathing",
+        "Lingering Damage Stamina"
+      ],
+      "weight": 0.5,
+      "value": 2,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-creep-cluster",
+      "name": "Ползучая лоза",
+      "originalName": "Creep Cluster",
+      "type": "Ингредиент",
+      "formId": "000B2183",
+      "effects": [
+        "Restore Magicka",
+        "Damage Stamina Regen",
+        "Fortify Carry Weight",
+        "Weakness to Magic"
+      ],
+      "weight": 0.2,
+      "value": 1,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-crimson-nirnroot",
+      "name": "Багровый корень Нирна",
+      "originalName": "Crimson Nirnroot",
+      "type": "Ингредиент",
+      "formId": "000B701A",
+      "effects": [
+        "Damage Health",
+        "Damage Stamina",
+        "Invisibility",
+        "Resist Magic"
+      ],
+      "weight": 0.2,
+      "value": 10,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-cyrodilic-spadetail",
+      "name": "Сиродильская лопастехвостка",
+      "originalName": "Cyrodilic Spadetail",
+      "type": "Ингредиент",
+      "formId": "00106E19",
+      "effects": [
+        "Damage Stamina",
+        "Fortify Restoration",
+        "Fear",
+        "Ravage Health"
+      ],
+      "weight": 0.25,
+      "value": 15,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-daedra-heart",
+      "name": "Сердце даэдра",
+      "originalName": "Daedra Heart",
+      "type": "Ингредиент",
+      "formId": "0003AD5B",
+      "effects": [
+        "Restore Health",
+        "Damage Stamina Regen",
+        "Damage Magicka",
+        "Fear"
+      ],
+      "weight": 0.5,
+      "value": 250,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-deathbell",
+      "name": "Смертельный колокольчик",
+      "originalName": "Deathbell",
+      "type": "Ингредиент",
+      "formId": "000516C8",
+      "effects": [
+        "Damage Health",
+        "Ravage Stamina",
+        "Slow",
+        "Weakness to Poison"
+      ],
+      "weight": 0.1,
+      "value": 4,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-dragon-s-tongue",
+      "name": "Драконий язык",
+      "originalName": "Dragon's Tongue",
+      "type": "Ингредиент",
+      "formId": "000889A2",
+      "effects": [
+        "Resist Fire",
+        "Fortify Barter",
+        "Fortify Illusion",
+        "Fortify Two-handed"
+      ],
+      "weight": 0.1,
+      "value": 5,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-dwarven-oil",
+      "name": "Двемерское масло",
+      "originalName": "Dwarven Oil",
+      "type": "Ингредиент",
+      "formId": "000F11C0",
+      "effects": [
+        "Weakness to Magic",
+        "Fortify Illusion",
+        "Regenerate Magicka",
+        "Restore Magicka"
+      ],
+      "weight": 0.25,
+      "value": 15,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-ectoplasm",
+      "name": "Эктоплазма",
+      "originalName": "Ectoplasm",
+      "type": "Ингредиент",
+      "formId": "0003AD63",
+      "effects": [
+        "Restore Magicka",
+        "Fortify Destruction",
+        "Fortify Magicka",
+        "Damage Health"
+      ],
+      "weight": 0.1,
+      "value": 25,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-elves-ear",
+      "name": "Ухо эльфа",
+      "originalName": "Elves Ear",
+      "type": "Ингредиент",
+      "formId": "00034D31",
+      "effects": [
+        "Restore Magicka",
+        "Fortify Marksman",
+        "Weakness to Frost",
+        "Resist Fire"
+      ],
+      "weight": 0.1,
+      "value": 10,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-eye-of-sabre-cat",
+      "name": "Глаз саблезуба",
+      "originalName": "Eye of Sabre Cat",
+      "type": "Ингредиент",
+      "formId": "0006BC07",
+      "effects": [
+        "Restore Stamina",
+        "Ravage Health",
+        "Damage Magicka",
+        "Restore Health"
+      ],
+      "weight": 0.1,
+      "value": 2,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-falmer-ear",
+      "name": "Ухо фалмера",
+      "originalName": "Falmer Ear",
+      "type": "Ингредиент",
+      "formId": "0003AD5D",
+      "effects": [
+        "Damage Health",
+        "Frenzy",
+        "Resist Poison",
+        "Fortify Lockpicking"
+      ],
+      "weight": 0.2,
+      "value": 10,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-fire-salts",
+      "name": "Огненная соль",
+      "originalName": "Fire Salts",
+      "type": "Ингредиент",
+      "formId": "0003AD5E",
+      "effects": [
+        "Weakness to Frost",
+        "Resist Fire",
+        "Restore Magicka",
+        "Regenerate Magicka"
+      ],
+      "weight": 0.25,
+      "value": 50,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-fly-amanita",
+      "name": "Мухомор",
+      "originalName": "Fly Amanita",
+      "type": "Ингредиент",
+      "formId": "0004DA00",
+      "effects": [
+        "Resist Fire",
+        "Fortify Two-handed",
+        "Frenzy",
+        "Regenerate Stamina"
+      ],
+      "weight": 0.1,
+      "value": 2,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-frost-mirriam",
+      "name": "Морозная мирамила",
+      "originalName": "Frost Mirriam",
+      "type": "Ингредиент",
+      "formId": "00034D32",
+      "effects": [
+        "Resist Frost",
+        "Fortify Sneak",
+        "Ravage Magicka",
+        "Damage Stamina Regen"
+      ],
+      "weight": 0.1,
+      "value": 1,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-frost-salts",
+      "name": "Морозная соль",
+      "originalName": "Frost Salts",
+      "type": "Ингредиент",
+      "formId": "0003AD5F",
+      "effects": [
+        "Weakness to Fire",
+        "Resist Frost",
+        "Restore Magicka",
+        "Fortify Conjuration"
+      ],
+      "weight": 0.25,
+      "value": 100,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-garlic",
+      "name": "Чеснок",
+      "originalName": "Garlic",
+      "type": "Ингредиент",
+      "formId": "00034D22",
+      "effects": [
+        "Resist Poison",
+        "Fortify Stamina",
+        "Regenerate Magicka",
+        "Regenerate Health"
+      ],
+      "weight": 0.25,
+      "value": 1,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-giant-lichen",
+      "name": "Гигантский лишайник",
+      "originalName": "Giant Lichen",
+      "type": "Ингредиент",
+      "formId": "0007E8C1",
+      "effects": [
+        "Weakness to Shock",
+        "Ravage Health",
+        "Weakness to Poison",
+        "Restore Magicka"
+      ],
+      "weight": 0.25,
+      "value": 5,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-giant-s-toe",
+      "name": "Палец великана",
+      "originalName": "Giant's Toe",
+      "type": "Ингредиент",
+      "formId": "0003AD64",
+      "effects": [
+        "Damage Stamina",
+        "Fortify Health",
+        "Fortify Carry Weight",
+        "Damage Stamina Regen"
+      ],
+      "weight": 1,
+      "value": 20,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-glow-dust",
+      "name": "Сияющая пыль",
+      "originalName": "Glow Dust",
+      "type": "Ингредиент",
+      "formId": "0003AD73",
+      "effects": [
+        "Damage Magicka",
+        "Damage Magicka Regen",
+        "Fortify Destruction",
+        "Resist Shock"
+      ],
+      "weight": 0.5,
+      "value": 20,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-glowing-mushroom",
+      "name": "Светящийся гриб",
+      "originalName": "Glowing Mushroom",
+      "type": "Ингредиент",
+      "formId": "0007EE01",
+      "effects": [
+        "Resist Shock",
+        "Fortify Destruction",
+        "Fortify Smithing",
+        "Fortify Health"
+      ],
+      "weight": 0.2,
+      "value": 5,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-grass-pod",
+      "name": "Травяной стручок",
+      "originalName": "Grass Pod",
+      "type": "Ингредиент",
+      "formId": "00083E64",
+      "effects": [
+        "Resist Poison",
+        "Ravage Magicka",
+        "Fortify Alteration",
+        "Restore Magicka"
+      ],
+      "weight": 0.1,
+      "value": 1,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-hagraven-claw",
+      "name": "Коготь карги",
+      "originalName": "Hagraven Claw",
+      "type": "Ингредиент",
+      "formId": "0006B689",
+      "effects": [
+        "Resist Magic",
+        "Lingering Damage Magicka",
+        "Fortify Enchanting",
+        "Fortify Barter"
+      ],
+      "weight": 0.25,
+      "value": 20,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-hagraven-feathers",
+      "name": "Перья карги",
+      "originalName": "Hagraven Feathers",
+      "type": "Ингредиент",
+      "formId": "0003AD66",
+      "effects": [
+        "Damage Magicka",
+        "Fortify Conjuration",
+        "Frenzy",
+        "Weakness to Shock"
+      ],
+      "weight": 0.1,
+      "value": 20,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-hanging-moss",
+      "name": "Свисающий мох",
+      "originalName": "Hanging Moss",
+      "type": "Ингредиент",
+      "formId": "00057F91",
+      "effects": [
+        "Damage Magicka",
+        "Fortify Health",
+        "Damage Magicka Regen",
+        "Fortify One-handed"
+      ],
+      "weight": 0.25,
+      "value": 1,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-hawk-beak",
+      "name": "Клюв ястреба",
+      "originalName": "Hawk Beak",
+      "type": "Ингредиент",
+      "formId": "000E7EBC",
+      "effects": [
+        "Restore Stamina",
+        "Resist Frost",
+        "Fortify Carry Weight",
+        "Resist Shock"
+      ],
+      "weight": 0.25,
+      "value": 15,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-hawk-feathers",
+      "name": "Перья ястреба",
+      "originalName": "Hawk Feathers",
+      "type": "Ингредиент",
+      "formId": "000E7ED0",
+      "effects": [
+        "Cure Disease",
+        "Fortify Light Armor",
+        "Fortify One-handed",
+        "Fortify Sneak"
+      ],
+      "weight": 0.1,
+      "value": 15,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-histcarp",
+      "name": "Хисткарп",
+      "originalName": "Histcarp",
+      "type": "Ингредиент",
+      "formId": "00106E18",
+      "effects": [
+        "Restore Stamina",
+        "Fortify Magicka",
+        "Damage Stamina Regen",
+        "Waterbreathing"
+      ],
+      "weight": 0.25,
+      "value": 6,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-honeycomb",
+      "name": "Соты",
+      "originalName": "Honeycomb",
+      "type": "Ингредиент",
+      "formId": "000B08C5",
+      "effects": [
+        "Restore Stamina",
+        "Fortify Block",
+        "Fortify Light Armor",
+        "Ravage Stamina"
+      ],
+      "weight": 1,
+      "value": 5,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-human-flesh",
+      "name": "Человеческая плоть",
+      "originalName": "Human Flesh",
+      "type": "Ингредиент",
+      "formId": "001016B3",
+      "effects": [
+        "Damage Health",
+        "Paralysis",
+        "Restore Magicka",
+        "Fortify Sneak"
+      ],
+      "weight": 0.25,
+      "value": 1,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-human-heart",
+      "name": "Человеческое сердце",
+      "originalName": "Human Heart",
+      "type": "Ингредиент",
+      "formId": "000B18CD",
+      "effects": [
+        "Damage Health",
+        "Damage Magicka",
+        "Damage Magicka Regen",
+        "Frenzy"
+      ],
+      "weight": 1,
+      "value": 0,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-ice-wraith-teeth",
+      "name": "Зубы ледяного привидения",
+      "originalName": "Ice Wraith Teeth",
+      "type": "Ингредиент",
+      "formId": "0003AD6A",
+      "effects": [
+        "Weakness to Frost",
+        "Fortify Heavy Armor",
+        "Invisibility",
+        "Weakness to Fire"
+      ],
+      "weight": 0.25,
+      "value": 30,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-imp-stool",
+      "name": "Бесовский гриб",
+      "originalName": "Imp Stool",
+      "type": "Ингредиент",
+      "formId": "0004DA23",
+      "effects": [
+        "Damage Health",
+        "Lingering Damage Health",
+        "Paralysis",
+        "Restore Health"
+      ],
+      "weight": 0.3,
+      "value": 0,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-jazbay-grapes",
+      "name": "Виноград Джазби",
+      "originalName": "Jazbay Grapes",
+      "type": "Ингредиент",
+      "formId": "0006AC4A",
+      "effects": [
+        "Weakness to Magic",
+        "Fortify Magicka",
+        "Regenerate Magicka",
+        "Ravage Health"
+      ],
+      "weight": 0.2,
+      "value": 1,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-juniper-berries",
+      "name": "Ягоды можжевельника",
+      "originalName": "Juniper Berries",
+      "type": "Ингредиент",
+      "formId": "0005076E",
+      "effects": [
+        "Weakness to Fire",
+        "Fortify Marksman",
+        "Regenerate Health",
+        "Damage Stamina Regen"
+      ],
+      "weight": 0.1,
+      "value": 1,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-large-antlers",
+      "name": "Большие рога",
+      "originalName": "Large Antlers",
+      "type": "Ингредиент",
+      "formId": "0006BC0A",
+      "effects": [
+        "Restore Stamina",
+        "Fortify Stamina",
+        "Slow",
+        "Damage Stamina Regen"
+      ],
+      "weight": 0.1,
+      "value": 2,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-lavender",
+      "name": "Лаванда",
+      "originalName": "Lavender",
+      "type": "Ингредиент",
+      "formId": "00045C28",
+      "effects": [
+        "Resist Magic",
+        "Fortify Stamina",
+        "Ravage Magicka",
+        "Fortify Conjuration"
+      ],
+      "weight": 0.1,
+      "value": 1,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-luna-moth-wing",
+      "name": "Крыло лунного мотылька",
+      "originalName": "Luna Moth Wing",
+      "type": "Ингредиент",
+      "formId": "000727DF",
+      "effects": [
+        "Damage Magicka",
+        "Fortify Light Armor",
+        "Regenerate Health",
+        "Invisibility"
+      ],
+      "weight": 0.1,
+      "value": 5,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-moon-sugar",
+      "name": "Лунный сахар",
+      "originalName": "Moon Sugar",
+      "type": "Ингредиент",
+      "formId": "000D8E3F",
+      "effects": [
+        "Weakness to Fire",
+        "Resist Frost",
+        "Restore Magicka",
+        "Regenerate Magicka"
+      ],
+      "weight": 0.25,
+      "value": 50,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-mora-tapinella",
+      "name": "Мора тапинелла",
+      "originalName": "Mora Tapinella",
+      "type": "Ингредиент",
+      "formId": "000EC870",
+      "effects": [
+        "Restore Magicka",
+        "Lingering Damage Health",
+        "Regenerate Stamina",
+        "Fortify Illusion"
+      ],
+      "weight": 0.25,
+      "value": 4,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-mudcrab-chitin",
+      "name": "Хитин грязевого краба",
+      "originalName": "Mudcrab Chitin",
+      "type": "Ингредиент",
+      "formId": "0006BC00",
+      "effects": [
+        "Restore Stamina",
+        "Cure Disease",
+        "Resist Poison",
+        "Resist Fire"
+      ],
+      "weight": 0.25,
+      "value": 2,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-namira-s-rot",
+      "name": "Гниль Намиры",
+      "originalName": "Namira's Rot",
+      "type": "Ингредиент",
+      "formId": "0004DA24",
+      "effects": [
+        "Damage Magicka",
+        "Fortify Lockpicking",
+        "Fear",
+        "Regenerate Health"
+      ],
+      "weight": 0.25,
+      "value": 0,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-nightshade",
+      "name": "Паслён",
+      "originalName": "Nightshade",
+      "type": "Ингредиент",
+      "formId": "0002F44C",
+      "effects": [
+        "Damage Health",
+        "Damage Magicka Regen",
+        "Lingering Damage Stamina",
+        "Fortify Destruction"
+      ],
+      "weight": 0.1,
+      "value": 8,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-nirnroot",
+      "name": "Корень Нирна",
+      "originalName": "Nirnroot",
+      "type": "Ингредиент",
+      "formId": "00059B86",
+      "effects": [
+        "Damage Health",
+        "Damage Stamina",
+        "Invisibility",
+        "Resist Magic"
+      ],
+      "weight": 0.2,
+      "value": 10,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-nordic-barnacle",
+      "name": "Нордский ракушечник",
+      "originalName": "Nordic Barnacle",
+      "type": "Ингредиент",
+      "formId": "0007EDF5",
+      "effects": [
+        "Damage Magicka",
+        "Waterbreathing",
+        "Regenerate Health",
+        "Fortify Pickpocket"
+      ],
+      "weight": 0.2,
+      "value": 5,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-orange-dartwing",
+      "name": "Оранжевое крыло стрекозы",
+      "originalName": "Orange Dartwing",
+      "type": "Ингредиент",
+      "formId": "000BB956",
+      "effects": [
+        "Restore Stamina",
+        "Ravage Magicka",
+        "Fortify Pickpocket",
+        "Lingering Damage Health"
+      ],
+      "weight": 0.1,
+      "value": 1,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-pearl",
+      "name": "Жемчужина",
+      "originalName": "Pearl",
+      "type": "Ингредиент",
+      "formId": "000854FE",
+      "effects": [
+        "Restore Stamina",
+        "Fortify Block",
+        "Restore Magicka",
+        "Resist Shock"
+      ],
+      "weight": 0.1,
+      "value": 2,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-pine-thrush-egg",
+      "name": "Яйцо соснового дрозда",
+      "originalName": "Pine Thrush Egg",
+      "type": "Ингредиент",
+      "formId": "00023D6F",
+      "effects": [
+        "Restore Stamina",
+        "Fortify Lockpicking",
+        "Weakness to Poison",
+        "Resist Shock"
+      ],
+      "weight": 0.5,
+      "value": 2,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-powdered-mammoth-tusk",
+      "name": "Толчёный бивень мамонта",
+      "originalName": "Powdered Mammoth Tusk",
+      "type": "Ингредиент",
+      "formId": "0006BC10",
+      "effects": [
+        "Restore Stamina",
+        "Fortify Sneak",
+        "Weakness to Fire",
+        "Fear"
+      ],
+      "weight": 0.1,
+      "value": 2,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-purple-mountain-flower",
+      "name": "Лиловый горноцвет",
+      "originalName": "Purple Mountain Flower",
+      "type": "Ингредиент",
+      "formId": "00077E1E",
+      "effects": [
+        "Restore Stamina",
+        "Fortify Sneak",
+        "Lingering Damage Magicka",
+        "Resist Frost"
+      ],
+      "weight": 0.1,
+      "value": 2,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-red-mountain-flower",
+      "name": "Красный горноцвет",
+      "originalName": "Red Mountain Flower",
+      "type": "Ингредиент",
+      "formId": "00077E1D",
+      "effects": [
+        "Restore Magicka",
+        "Ravage Magicka",
+        "Fortify Magicka",
+        "Damage Health"
+      ],
+      "weight": 0.1,
+      "value": 2,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-river-betty",
+      "name": "Речная бетти",
+      "originalName": "River Betty",
+      "type": "Ингредиент",
+      "formId": "00106E1A",
+      "effects": [
+        "Damage Health",
+        "Fortify Alteration",
+        "Slow",
+        "Fortify Carry Weight"
+      ],
+      "weight": 0.25,
+      "value": 15,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-rock-warbler-egg",
+      "name": "Яйцо каменного дрозда",
+      "originalName": "Rock Warbler Egg",
+      "type": "Ингредиент",
+      "formId": "0007E8C8",
+      "effects": [
+        "Restore Health",
+        "Fortify One-handed",
+        "Damage Stamina",
+        "Weakness to Magic"
+      ],
+      "weight": 0.5,
+      "value": 2,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-sabre-cat-tooth",
+      "name": "Зуб саблезуба",
+      "originalName": "Sabre Cat Tooth",
+      "type": "Ингредиент",
+      "formId": "0006BC04",
+      "effects": [
+        "Restore Stamina",
+        "Fortify Heavy Armor",
+        "Fortify Smithing",
+        "Weakness to Poison"
+      ],
+      "weight": 0.1,
+      "value": 2,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-salt-pile",
+      "name": "Соль",
+      "originalName": "Salt Pile",
+      "type": "Ингредиент",
+      "formId": "00034CDF",
+      "effects": [
+        "Weakness to Magic",
+        "Fortify Restoration",
+        "Slow",
+        "Regenerate Magicka"
+      ],
+      "weight": 0.2,
+      "value": 2,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-scaly-pholiota",
+      "name": "Чешуйчатая фолиота",
+      "originalName": "Scaly Pholiota",
+      "type": "Ингредиент",
+      "formId": "0006F950",
+      "effects": [
+        "Weakness to Magic",
+        "Fortify Illusion",
+        "Regenerate Stamina",
+        "Fortify Carry Weight"
+      ],
+      "weight": 0.25,
+      "value": 4,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-silverside-perch",
+      "name": "Серебристый окунь",
+      "originalName": "Silverside Perch",
+      "type": "Ингредиент",
+      "formId": "00106E1C",
+      "effects": [
+        "Restore Stamina",
+        "Damage Stamina Regen",
+        "Ravage Health",
+        "Resist Frost"
+      ],
+      "weight": 0.25,
+      "value": 15,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-skeever-tail",
+      "name": "Хвост скивера",
+      "originalName": "Skeever Tail",
+      "type": "Ингредиент",
+      "formId": "0003AD6F",
+      "effects": [
+        "Damage Stamina Regen",
+        "Ravage Health",
+        "Damage Health",
+        "Fortify Light Armor"
+      ],
+      "weight": 0.2,
+      "value": 3,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-slaughterfish-egg",
+      "name": "Яйцо рыбы-убийцы",
+      "originalName": "Slaughterfish Egg",
+      "type": "Ингредиент",
+      "formId": "0007E8C5",
+      "effects": [
+        "Resist Poison",
+        "Fortify Pickpocket",
+        "Lingering Damage Health",
+        "Fortify Stamina"
+      ],
+      "weight": 0.2,
+      "value": 3,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-slaughterfish-scales",
+      "name": "Чешуя рыбы-убийцы",
+      "originalName": "Slaughterfish Scales",
+      "type": "Ингредиент",
+      "formId": "0003AD70",
+      "effects": [
+        "Resist Frost",
+        "Lingering Damage Health",
+        "Fortify Heavy Armor",
+        "Fortify Block"
+      ],
+      "weight": 0.1,
+      "value": 3,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-small-antlers",
+      "name": "Маленькие рога",
+      "originalName": "Small Antlers",
+      "type": "Ингредиент",
+      "formId": "0006BC0B",
+      "effects": [
+        "Weakness to Poison",
+        "Fortify Restoration",
+        "Lingering Damage Stamina",
+        "Damage Health"
+      ],
+      "weight": 0.1,
+      "value": 2,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-small-pearl",
+      "name": "Мелкая жемчужина",
+      "originalName": "Small Pearl",
+      "type": "Ингредиент",
+      "formId": "00085500",
+      "effects": [
+        "Restore Stamina",
+        "Fortify One-handed",
+        "Fortify Restoration",
+        "Resist Frost"
+      ],
+      "weight": 0.1,
+      "value": 2,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-snowberries",
+      "name": "Снежноягодник",
+      "originalName": "Snowberries",
+      "type": "Ингредиент",
+      "formId": "0001B3BD",
+      "effects": [
+        "Resist Fire",
+        "Fortify Enchanting",
+        "Resist Frost",
+        "Resist Shock"
+      ],
+      "weight": 0.1,
+      "value": 4,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-spider-egg",
+      "name": "Яйцо паука",
+      "originalName": "Spider Egg",
+      "type": "Ингредиент",
+      "formId": "0009151B",
+      "effects": [
+        "Damage Stamina",
+        "Damage Magicka Regen",
+        "Fortify Lockpicking",
+        "Fortify Marksman"
+      ],
+      "weight": 0.2,
+      "value": 5,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-spriggan-sap",
+      "name": "Сок сприггана",
+      "originalName": "Spriggan Sap",
+      "type": "Ингредиент",
+      "formId": "00063B5F",
+      "effects": [
+        "Damage Magicka Regen",
+        "Fortify Enchanting",
+        "Fortify Smithing",
+        "Fortify Alteration"
+      ],
+      "weight": 0.2,
+      "value": 15,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-swamp-fungal-pod",
+      "name": "Болотный грибной стручок",
+      "originalName": "Swamp Fungal Pod",
+      "type": "Ингредиент",
+      "formId": "0007E8B7",
+      "effects": [
+        "Resist Shock",
+        "Lingering Damage Magicka",
+        "Paralysis",
+        "Restore Health"
+      ],
+      "weight": 0.25,
+      "value": 5,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-taproot",
+      "name": "Корень-отросток",
+      "originalName": "Taproot",
+      "type": "Ингредиент",
+      "formId": "0003AD71",
+      "effects": [
+        "Weakness to Magic",
+        "Fortify Illusion",
+        "Regenerate Magicka",
+        "Restore Magicka"
+      ],
+      "weight": 0.5,
+      "value": 15,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-thistle-branch",
+      "name": "Ветка чертополоха",
+      "originalName": "Thistle Branch",
+      "type": "Ингредиент",
+      "formId": "000134AA",
+      "effects": [
+        "Resist Frost",
+        "Ravage Stamina",
+        "Resist Poison",
+        "Fortify Heavy Armor"
+      ],
+      "weight": 0.1,
+      "value": 1,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-torchbug-thorax",
+      "name": "Панцирь светлячка",
+      "originalName": "Torchbug Thorax",
+      "type": "Ингредиент",
+      "formId": "0004DA73",
+      "effects": [
+        "Restore Stamina",
+        "Lingering Damage Magicka",
+        "Weakness to Magic",
+        "Fortify Stamina"
+      ],
+      "weight": 0.1,
+      "value": 1,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-troll-fat",
+      "name": "Жир тролля",
+      "originalName": "Troll Fat",
+      "type": "Ингредиент",
+      "formId": "0003AD72",
+      "effects": [
+        "Resist Poison",
+        "Fortify Two-handed",
+        "Frenzy",
+        "Damage Health"
+      ],
+      "weight": 1,
+      "value": 15,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-tundra-cotton",
+      "name": "Тундровый хлопок",
+      "originalName": "Tundra Cotton",
+      "type": "Ингредиент",
+      "formId": "0003F7F8",
+      "effects": [
+        "Resist Magic",
+        "Fortify Magicka",
+        "Fortify Block",
+        "Fortify Barter"
+      ],
+      "weight": 0.1,
+      "value": 1,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-vampire-dust",
+      "name": "Прах вампира",
+      "originalName": "Vampire Dust",
+      "type": "Ингредиент",
+      "formId": "0003AD76",
+      "effects": [
+        "Invisibility",
+        "Restore Magicka",
+        "Regenerate Health",
+        "Cure Disease"
+      ],
+      "weight": 0.2,
+      "value": 25,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-void-salts",
+      "name": "Пустотная соль",
+      "originalName": "Void Salts",
+      "type": "Ингредиент",
+      "formId": "0003AD60",
+      "effects": [
+        "Weakness to Shock",
+        "Resist Magic",
+        "Damage Health",
+        "Fortify Magicka"
+      ],
+      "weight": 0.2,
+      "value": 125,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-wheat",
+      "name": "Пшеница",
+      "originalName": "Wheat",
+      "type": "Ингредиент",
+      "formId": "0004B0BA",
+      "effects": [
+        "Restore Health",
+        "Fortify Health",
+        "Damage Stamina Regen",
+        "Lingering Damage Magicka"
+      ],
+      "weight": 0.1,
+      "value": 5,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-white-cap",
+      "name": "Белый колпак",
+      "originalName": "White Cap",
+      "type": "Ингредиент",
+      "formId": "0004DA22",
+      "effects": [
+        "Weakness to Frost",
+        "Fortify Heavy Armor",
+        "Restore Magicka",
+        "Ravage Magicka"
+      ],
+      "weight": 0.3,
+      "value": 0,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "id": "ingredient-wisp-wrappings",
+      "name": "Обмотки огонька",
+      "originalName": "Wisp Wrappings",
+      "type": "Ингредиент",
+      "formId": "0006BC0E",
+      "effects": [
+        "Restore Stamina",
+        "Fortify Destruction",
+        "Fortify Carry Weight",
+        "Resist Magic"
+      ],
+      "weight": 0.1,
+      "value": 2,
+      "description": "Алхимический ингредиент. Свойства раскрываются при изучении в алхимической лаборатории.",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "barenziah-stones",
+      "name": "Камни Барензии",
+      "type": "Коллекция",
+      "category": "Редкие предметы",
+      "description": "24 камня, разбросанных по Скайриму; полный набор связан с Гильдией воров.",
+      "location": "Разные локации Скайрима",
+      "region": "whiterun"
+    },
+    {
+      "id": "dragon-priest-masks",
+      "name": "Маски драконьих жрецов",
+      "type": "Коллекция",
+      "category": "Артефакты",
+      "description": "Особые маски, которые можно получить у драконьих жрецов в древних гробницах.",
+      "location": "Нордские руины",
+      "region": "pale"
+    },
+    {
+      "id": "black-books",
+      "name": "Чёрные книги",
+      "type": "Коллекция",
+      "category": "Книги",
+      "description": "Даэдрические книги, связанные с Хермеусом Морой и Солстхеймом.",
+      "location": "Солстхейм",
+      "region": "eastmarch",
+      "dlc": "Dragonborn"
+    }
+  ],
+  "companions": [
+    {
+      "id": "lydia",
+      "name": "Лидия",
+      "race": "Норд",
+      "role": "Воин",
+      "location": "Драконий Предел, Вайтран",
+      "description": "Хускарл ярла Балгруфа; может сопровождать Довакина после получения титула тана Вайтрана.",
+      "region": "whiterun"
+    },
+    {
+      "id": "faendal",
+      "name": "Фендал",
+      "race": "Босмер",
+      "role": "Лучник",
+      "location": "Ривервуд",
+      "description": "Лучник из Ривервуда, доступный в спутники после разрешения конфликта со Свеном.",
+      "region": "whiterun"
+    },
+    {
+      "id": "serana",
+      "name": "Серана",
+      "race": "Вампир",
+      "role": "Некромант",
+      "location": "Крепость Волкихар",
+      "description": "Сюжетный персонаж дополнения Dawnguard.",
+      "region": "haafingar",
+      "dlc": "Dawnguard"
+    }
+  ]
+}
