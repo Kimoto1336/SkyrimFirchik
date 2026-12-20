@@ -6,6 +6,7 @@
   const PAGE_INFO = {
     weapons: ['Оружие', 'Одноручное и двуручное оружие, луки, арбалеты, посохи и уникальные экземпляры.'],
     armor: ['Броня', 'Лёгкая и тяжёлая броня, щиты, одежда и уникальные комплекты.'],
+    ammo: ['Боеприпасы', 'Стрелы и арбалетные болты, включая Dawnguard и Creation Club.'],
     spells: ['Заклинания и крики', 'Школы магии, заклинания, способности и отдельные слова драконьих криков.'],
     alchemy: ['Алхимия', 'Ингредиенты, четыре свойства каждого растения и консольные Form ID.'],
     collectibles: ['Коллекция', 'Камни Барензии, маски драконьих жрецов, чёрные книги и другие наборы.'],
@@ -70,6 +71,7 @@
       ['map', 'Карта Скайрима', 'Владения, города и находки'],
       ['weapons', 'Оружие', 'Клинки, луки, топоры и посохи'],
       ['armor', 'Броня', 'Комплекты, щиты и экипировка'],
+      ['ammo', 'Боеприпасы', 'Стрелы и болты'],
       ['spells', 'Заклинания и крики', 'Магия и слова силы'],
       ['alchemy', 'Алхимия', 'Ингредиенты и эффекты'],
       ['collectibles', 'Коллекция', 'Редкие предметы'],
@@ -79,6 +81,7 @@
     const stats = [
       ['Оружие', records('weapons').length],
       ['Броня', records('armor').length],
+      ['Боеприпасы', records('ammo').length],
       ['Заклинания и крики', records('spells').length],
       ['Ингредиенты', records('alchemy').length],
       ['Артефакты', records('artifacts').length],
@@ -197,7 +200,7 @@
     if (typeof item.command === 'string' && item.command.trim()) return item.command;
     if (!item.formId) return '';
     if (page === 'spells') return 'player.addspell ' + item.formId;
-    if (page === 'weapons' || page === 'armor' || page === 'alchemy' ||
+    if (page === 'weapons' || page === 'armor' || page === 'ammo' || page === 'alchemy' ||
         page === 'artifacts' || page === 'collectibles') {
       return 'player.additem ' + item.formId + ' 1';
     }
@@ -216,6 +219,8 @@
       facts = [['Категория', item.type], ['Урон', item.damage], ['Вес', item.weight], ['Стоимость', item.value]];
     } else if (page === 'armor') {
       facts = [['Категория', item.type], ['Защита', item.armor], ['Вес', item.weight], ['Стоимость', item.value]];
+    } else if (page === 'ammo') {
+      facts = [['Категория', item.type], ['Урон', item.damage], ['Вес', item.weight], ['Стоимость', item.value]];
     } else if (page === 'spells') {
       facts = [['Школа / тип', item.school], ['Уровень', item.level], ['Эффект', item.effect]];
     } else if (page === 'alchemy') {
@@ -310,7 +315,7 @@
       esc(source.name) + '</a> — ' + esc(source.purpose) + '</li>'
     ).join('');
     const counters = [
-      ['weapons-count', 'weapons'], ['armor-count', 'armor'],
+      ['weapons-count', 'weapons'], ['armor-count', 'armor'], ['ammo-count', 'ammo'],
       ['spells-count', 'spells'], ['alchemy-count', 'alchemy'],
       ['collectibles-count', 'collectibles'], ['artifacts-count', 'artifacts'],
       ['companions-count', 'companions']
