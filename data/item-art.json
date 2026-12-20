@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "description": "Remote in-game screenshots from official Bethesda news articles. Images are not copied into the repository; each item includes a link to its original source.",
+  "description": "Remote Skyrim gameplay screenshots and inventory icons. The 91 alchemy icons are linked to UESP-hosted thumbnails and are not copied into this repository. Each image credits and links to its source.",
   "items": {
     "bow-of-shadows": {
       "imageUrl": "https://res.cloudinary.com/dewzjk72j/image/authenticated/s--fV1fQHWM--/c_lfill%2Cw_640/f_auto%3Aimage%2Cq_auto/v1/contentful/rporu91m20dc/PqZlSnJqHzUrVjpHurKR1/d3cdb32ddd93f864f9c6b7c4a8490e96/SKY10_Bow_in-body.png",
@@ -615,6 +615,825 @@
       "sourceName": "Scrolls Guided — Fahlbtharz Guide",
       "sourceUrl": "https://scrollsguided.com/skyrim/fahlbtharz-guide/",
       "sourceTitle": "Fahlbtharz Guide"
+    },
+    "ingredient-abecean-longfin": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/7/7a/SR-icon-ingredient-Abecean_Longfin.png/128px-SR-icon-ingredient-Abecean_Longfin.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Абесинская длинноплавница» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Abecean Longfin",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Abecean_Longfin",
+      "sourceTitle": "Skyrim: Abecean Longfin"
+    },
+    "ingredient-bear-claws": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/0/04/SR-icon-ingredient-Bear_Claws.png/128px-SR-icon-ingredient-Bear_Claws.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Медвежьи когти» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Bear Claws",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Bear_Claws",
+      "sourceTitle": "Skyrim: Bear Claws"
+    },
+    "ingredient-bee": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/b/b8/SR-icon-ingredient-Bee.png/128px-SR-icon-ingredient-Bee.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Пчела» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Bee",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Bee",
+      "sourceTitle": "Skyrim: Bee"
+    },
+    "ingredient-beehive-husk": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/8/84/SR-icon-ingredient-Beehive_Husk.png/128px-SR-icon-ingredient-Beehive_Husk.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Пчелиные соты» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Beehive Husk",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Beehive_Husk",
+      "sourceTitle": "Skyrim: Beehive Husk"
+    },
+    "ingredient-bleeding-crown": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/a/a6/SR-icon-ingredient-Bleeding_Crown.png/128px-SR-icon-ingredient-Bleeding_Crown.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Кровавая корона» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Bleeding Crown",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Bleeding_Crown",
+      "sourceTitle": "Skyrim: Bleeding Crown"
+    },
+    "ingredient-blisterwort": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/2/2b/SR-icon-ingredient-Blisterwort.png/128px-SR-icon-ingredient-Blisterwort.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Вздутка» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Blisterwort",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Blisterwort",
+      "sourceTitle": "Skyrim: Blisterwort"
+    },
+    "ingredient-blue-butterfly-wing": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/1/16/SR-icon-ingredient-Blue_Butterfly_Wing.png/128px-SR-icon-ingredient-Blue_Butterfly_Wing.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Крыло синей бабочки» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Blue Butterfly Wing",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Blue_Butterfly_Wing",
+      "sourceTitle": "Skyrim: Blue Butterfly Wing"
+    },
+    "ingredient-blue-dartwing": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/e/ee/SR-icon-ingredient-Blue_Dartwing.png/128px-SR-icon-ingredient-Blue_Dartwing.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Синее крыло стрекозы» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Blue Dartwing",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Blue_Dartwing",
+      "sourceTitle": "Skyrim: Blue Dartwing"
+    },
+    "ingredient-blue-mountain-flower": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/3/38/SR-icon-ingredient-Blue_Mountain_Flower.png/128px-SR-icon-ingredient-Blue_Mountain_Flower.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Голубой горноцвет» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Blue Mountain Flower",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Blue_Mountain_Flower",
+      "sourceTitle": "Skyrim: Blue Mountain Flower"
+    },
+    "ingredient-bone-meal": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/f/f9/SR-icon-ingredient-Bone_Meal.png/128px-SR-icon-ingredient-Bone_Meal.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Костная мука» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Bone Meal",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Bone_Meal",
+      "sourceTitle": "Skyrim: Bone Meal"
+    },
+    "ingredient-briar-heart": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/6/6a/SR-icon-ingredient-Briar_Heart.png/128px-SR-icon-ingredient-Briar_Heart.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Вересковое сердце» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Briar Heart",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Briar_Heart",
+      "sourceTitle": "Skyrim: Briar Heart"
+    },
+    "ingredient-butterfly-wing": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/1/16/SR-icon-ingredient-Blue_Butterfly_Wing.png/128px-SR-icon-ingredient-Blue_Butterfly_Wing.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Крыло бабочки» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Butterfly Wing",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Butterfly_Wing",
+      "sourceTitle": "Skyrim: Butterfly Wing"
+    },
+    "ingredient-canis-root": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/f/f6/SR-icon-ingredient-Canis_Root.png/128px-SR-icon-ingredient-Canis_Root.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Корень собачьего корня» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Canis Root",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Canis_Root",
+      "sourceTitle": "Skyrim: Canis Root"
+    },
+    "ingredient-charred-skeever-hide": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/7/71/SR-icon-ingredient-Charred_Skeever_Hide.png/128px-SR-icon-ingredient-Charred_Skeever_Hide.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Обугленная шкурка скивера» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Charred Skeever Hide",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Charred_Skeever_Hide",
+      "sourceTitle": "Skyrim: Charred Skeever Hide"
+    },
+    "ingredient-chaurus-eggs": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/4/47/SR-icon-ingredient-Chaurus_Eggs.png/128px-SR-icon-ingredient-Chaurus_Eggs.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Яйца коруса» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Chaurus Eggs",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Chaurus_Eggs",
+      "sourceTitle": "Skyrim: Chaurus Eggs"
+    },
+    "ingredient-chicken-s-egg": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/d/de/SR-icon-ingredient-Chicken%27s_Egg.png/128px-SR-icon-ingredient-Chicken%27s_Egg.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Куриное яйцо» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Chicken's Egg",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Chicken_s_Egg",
+      "sourceTitle": "Skyrim: Chicken's Egg"
+    },
+    "ingredient-creep-cluster": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/1/15/SR-icon-ingredient-Creep_Cluster.png/128px-SR-icon-ingredient-Creep_Cluster.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Ползучая лоза» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Creep Cluster",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Creep_Cluster",
+      "sourceTitle": "Skyrim: Creep Cluster"
+    },
+    "ingredient-crimson-nirnroot": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/5/55/SR-icon-ingredient-Crimson_Nirnroot.png/128px-SR-icon-ingredient-Crimson_Nirnroot.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Багровый корень Нирна» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Crimson Nirnroot",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Crimson_Nirnroot",
+      "sourceTitle": "Skyrim: Crimson Nirnroot"
+    },
+    "ingredient-cyrodilic-spadetail": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/a/a9/SR-icon-ingredient-Cyrodilic_Spadetail.png/128px-SR-icon-ingredient-Cyrodilic_Spadetail.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Сиродильская лопастехвостка» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Cyrodilic Spadetail",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Cyrodilic_Spadetail",
+      "sourceTitle": "Skyrim: Cyrodilic Spadetail"
+    },
+    "ingredient-daedra-heart": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/b/b1/SR-icon-ingredient-Daedra_Heart.png/128px-SR-icon-ingredient-Daedra_Heart.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Сердце даэдра» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Daedra Heart",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Daedra_Heart",
+      "sourceTitle": "Skyrim: Daedra Heart"
+    },
+    "ingredient-deathbell": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/5/58/SR-icon-ingredient-Deathbell.png/128px-SR-icon-ingredient-Deathbell.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Смертельный колокольчик» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Deathbell",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Deathbell",
+      "sourceTitle": "Skyrim: Deathbell"
+    },
+    "ingredient-dragon-s-tongue": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/0/0e/SR-icon-ingredient-Dragons_Tongue.png/128px-SR-icon-ingredient-Dragons_Tongue.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Драконий язык» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Dragon's Tongue",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Dragon_s_Tongue",
+      "sourceTitle": "Skyrim: Dragon's Tongue"
+    },
+    "ingredient-dwarven-oil": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/e/e5/SR-icon-ingredient-Dwarven_Oil.png/128px-SR-icon-ingredient-Dwarven_Oil.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Двемерское масло» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Dwarven Oil",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Dwarven_Oil",
+      "sourceTitle": "Skyrim: Dwarven Oil"
+    },
+    "ingredient-ectoplasm": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/f/f1/SR-icon-ingredient-Ectoplasm.png/128px-SR-icon-ingredient-Ectoplasm.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Эктоплазма» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Ectoplasm",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ectoplasm",
+      "sourceTitle": "Skyrim: Ectoplasm"
+    },
+    "ingredient-elves-ear": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/7/7a/SR-icon-ingredient-Elves_Ear.png/128px-SR-icon-ingredient-Elves_Ear.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Ухо эльфа» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Elves Ear",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Elves_Ear",
+      "sourceTitle": "Skyrim: Elves Ear"
+    },
+    "ingredient-eye-of-sabre-cat": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/4/4e/SR-icon-ingredient-Eye_of_Sabre_Cat.png/128px-SR-icon-ingredient-Eye_of_Sabre_Cat.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Глаз саблезуба» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Eye of Sabre Cat",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Eye_of_Sabre_Cat",
+      "sourceTitle": "Skyrim: Eye of Sabre Cat"
+    },
+    "ingredient-falmer-ear": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/6/6e/SR-icon-ingredient-Falmer_Ear.png/128px-SR-icon-ingredient-Falmer_Ear.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Ухо фалмера» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Falmer Ear",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Falmer_Ear",
+      "sourceTitle": "Skyrim: Falmer Ear"
+    },
+    "ingredient-fire-salts": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/c/cc/SR-icon-ingredient-Fire_Salts.png/128px-SR-icon-ingredient-Fire_Salts.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Огненная соль» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Fire Salts",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Fire_Salts",
+      "sourceTitle": "Skyrim: Fire Salts"
+    },
+    "ingredient-fly-amanita": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/7/76/SR-icon-ingredient-Fly_Amanita.png/128px-SR-icon-ingredient-Fly_Amanita.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Мухомор» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Fly Amanita",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Fly_Amanita",
+      "sourceTitle": "Skyrim: Fly Amanita"
+    },
+    "ingredient-frost-mirriam": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/9/99/SR-icon-ingredient-Frost_Mirriam.png/128px-SR-icon-ingredient-Frost_Mirriam.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Морозная мирамила» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Frost Mirriam",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Frost_Mirriam",
+      "sourceTitle": "Skyrim: Frost Mirriam"
+    },
+    "ingredient-frost-salts": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/5/58/SR-icon-ingredient-Frost_Salts.png/128px-SR-icon-ingredient-Frost_Salts.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Морозная соль» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Frost Salts",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Frost_Salts",
+      "sourceTitle": "Skyrim: Frost Salts"
+    },
+    "ingredient-garlic": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/e/e5/SR-icon-ingredient-Garlic.png/128px-SR-icon-ingredient-Garlic.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Чеснок» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Garlic",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Garlic",
+      "sourceTitle": "Skyrim: Garlic"
+    },
+    "ingredient-giant-lichen": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/8/8b/SR-icon-ingredient-Giant_Lichen.png/128px-SR-icon-ingredient-Giant_Lichen.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Гигантский лишайник» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Giant Lichen",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Giant_Lichen",
+      "sourceTitle": "Skyrim: Giant Lichen"
+    },
+    "ingredient-giant-s-toe": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/b/bc/SR-icon-ingredient-Giants_Toe.png/128px-SR-icon-ingredient-Giants_Toe.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Палец великана» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Giant's Toe",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Giant_s_Toe",
+      "sourceTitle": "Skyrim: Giant's Toe"
+    },
+    "ingredient-glow-dust": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/f/f8/SR-icon-ingredient-Glow_Dust.png/128px-SR-icon-ingredient-Glow_Dust.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Сияющая пыль» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Glow Dust",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Glow_Dust",
+      "sourceTitle": "Skyrim: Glow Dust"
+    },
+    "ingredient-glowing-mushroom": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/7/71/SR-icon-ingredient-Glowing_Mushroom.png/128px-SR-icon-ingredient-Glowing_Mushroom.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Светящийся гриб» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Glowing Mushroom",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Glowing_Mushroom",
+      "sourceTitle": "Skyrim: Glowing Mushroom"
+    },
+    "ingredient-grass-pod": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/7/78/SR-icon-ingredient-Grass_Pod.png/128px-SR-icon-ingredient-Grass_Pod.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Травяной стручок» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Grass Pod",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Grass_Pod",
+      "sourceTitle": "Skyrim: Grass Pod"
+    },
+    "ingredient-hagraven-claw": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/3/30/SR-icon-ingredient-Hagraven_Claw.png/128px-SR-icon-ingredient-Hagraven_Claw.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Коготь карги» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Hagraven Claw",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Hagraven_Claw",
+      "sourceTitle": "Skyrim: Hagraven Claw"
+    },
+    "ingredient-hagraven-feathers": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/d/d8/SR-icon-ingredient-Hagraven_Feathers.png/128px-SR-icon-ingredient-Hagraven_Feathers.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Перья карги» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Hagraven Feathers",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Hagraven_Feathers",
+      "sourceTitle": "Skyrim: Hagraven Feathers"
+    },
+    "ingredient-hanging-moss": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/2/22/SR-icon-ingredient-Hanging_Moss.png/128px-SR-icon-ingredient-Hanging_Moss.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Свисающий мох» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Hanging Moss",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Hanging_Moss",
+      "sourceTitle": "Skyrim: Hanging Moss"
+    },
+    "ingredient-hawk-beak": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/6/69/SR-icon-ingredient-Hawk_Beak.png/128px-SR-icon-ingredient-Hawk_Beak.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Клюв ястреба» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Hawk Beak",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Hawk_Beak",
+      "sourceTitle": "Skyrim: Hawk Beak"
+    },
+    "ingredient-hawk-feathers": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/5/5c/SR-icon-ingredient-Hawk_Feathers.png/128px-SR-icon-ingredient-Hawk_Feathers.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Перья ястреба» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Hawk Feathers",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Hawk_Feathers",
+      "sourceTitle": "Skyrim: Hawk Feathers"
+    },
+    "ingredient-histcarp": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/e/ec/SR-icon-ingredient-Histcarp.png/128px-SR-icon-ingredient-Histcarp.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Хисткарп» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Histcarp",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Histcarp",
+      "sourceTitle": "Skyrim: Histcarp"
+    },
+    "ingredient-honeycomb": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/e/e0/SR-icon-ingredient-Honeycomb.png/128px-SR-icon-ingredient-Honeycomb.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Соты» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Honeycomb",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Honeycomb",
+      "sourceTitle": "Skyrim: Honeycomb"
+    },
+    "ingredient-human-flesh": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/9/9d/SR-icon-ingredient-Human_Flesh.png/128px-SR-icon-ingredient-Human_Flesh.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Человеческая плоть» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Human Flesh",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Human_Flesh",
+      "sourceTitle": "Skyrim: Human Flesh"
+    },
+    "ingredient-human-heart": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/f/f6/SR-icon-ingredient-Human_Heart.png/128px-SR-icon-ingredient-Human_Heart.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Человеческое сердце» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Human Heart",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Human_Heart",
+      "sourceTitle": "Skyrim: Human Heart"
+    },
+    "ingredient-ice-wraith-teeth": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/9/95/SR-icon-ingredient-Ice_Wraith_Teeth.png/128px-SR-icon-ingredient-Ice_Wraith_Teeth.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Зубы ледяного привидения» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Ice Wraith Teeth",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Ice_Wraith_Teeth",
+      "sourceTitle": "Skyrim: Ice Wraith Teeth"
+    },
+    "ingredient-imp-stool": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/7/77/SR-icon-ingredient-Imp_Stool.png/128px-SR-icon-ingredient-Imp_Stool.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Бесовский гриб» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Imp Stool",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Imp_Stool",
+      "sourceTitle": "Skyrim: Imp Stool"
+    },
+    "ingredient-jazbay-grapes": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/5/50/SR-icon-ingredient-Jazbay_Grapes.png/128px-SR-icon-ingredient-Jazbay_Grapes.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Виноград Джазби» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Jazbay Grapes",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Jazbay_Grapes",
+      "sourceTitle": "Skyrim: Jazbay Grapes"
+    },
+    "ingredient-juniper-berries": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/1/10/SR-icon-ingredient-Juniper_Berries.png/128px-SR-icon-ingredient-Juniper_Berries.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Ягоды можжевельника» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Juniper Berries",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Juniper_Berries",
+      "sourceTitle": "Skyrim: Juniper Berries"
+    },
+    "ingredient-large-antlers": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/6/69/SR-icon-ingredient-Large_Antlers.png/128px-SR-icon-ingredient-Large_Antlers.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Большие рога» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Large Antlers",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Large_Antlers",
+      "sourceTitle": "Skyrim: Large Antlers"
+    },
+    "ingredient-lavender": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/3/30/SR-icon-ingredient-Lavender.png/128px-SR-icon-ingredient-Lavender.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Лаванда» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Lavender",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Lavender",
+      "sourceTitle": "Skyrim: Lavender"
+    },
+    "ingredient-luna-moth-wing": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/f/f6/SR-icon-ingredient-Luna_Moth_Wing.png/128px-SR-icon-ingredient-Luna_Moth_Wing.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Крыло лунного мотылька» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Luna Moth Wing",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Luna_Moth_Wing",
+      "sourceTitle": "Skyrim: Luna Moth Wing"
+    },
+    "ingredient-moon-sugar": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/4/48/SR-icon-ingredient-Moon_Sugar.png/128px-SR-icon-ingredient-Moon_Sugar.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Лунный сахар» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Moon Sugar",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Moon_Sugar",
+      "sourceTitle": "Skyrim: Moon Sugar"
+    },
+    "ingredient-mora-tapinella": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/5/51/SR-icon-ingredient-Mora_Tapinella.png/128px-SR-icon-ingredient-Mora_Tapinella.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Мора тапинелла» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Mora Tapinella",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Mora_Tapinella",
+      "sourceTitle": "Skyrim: Mora Tapinella"
+    },
+    "ingredient-mudcrab-chitin": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/7/74/SR-icon-ingredient-Mudcrab_Chitin.png/128px-SR-icon-ingredient-Mudcrab_Chitin.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Хитин грязевого краба» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Mudcrab Chitin",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Mudcrab_Chitin",
+      "sourceTitle": "Skyrim: Mudcrab Chitin"
+    },
+    "ingredient-namira-s-rot": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/5/59/SR-icon-ingredient-Namira%27s_Rot.png/128px-SR-icon-ingredient-Namira%27s_Rot.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Гниль Намиры» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Namira's Rot",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Namira_s_Rot",
+      "sourceTitle": "Skyrim: Namira's Rot"
+    },
+    "ingredient-nightshade": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/6/6f/SR-icon-ingredient-Nightshade.png/128px-SR-icon-ingredient-Nightshade.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Паслён» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Nightshade",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Nightshade",
+      "sourceTitle": "Skyrim: Nightshade"
+    },
+    "ingredient-nirnroot": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/5/55/SR-icon-ingredient-Crimson_Nirnroot.png/128px-SR-icon-ingredient-Crimson_Nirnroot.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Корень Нирна» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Nirnroot",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Nirnroot",
+      "sourceTitle": "Skyrim: Nirnroot"
+    },
+    "ingredient-nordic-barnacle": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/7/75/SR-icon-ingredient-Nordic_Barnacle.png/128px-SR-icon-ingredient-Nordic_Barnacle.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Нордский ракушечник» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Nordic Barnacle",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Nordic_Barnacle",
+      "sourceTitle": "Skyrim: Nordic Barnacle"
+    },
+    "ingredient-orange-dartwing": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/e/e7/SR-icon-ingredient-Orange_Dartwing.png/128px-SR-icon-ingredient-Orange_Dartwing.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Оранжевое крыло стрекозы» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Orange Dartwing",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Orange_Dartwing",
+      "sourceTitle": "Skyrim: Orange Dartwing"
+    },
+    "ingredient-pearl": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/a/ad/SR-icon-ingredient-Pearl.png/128px-SR-icon-ingredient-Pearl.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Жемчужина» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Pearl",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Pearl",
+      "sourceTitle": "Skyrim: Pearl"
+    },
+    "ingredient-pine-thrush-egg": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/0/0f/SR-icon-ingredient-Pine_Thrush_Egg.png/128px-SR-icon-ingredient-Pine_Thrush_Egg.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Яйцо соснового дрозда» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Pine Thrush Egg",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Pine_Thrush_Egg",
+      "sourceTitle": "Skyrim: Pine Thrush Egg"
+    },
+    "ingredient-powdered-mammoth-tusk": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/c/c9/SR-icon-ingredient-Powdered_Mammoth_Tusk.png/128px-SR-icon-ingredient-Powdered_Mammoth_Tusk.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Толчёный бивень мамонта» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Powdered Mammoth Tusk",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Powdered_Mammoth_Tusk",
+      "sourceTitle": "Skyrim: Powdered Mammoth Tusk"
+    },
+    "ingredient-purple-mountain-flower": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/e/e1/SR-icon-ingredient-Purple_Mountain_Flower.png/128px-SR-icon-ingredient-Purple_Mountain_Flower.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Лиловый горноцвет» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Purple Mountain Flower",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Purple_Mountain_Flower",
+      "sourceTitle": "Skyrim: Purple Mountain Flower"
+    },
+    "ingredient-red-mountain-flower": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/b/bb/SR-icon-ingredient-Red_Mountain_Flower.png/128px-SR-icon-ingredient-Red_Mountain_Flower.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Красный горноцвет» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Red Mountain Flower",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Red_Mountain_Flower",
+      "sourceTitle": "Skyrim: Red Mountain Flower"
+    },
+    "ingredient-river-betty": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/2/25/SR-icon-ingredient-River_Betty.png/128px-SR-icon-ingredient-River_Betty.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Речная бетти» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — River Betty",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:River_Betty",
+      "sourceTitle": "Skyrim: River Betty"
+    },
+    "ingredient-rock-warbler-egg": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/f/fc/SR-icon-ingredient-Rock_Warbler_Egg.png/128px-SR-icon-ingredient-Rock_Warbler_Egg.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Яйцо каменного дрозда» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Rock Warbler Egg",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Rock_Warbler_Egg",
+      "sourceTitle": "Skyrim: Rock Warbler Egg"
+    },
+    "ingredient-sabre-cat-tooth": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/1/1b/SR-icon-ingredient-Sabre_Cat_Tooth.png/128px-SR-icon-ingredient-Sabre_Cat_Tooth.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Зуб саблезуба» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Sabre Cat Tooth",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Sabre_Cat_Tooth",
+      "sourceTitle": "Skyrim: Sabre Cat Tooth"
+    },
+    "ingredient-salt-pile": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/3/36/SR-icon-ingredient-Salt_Pile.png/128px-SR-icon-ingredient-Salt_Pile.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Соль» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Salt Pile",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Salt_Pile",
+      "sourceTitle": "Skyrim: Salt Pile"
+    },
+    "ingredient-scaly-pholiota": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/1/18/SR-icon-ingredient-Scaly_Pholiota.png/128px-SR-icon-ingredient-Scaly_Pholiota.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Чешуйчатая фолиота» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Scaly Pholiota",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Scaly_Pholiota",
+      "sourceTitle": "Skyrim: Scaly Pholiota"
+    },
+    "ingredient-silverside-perch": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/3/32/SR-icon-ingredient-Silverside_Perch.png/128px-SR-icon-ingredient-Silverside_Perch.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Серебристый окунь» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Silverside Perch",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Silverside_Perch",
+      "sourceTitle": "Skyrim: Silverside Perch"
+    },
+    "ingredient-skeever-tail": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/d/dc/SR-icon-ingredient-Skeever_Tail.png/128px-SR-icon-ingredient-Skeever_Tail.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Хвост скивера» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Skeever Tail",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Skeever_Tail",
+      "sourceTitle": "Skyrim: Skeever Tail"
+    },
+    "ingredient-slaughterfish-egg": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/8/84/SR-icon-ingredient-Slaughterfish_Egg.png/128px-SR-icon-ingredient-Slaughterfish_Egg.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Яйцо рыбы-убийцы» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Slaughterfish Egg",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Slaughterfish_Egg",
+      "sourceTitle": "Skyrim: Slaughterfish Egg"
+    },
+    "ingredient-slaughterfish-scales": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/0/0f/SR-icon-ingredient-Slaughterfish_Scales.png/128px-SR-icon-ingredient-Slaughterfish_Scales.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Чешуя рыбы-убийцы» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Slaughterfish Scales",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Slaughterfish_Scales",
+      "sourceTitle": "Skyrim: Slaughterfish Scales"
+    },
+    "ingredient-small-antlers": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/4/4e/SR-icon-ingredient-Small_Antlers.png/128px-SR-icon-ingredient-Small_Antlers.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Маленькие рога» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Small Antlers",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Small_Antlers",
+      "sourceTitle": "Skyrim: Small Antlers"
+    },
+    "ingredient-small-pearl": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/8/8f/SR-icon-ingredient-Small_Pearl.png/128px-SR-icon-ingredient-Small_Pearl.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Мелкая жемчужина» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Small Pearl",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Small_Pearl",
+      "sourceTitle": "Skyrim: Small Pearl"
+    },
+    "ingredient-snowberries": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/d/d3/SR-icon-ingredient-Snowberries.png/128px-SR-icon-ingredient-Snowberries.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Снежноягодник» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Snowberries",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Snowberries",
+      "sourceTitle": "Skyrim: Snowberries"
+    },
+    "ingredient-spider-egg": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/0/07/SR-icon-ingredient-Spider_Egg.png/128px-SR-icon-ingredient-Spider_Egg.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Яйцо паука» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Spider Egg",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Spider_Egg",
+      "sourceTitle": "Skyrim: Spider Egg"
+    },
+    "ingredient-spriggan-sap": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/d/d6/SR-icon-ingredient-Spriggan_Sap.png/128px-SR-icon-ingredient-Spriggan_Sap.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Сок сприггана» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Spriggan Sap",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Spriggan_Sap",
+      "sourceTitle": "Skyrim: Spriggan Sap"
+    },
+    "ingredient-swamp-fungal-pod": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/9/92/SR-icon-ingredient-Swamp_Fungal_Pod.png/128px-SR-icon-ingredient-Swamp_Fungal_Pod.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Болотный грибной стручок» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Swamp Fungal Pod",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Swamp_Fungal_Pod",
+      "sourceTitle": "Skyrim: Swamp Fungal Pod"
+    },
+    "ingredient-taproot": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/7/78/SR-icon-ingredient-Taproot.png/128px-SR-icon-ingredient-Taproot.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Корень-отросток» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Taproot",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Taproot",
+      "sourceTitle": "Skyrim: Taproot"
+    },
+    "ingredient-thistle-branch": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/b/bf/SR-icon-ingredient-Thistle_Branch.png/128px-SR-icon-ingredient-Thistle_Branch.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Ветка чертополоха» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Thistle Branch",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Thistle_Branch",
+      "sourceTitle": "Skyrim: Thistle Branch"
+    },
+    "ingredient-torchbug-thorax": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/9/99/SR-icon-ingredient-Torchbug_Thorax.png/128px-SR-icon-ingredient-Torchbug_Thorax.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Панцирь светлячка» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Torchbug Thorax",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Torchbug_Thorax",
+      "sourceTitle": "Skyrim: Torchbug Thorax"
+    },
+    "ingredient-troll-fat": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/8/8a/SR-icon-ingredient-Troll_Fat.png/128px-SR-icon-ingredient-Troll_Fat.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Жир тролля» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Troll Fat",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Troll_Fat",
+      "sourceTitle": "Skyrim: Troll Fat"
+    },
+    "ingredient-tundra-cotton": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/7/7e/SR-icon-ingredient-Tundra_Cotton.png/128px-SR-icon-ingredient-Tundra_Cotton.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Тундровый хлопок» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Tundra Cotton",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Tundra_Cotton",
+      "sourceTitle": "Skyrim: Tundra Cotton"
+    },
+    "ingredient-vampire-dust": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/2/2f/SR-icon-ingredient-Vampire_Dust.png/128px-SR-icon-ingredient-Vampire_Dust.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Прах вампира» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Vampire Dust",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Vampire_Dust",
+      "sourceTitle": "Skyrim: Vampire Dust"
+    },
+    "ingredient-void-salts": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/7/77/SR-icon-ingredient-Void_Salts.png/128px-SR-icon-ingredient-Void_Salts.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Пустотная соль» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Void Salts",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Void_Salts",
+      "sourceTitle": "Skyrim: Void Salts"
+    },
+    "ingredient-wheat": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/7/7f/SR-icon-ingredient-Wheat.png/128px-SR-icon-ingredient-Wheat.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Пшеница» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Wheat",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Wheat",
+      "sourceTitle": "Skyrim: Wheat"
+    },
+    "ingredient-white-cap": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/f/fa/SR-icon-ingredient-White_Cap.png/128px-SR-icon-ingredient-White_Cap.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Белый колпак» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — White Cap",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:White_Cap",
+      "sourceTitle": "Skyrim: White Cap"
+    },
+    "ingredient-wisp-wrappings": {
+      "imageUrl": "https://en.uesp.net/w/images/thumb/9/9d/SR-icon-ingredient-Wisp_Wrappings.png/128px-SR-icon-ingredient-Wisp_Wrappings.png",
+      "imageType": "icon",
+      "alt": "Игровой значок ингредиента «Обмотки огонька» из Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Wisp Wrappings",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Wisp_Wrappings",
+      "sourceTitle": "Skyrim: Wisp Wrappings"
     }
   }
 }
