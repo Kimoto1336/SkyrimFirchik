@@ -9227,7 +9227,8 @@
       "region": "whiterun",
       "description": "Спутник Скайрима.",
       "recruitment": "Получить титул тана Вайтрана после выполнения поручений ярла Балгруфа.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "whiterun"
     },
     {
       "id": "faendal",
@@ -9239,7 +9240,8 @@
       "region": "whiterun",
       "description": "Спутник Скайрима.",
       "recruitment": "Разрешить конфликт Фендала и Свена в задании «Золотой коготь».",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "riverwood"
     },
     {
       "id": "sven",
@@ -9251,7 +9253,8 @@
       "region": "whiterun",
       "description": "Спутник Скайрима.",
       "recruitment": "Выполнить поручение с письмом Камилле Валерии в пользу Свена.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "riverwood"
     },
     {
       "id": "uthgerd",
@@ -9263,7 +9266,8 @@
       "region": "whiterun",
       "description": "Спутник Скайрима.",
       "recruitment": "Победить Утгерд в кулачном поединке.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "whiterun"
     },
     {
       "id": "jenassa",
@@ -9275,7 +9279,8 @@
       "region": "whiterun",
       "description": "Спутник Скайрима.",
       "recruitment": "Нанять за 500 золотых.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "whiterun"
     },
     {
       "id": "aela",
@@ -9287,7 +9292,8 @@
       "region": "whiterun",
       "description": "Спутник Скайрима.",
       "recruitment": "Продвинуться по заданиям Соратников.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "whiterun"
     },
     {
       "id": "farkas",
@@ -9299,7 +9305,8 @@
       "region": "whiterun",
       "description": "Спутник Скайрима.",
       "recruitment": "Продвинуться по заданиям Соратников.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "whiterun"
     },
     {
       "id": "vilkas",
@@ -9311,7 +9318,8 @@
       "region": "whiterun",
       "description": "Спутник Скайрима.",
       "recruitment": "Продвинуться по заданиям Соратников.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "whiterun"
     },
     {
       "id": "mjoll",
@@ -9323,7 +9331,8 @@
       "region": "rift",
       "description": "Спутник Скайрима.",
       "recruitment": "Вернуть Мьол меч Гримсевер из Мзулфта.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "riften"
     },
     {
       "id": "marcurio",
@@ -9335,7 +9344,8 @@
       "region": "rift",
       "description": "Спутник Скайрима.",
       "recruitment": "Нанять за 500 золотых.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "riften"
     },
     {
       "id": "teldryn",
@@ -9347,7 +9357,8 @@
       "region": "solstheim",
       "description": "Спутник Скайрима.",
       "recruitment": "Нанять за 500 золотых. Дополнение Dragonborn.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "solstheim-raven-rock"
     },
     {
       "id": "serana",
@@ -9359,7 +9370,8 @@
       "region": "haafingar",
       "description": "Спутник Скайрима.",
       "recruitment": "Встречается в задании «Пробуждение» дополнения Dawnguard.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "fort-dawnguard"
     },
     {
       "id": "cicero",
@@ -9371,7 +9383,8 @@
       "region": "falkreath",
       "description": "Спутник Скайрима.",
       "recruitment": "Выжить Цицерону в ходе задания Тёмного Братства и завершить цепочку.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "falkreath"
     },
     {
       "id": "erandur",
@@ -9383,7 +9396,8 @@
       "region": "pale",
       "description": "Спутник Скайрима.",
       "recruitment": "Пощадить Эрандура в задании «Кошмар наяву».",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "dawnstar"
     },
     {
       "id": "brelyna",
@@ -9395,7 +9409,8 @@
       "region": "winterhold",
       "description": "Спутник Скайрима.",
       "recruitment": "Завершить личное поручение Брелины после вступления в коллегию.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "winterhold"
     },
     {
       "id": "j'zargo",
@@ -9407,7 +9422,8 @@
       "region": "winterhold",
       "description": "Спутник Скайрима.",
       "recruitment": "Выполнить испытание с экспериментальными свитками.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "winterhold"
     },
     {
       "id": "onmund",
@@ -9419,7 +9435,8 @@
       "region": "winterhold",
       "description": "Спутник Скайрима.",
       "recruitment": "Вернуть амулет Онмунда в личном поручении.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "winterhold"
     },
     {
       "id": "cosnach",
@@ -9431,7 +9448,8 @@
       "region": "reach",
       "description": "Спутник Скайрима.",
       "recruitment": "Победить Коснаха в драке и затем нанять.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "markarth"
     },
     {
       "id": "vorstag",
@@ -9443,7 +9461,8 @@
       "region": "reach",
       "description": "Спутник Скайрима.",
       "recruitment": "Нанять за 500 золотых.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "markarth"
     },
     {
       "id": "rorik",
@@ -9455,7 +9474,8 @@
       "region": "falkreath",
       "description": "Спутник Скайрима.",
       "recruitment": "Получить титул тана Фолкрита и дом.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "falkreath"
     },
     {
       "id": "moth",
@@ -9467,7 +9487,8 @@
       "region": "reach",
       "description": "Спутник Скайрима.",
       "recruitment": "Получить титул тана Предела.",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "markarth"
     },
     {
       "id": "illia",
@@ -9479,7 +9500,8 @@
       "region": "rift",
       "description": "Спутник Скайрима.",
       "recruitment": "Помочь Иллии в задании «Покаяние».",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "mapPointId": "darklight-tower"
     },
     {
       "id": "belrand",
@@ -9492,7 +9514,8 @@
       "recruitment": "Нанять за 500 золотых.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "solitude"
     },
     {
       "id": "stenvar",
@@ -9505,7 +9528,8 @@
       "recruitment": "Нанять за 500 золотых.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "windhelm"
     },
     {
       "id": "erik-the-slayer",
@@ -9518,7 +9542,8 @@
       "recruitment": "Помочь Эрику и его отцу, затем нанять за 500 золотых.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "rorikstead"
     },
     {
       "id": "benor",
@@ -9531,7 +9556,8 @@
       "recruitment": "Победить Бенора в кулачном поединке.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "morthal"
     },
     {
       "id": "derkeethus",
@@ -9544,7 +9570,8 @@
       "recruitment": "Освободить Деркитуса из пещеры Тёмной Воды.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "darkwater-crossing"
     },
     {
       "id": "annekke",
@@ -9557,7 +9584,8 @@
       "recruitment": "Выполнить поручение Аннеке по устранению бандита.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "darkwater-crossing"
     },
     {
       "id": "ahtar",
@@ -9570,7 +9598,8 @@
       "recruitment": "Выполнить просьбу Ахтара, связанную с беглым преступником.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "solitude"
     },
     {
       "id": "kharjo",
@@ -9583,7 +9612,8 @@
       "recruitment": "Вернуть лунный амулет Харжо, украденный бандитами.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "whiterun"
     },
     {
       "id": "borgakh",
@@ -9596,7 +9626,8 @@
       "recruitment": "Убедить Боргах отправиться в путешествие или оплатить её приданое.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "mor-khazgur"
     },
     {
       "id": "ghorbash",
@@ -9609,7 +9640,8 @@
       "recruitment": "Убедить Горбаша покинуть крепость или выиграть спор.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "dushnikh-yal"
     },
     {
       "id": "ugor",
@@ -9622,7 +9654,8 @@
       "recruitment": "Помочь оркам Ларгашбура в задании «Проклятое племя»; Угор должна выжить.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "largashbur"
     },
     {
       "id": "argis",
@@ -9635,7 +9668,8 @@
       "recruitment": "Стать таном Предела и приобрести Влиндрел-холл.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "markarth"
     },
     {
       "id": "calder",
@@ -9648,7 +9682,8 @@
       "recruitment": "Стать таном Истмарка и приобрести Хьерим.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "windhelm"
     },
     {
       "id": "gregor",
@@ -9661,7 +9696,8 @@
       "recruitment": "Стать таном Белого Берега и приобрести Усадьбу Уиндстад.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "dawnstar"
     },
     {
       "id": "iona",
@@ -9674,7 +9710,8 @@
       "recruitment": "Стать таном Разлома и приобрести Ханисайд.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "riften"
     },
     {
       "id": "jordis",
@@ -9687,7 +9724,8 @@
       "recruitment": "Стать таном Хаафингара и приобрести Высокий Шпиль.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "solitude"
     },
     {
       "id": "valdimar",
@@ -9700,7 +9738,8 @@
       "recruitment": "Стать таном Хьялмарка и приобрести усадьбу Уиндстад.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "morthal"
     },
     {
       "id": "aranea",
@@ -9713,7 +9752,8 @@
       "recruitment": "Пощадить Аранею в задании «Чёрная звезда».",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "azura-shrine"
     },
     {
       "id": "eola",
@@ -9726,7 +9766,8 @@
       "recruitment": "Помочь в начале задания «Вкус смерти» и завершить его.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "markarth"
     },
     {
       "id": "adelaisa",
@@ -9739,7 +9780,8 @@
       "recruitment": "Завершить задание «Восход на востоке».",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "windhelm"
     },
     {
       "id": "frea",
@@ -9752,7 +9794,8 @@
       "recruitment": "Встретить Фрею в основном задании Dragonborn; после сюжетной части её можно попросить стать постоянным спутником.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "skaal-village"
     },
     {
       "id": "talvas",
@@ -9765,7 +9808,8 @@
       "recruitment": "Помочь Талвасу справиться с призванным существом в его личном задании.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "tel-mithryn"
     },
     {
       "id": "ralis",
@@ -9778,7 +9822,8 @@
       "recruitment": "Завершить цепочку раскопок кургана Колбьорн; выживание и судьба Ралиса зависят от выбора.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "kolbjorn-barrow"
     },
     {
       "id": "celann",
@@ -9791,7 +9836,8 @@
       "recruitment": "Вступить в Стражу Рассвета и завершить основную цепочку до задания «Пророк».",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "fort-dawnguard"
     },
     {
       "id": "durak",
@@ -9804,7 +9850,8 @@
       "recruitment": "Вступить в Стражу Рассвета и завершить основную цепочку до задания «Пророк».",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "fort-dawnguard"
     },
     {
       "id": "ingjard",
@@ -9817,7 +9864,8 @@
       "recruitment": "Вступить в Стражу Рассвета и завершить основную цепочку до задания «Пророк».",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "fort-dawnguard"
     },
     {
       "id": "beleval",
@@ -9830,7 +9878,8 @@
       "recruitment": "Вступить в Стражу Рассвета и завершить основную цепочку до задания «Пророк».",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "fort-dawnguard"
     },
     {
       "id": "agmaer",
@@ -9843,7 +9892,8 @@
       "recruitment": "Выполнить поручение в начале цепочки Dawnguard.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "fort-dawnguard"
     },
     {
       "id": "hilda",
@@ -9856,7 +9906,8 @@
       "recruitment": "Купить у Халвара после начала задания Creation Club «Домашние животные Скайрима».",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "rorikstead"
     },
     {
       "id": "thistle",
@@ -9908,7 +9959,8 @@
       "recruitment": "Завершить взаимодействие с питомцем Creation Club.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "kronvangr-cave"
     },
     {
       "id": "nix-hound",
@@ -9921,7 +9973,8 @@
       "recruitment": "Получить питомца в рамках Creation Club Nix-Hound.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "solstheim-raven-rock"
     },
     {
       "id": "bone-wolf",
@@ -9947,7 +10000,8 @@
       "recruitment": "Купить у торговца Калсельмо в рамках Creation Club.",
       "type": "Последователь",
       "description": "Спутник или питомец Skyrim; условия присоединения указаны отдельно.",
-      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers"
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "mapPointId": "markarth"
     }
   ],
   "artifacts": [
@@ -10698,7 +10752,79 @@
       "category": "landmark",
       "x": 80,
       "y": 84,
-      "description": "Штаб Стражи Рассвета; здесь начинается получение арбалета по линии Dawnguard."
+      "description": "Крепость Стражи Рассвета — база фракции Dawnguard. Здесь находятся Дурак, Селлан, Ингьярд и Белеваль."
+    },
+    {
+      "id": "mor-khazgur",
+      "name": "Мор-Хазгур",
+      "region": "reach",
+      "category": "town",
+      "x": 19,
+      "y": 33,
+      "description": "Орочья крепость на западе Предела; здесь живёт Боргах Стальное Сердце."
+    },
+    {
+      "id": "dushnikh-yal",
+      "name": "Душник-Йал",
+      "region": "reach",
+      "category": "town",
+      "x": 20,
+      "y": 58,
+      "description": "Орочья крепость в Пределе; здесь можно встретить Горбаша Железную Руку."
+    },
+    {
+      "id": "darkwater-crossing",
+      "name": "Тёмная Вода",
+      "region": "eastmarch",
+      "category": "town",
+      "x": 75,
+      "y": 62,
+      "description": "Шахтёрское поселение Истмарка, рядом с пещерой Тёмной Воды."
+    },
+    {
+      "id": "skaal-village",
+      "name": "Деревня Скаалов",
+      "region": "solstheim",
+      "category": "town",
+      "x": 92,
+      "y": 12,
+      "description": "Поселение скалов на северо-востоке Солстхейма; место встречи Фреи."
+    },
+    {
+      "id": "tel-mithryn",
+      "name": "Тель-Митрин",
+      "region": "solstheim",
+      "category": "landmark",
+      "x": 94,
+      "y": 25,
+      "description": "Грибная башня Нелота на юго-востоке Солстхейма; здесь живёт Талвас Фатрион."
+    },
+    {
+      "id": "kolbjorn-barrow",
+      "name": "Курган Колбьорн",
+      "region": "solstheim",
+      "category": "landmark",
+      "x": 85,
+      "y": 29,
+      "description": "Древний нордский курган на Солстхейме; место раскопок Ралиса Седариса."
+    },
+    {
+      "id": "darklight-tower",
+      "name": "Башня Тёмного Света",
+      "region": "rift",
+      "category": "landmark",
+      "x": 72,
+      "y": 82,
+      "description": "Башня на юго-западе Разлома; здесь начинается история Иллии."
+    },
+    {
+      "id": "kronvangr-cave",
+      "name": "Пещера Кронвангр",
+      "region": "eastmarch",
+      "category": "landmark",
+      "x": 72,
+      "y": 53,
+      "description": "Пещера Истмарка, известная гнездом морозных пауков."
     }
   ],
   "ammo": [
