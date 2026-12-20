@@ -139,3 +139,13 @@ figure.is-missing>.photo-fallback:not([hidden]){display:grid}
 .source-group a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
 .footer .footer-legal{max-width:1020px;margin:15px 0 0;color:var(--quiet);font-size:10px;line-height:1.65}
 @media(max-width:740px){.footer-brand{flex-direction:column;gap:5px}.source-groups{grid-template-columns:1fr}.personal-use{padding:11px}}
+
+/* Individual companion screenshots use a square frame to preserve the full character. */
+.item-portrait,.detail-portrait{position:relative;display:grid;grid-template-rows:minmax(0,1fr) auto;overflow:hidden;margin:0 0 12px;border:1px solid var(--line);background:#0b100d}
+.item-portrait img,.detail-portrait img{display:block;width:100%;aspect-ratio:1;max-height:220px;object-fit:contain;background:#0b100d}
+.item-portrait figcaption,.detail-portrait figcaption{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 8px;color:var(--muted);font:8px/1.4 var(--mono);letter-spacing:.04em}
+.item-portrait figcaption span,.detail-portrait figcaption span{min-width:0;overflow-wrap:anywhere}
+.item-portrait figcaption a,.detail-portrait figcaption a{flex:0 0 auto;color:var(--accent);text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+.detail-portrait{width:min(280px,42%);min-width:190px;max-width:42%;margin:0;flex:0 0 auto}
+.detail-portrait img{max-height:280px}
+@media(max-width:740px){.detail-portrait{width:100%;max-width:440px;min-width:0}.detail-portrait img{max-height:380px}}
