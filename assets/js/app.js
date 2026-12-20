@@ -317,7 +317,9 @@
 
       cards.innerHTML = visible.length ? visible.map((item) => {
         const idLabel = item.formId || item.formIdNote || item.formIds?.join(' · ') || 'Открыть';
-        const label = item.type || item.school || item.category || 'Справочник';
+        const label = key === 'companions'
+        ? (item.role || item.followerType || 'Спутник')
+        : (item.type || item.school || item.category || 'Справочник');
         const visual = itemVisualMarkup(key, item, 'catalog');
         return '<article class="item" tabindex="0" role="link" data-id="' +
           esc(item.id) + '">' + visual + '<div class="item-heading"><div class="item-heading-text"><div class="item-top"><span>' +
@@ -387,7 +389,13 @@
     } else if (page === 'artifacts') {
       facts = [['Тип', item.type], ['Задание', item.quest], ['Место', item.location]];
     } else if (page === 'companions') {
-      facts = [['Раса', item.race], ['Роль', item.role], ['Место', item.location]];
+      facts = [
+        ['Кто это', item.role],
+        ['Боевой профиль', item.combatStyle],
+        ['Тип спутника', item.followerType],
+        ['Раса / вид', item.race],
+        ['Где найти', item.location]
+      ];
     } else {
       facts = [['Тип', item.type || item.category], ['Количество', item.count], ['Место', item.location]];
     }
