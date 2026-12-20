@@ -48,9 +48,91 @@
         "id": "eastmarch",
         "name": "Истмарк",
         "description": "Виндхельм и восточные земли."
+      },
+      {
+        "id": "solstheim",
+        "name": "Солстхейм",
+        "description": "Остров к северо-востоку от Скайрима; большая часть его сюжетного контента относится к Dragonborn."
       }
     ],
-    "mapCoordinateNote": "Карта схематическая. Метки поставлены ориентировочно по географическому положению и не являются точными игровыми world-space координатами. Точки нахождения предметов проверяются отдельно по конкретной записи."
+    "mapCoordinateNote": "Карта схематическая. Метки поставлены ориентировочно по географическому положению и не являются точными игровыми world-space координатами. Точки нахождения предметов проверяются отдельно по конкретной записи.",
+    "anniversaryCreationsIncluded": [
+      "Adventurer's Backpack",
+      "Alternative Armors - Daedric Mail",
+      "Alternative Armors - Daedric Plate",
+      "Alternative Armors - Dragon Plate",
+      "Alternative Armors - Dragonscale",
+      "Alternative Armors - Dwarven Mail",
+      "Alternative Armors - Dwarven Plate",
+      "Alternative Armors - Ebony Plate",
+      "Alternative Armors - Elven Hunter",
+      "Alternative Armors - Iron",
+      "Alternative Armors - Leather",
+      "Alternative Armors - Orcish Plate",
+      "Alternative Armors - Orcish Scaled",
+      "Alternative Armors - Silver",
+      "Alternative Armors - Stalhrim Fur",
+      "Alternative Armors - Steel Soldier",
+      "Arcane Accessories",
+      "Arcane Archer Pack",
+      "Arms of Chaos",
+      "Bittercup",
+      "Bloodchill Manor",
+      "Bone Wolf",
+      "Bow of Shadows",
+      "Camping",
+      "Chrysamere",
+      "Civil War Champions",
+      "Dawnfang & Duskfang",
+      "Dead Man's Dread",
+      "Divine Crusader",
+      "Dwarven Armored Mudcrab",
+      "Elite Crossbows",
+      "Expanded Crossbow Pack",
+      "Farming",
+      "Fearsome Fists",
+      "Fishing",
+      "Forgotten Seasons",
+      "Gallows Hall",
+      "Ghosts of the Tribunal",
+      "Goblins",
+      "Goldbrand",
+      "Headman's Cleaver",
+      "Hendraheim",
+      "Horse Armor - Elven",
+      "Horse Armor - Steel",
+      "Lord's Mail",
+      "Myrwatch",
+      "Nchuanthumz: Dwarven Home",
+      "Necromantic Grimoire",
+      "Netch Leather Armor",
+      "Nix-Hound",
+      "Nordic Jewelry",
+      "Pets of Skyrim",
+      "Plague of the Dead",
+      "Rare Curios",
+      "Redguard Elite Armaments",
+      "Ruin's Edge",
+      "Saints & Seducers",
+      "Saturalia Holiday Pack",
+      "Shadowfoot Sanctum",
+      "Shadowrend",
+      "Spell Knight Armor",
+      "Staff of Hasedoki",
+      "Staff of Sheogorath",
+      "Staves",
+      "Stendarr's Hammer",
+      "Sunder & Wraithguard",
+      "Survival Mode",
+      "The Cause",
+      "The Contest",
+      "The Gray Cowl Returns!",
+      "Tundra Homestead",
+      "Umbra",
+      "Vigil Enforcer Armor Set",
+      "Wild Horses"
+    ],
+    "anniversaryCreationsNote": "Список 74 Creation Club creations, включённых в Anniversary Edition. Он служит контрольным перечнем состава издания; каталог предметов и точек каждого творения ещё дополняется. Переменные ESL Form ID помечаются, а не выдаются как универсальные коды."
   },
   "commands": [
     {
@@ -1421,10 +1503,11 @@
       "name": "Призрачный лук",
       "originalName": "Spectral Bow",
       "type": "Луки",
-      "formId": "0E0068EB",
-      "command": "player.additem 0E0068EB 1",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
-      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+      "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "formIdNote": "0E0068EB — проверить в своей сборке через help \"Spectral Bow\" 0",
+      "dlc": "Плагин / Creation Club",
+      "note": "Встречающийся код зависит от конкретной конфигурации плагинов. Универсальная команда не генерируется."
     },
     {
       "id": "weapon-000647ac-amren-s-family-sword",
@@ -1917,6 +2000,88 @@
       "command": "player.additem 00022265 1",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
       "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "bow-of-shadows",
+      "name": "Лук Теней",
+      "originalName": "Bow of Shadows",
+      "type": "Луки",
+      "formIdNote": "XX000807",
+      "dlc": "Creation Club — Bow of Shadows",
+      "description": "Лук с ускоренным натяжением; при экипировке и использовании даёт эффект невидимости. Creation Club, переменный ESL Form ID.",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "location": "Драконий Предел, Вайтран",
+      "region": "whiterun",
+      "quest": "В тени"
+    },
+    {
+      "id": "umbra-cc",
+      "name": "Умбра",
+      "originalName": "Umbra",
+      "type": "Двуручные мечи",
+      "formIdNote": "XX000D62",
+      "dlc": "Creation Club — Umbra",
+      "description": "Двуручный меч Creation Club: поглощает здоровье и запас сил, захватывает душу убитой цели при активном эффекте.",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "location": "Покой чемпиона",
+      "region": "whiterun",
+      "quest": "Шёпот Вайла"
+    },
+    {
+      "id": "chrysamere-cc",
+      "name": "Крисамир",
+      "originalName": "Chrysamere",
+      "type": "Двуручные мечи",
+      "formIdNote": "FEXXXD63",
+      "dlc": "Creation Club — Chrysamere",
+      "description": "Паладинский двуручный меч Creation Club. Даёт сопротивление огню, поглощение магии и восстановление здоровья в бою. ESL Form ID зависит от плагина.",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Two-Handed_Weapons",
+      "location": "Форельхост",
+      "region": "rift",
+      "quest": "Забытая легенда"
+    },
+    {
+      "id": "shadowrend-battleaxe",
+      "name": "Тень Раскола — секира",
+      "originalName": "Shadowrend (Battleaxe)",
+      "type": "Секиры",
+      "formIdNote": "FEXXXD62",
+      "dlc": "Creation Club — Shadowrend",
+      "description": "Вариант Shadowrend в виде секиры. ESL Form ID зависит от установленного плагина.",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Weapons",
+      "location": "Горячие источники у Камня Атронаха",
+      "region": "eastmarch",
+      "quest": "В тени"
+    },
+    {
+      "id": "headmans-cleaver-cc",
+      "name": "Тесак палача",
+      "originalName": "Headman's Cleaver",
+      "type": "Секиры",
+      "formIdNote": "FEXXX803",
+      "dlc": "Creation Club — Headman's Cleaver",
+      "description": "Уникальное двуручное оружие Creation Club. ESL Form ID зависит от установленного плагина.",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Weapons"
+    },
+    {
+      "id": "madness-battleaxe-cc",
+      "name": "Безумная секира",
+      "originalName": "Madness Battleaxe",
+      "type": "Секиры",
+      "formIdNote": "XX000BE4",
+      "dlc": "Creation Club — Saints & Seducers",
+      "description": "Двуручная секира из безумного материала; предмет дополнения Saints & Seducers.",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Weapons"
+    },
+    {
+      "id": "amber-battleaxe-cc",
+      "name": "Янтарная секира",
+      "originalName": "Amber Battleaxe",
+      "type": "Секиры",
+      "formIdNote": "XX000BDB",
+      "dlc": "Creation Club — Saints & Seducers",
+      "description": "Двуручная секира из янтаря, добавленная Saints & Seducers.",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Weapons"
     }
   ],
   "armor": [
@@ -3536,8 +3701,8 @@
       "name": "Броня Линви",
       "originalName": "Linwe's Armor",
       "type": "Лёгкая броня",
-      "formId": "000108544",
-      "command": "player.additem 000108544 1",
+      "formId": "00108544",
+      "command": "player.additem 00108544 1",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
       "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
     },
@@ -3546,8 +3711,8 @@
       "name": "Сапоги Линви",
       "originalName": "Linwe's Boots",
       "type": "Лёгкая броня",
-      "formId": "000108543",
-      "command": "player.additem 000108543 1",
+      "formId": "00108543",
+      "command": "player.additem 00108543 1",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
       "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
     },
@@ -3556,8 +3721,8 @@
       "name": "Перчатки Линви",
       "originalName": "Linwe's Gloves",
       "type": "Лёгкая броня",
-      "formId": "000108545",
-      "command": "player.additem 000108545 1",
+      "formId": "00108545",
+      "command": "player.additem 00108545 1",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
       "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
     },
@@ -3566,8 +3731,8 @@
       "name": "Капюшон Линви",
       "originalName": "Linwe's Hood",
       "type": "Лёгкая броня",
-      "formId": "000108546",
-      "command": "player.additem 000108546 1",
+      "formId": "00108546",
+      "command": "player.additem 00108546 1",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
       "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
     },
@@ -4420,6 +4585,16 @@
       "dlc": "DLC — индекс зависит от порядка загрузки",
       "description": "Предмет из каталога Skyrim; точное место и условия получения уточняются.",
       "sourceUrl": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim"
+    },
+    {
+      "id": "madness-armor-cc",
+      "name": "Броня безумия",
+      "originalName": "Madness Armor",
+      "type": "Тяжёлая броня",
+      "formIdNote": "XX000BBE",
+      "dlc": "Creation Club — Saints & Seducers",
+      "description": "Кираса тяжёлой брони Saints & Seducers; создаётся после получения знания о ковке безумного материала.",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Madness_Armor"
     }
   ],
   "spells": [
@@ -8066,7 +8241,7 @@
       "count": 7,
       "description": "Семь чёрных книг Хермеуса Моры, которые открывают доступ к Апокрифу и дают выбор постоянного дара.",
       "location": "Солстхейм",
-      "region": "eastmarch",
+      "region": "solstheim",
       "dlc": "Dragonborn"
     },
     {
@@ -8221,7 +8396,7 @@
       "race": "Данмер",
       "role": "Наёмник",
       "location": "Пьяный нетч, Солстхейм",
-      "region": "eastmarch",
+      "region": "solstheim",
       "description": "Спутник Скайрима.",
       "recruitment": "Нанять за 500 золотых. Дополнение Dragonborn.",
       "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Followers"
@@ -8986,6 +9161,66 @@
       "description": "Святилище Соловьёв, связанное с получением их брони и оружия.",
       "itemId": "weapon-000f6527-nightingale-blade",
       "itemType": "weapons"
+    },
+    {
+      "id": "solstheim",
+      "name": "Солстхейм",
+      "region": "solstheim",
+      "category": "landmark",
+      "x": 89,
+      "y": 11,
+      "description": "Остров к северо-востоку от Скайрима. Здесь находятся Рейвен-Рок, Воронья Скала и локации дополнения Dragonborn."
+    },
+    {
+      "id": "bow-of-shadows-point",
+      "name": "Драконий Предел — Лук Теней",
+      "region": "whiterun",
+      "category": "weapon",
+      "x": 50.5,
+      "y": 48,
+      "description": "Лук Теней связан с заданием «В тени» и управителем ярла Вайтрана.",
+      "itemId": "bow-of-shadows",
+      "itemType": "weapons"
+    },
+    {
+      "id": "umbra-point",
+      "name": "Покой чемпиона",
+      "region": "whiterun",
+      "category": "weapon",
+      "x": 56,
+      "y": 58,
+      "description": "Руины Покой чемпиона — место, связанное с получением Умбры из Creation Club.",
+      "itemId": "umbra-cc",
+      "itemType": "weapons"
+    },
+    {
+      "id": "chrysamere-point",
+      "name": "Форельхост",
+      "region": "rift",
+      "category": "weapon",
+      "x": 74,
+      "y": 67,
+      "description": "Нордские руины к юго-востоку от Рифтена; место получения Крисамира.",
+      "itemId": "chrysamere-cc",
+      "itemType": "weapons"
+    },
+    {
+      "id": "solstheim-raven-rock",
+      "name": "Воронья Скала",
+      "region": "solstheim",
+      "category": "town",
+      "x": 87,
+      "y": 20,
+      "description": "Главное поселение Солстхейма и отправная точка многих заданий Dragonborn."
+    },
+    {
+      "id": "solstheim-temple",
+      "name": "Храм Мирака",
+      "region": "solstheim",
+      "category": "landmark",
+      "x": 91,
+      "y": 16,
+      "description": "Храм на севере Солстхейма, ключевая точка основного сюжета Dragonborn."
     }
   ]
 }
