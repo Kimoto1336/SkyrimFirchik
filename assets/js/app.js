@@ -14,6 +14,7 @@
     companions: ['Спутники', 'Последователи, их специализация, местонахождение и условия вербовки.']
   };
   let db = null;
+  let itemArt = {};
   let page = 'home';
   let itemId = null;
   let limit = 24;
@@ -182,6 +183,32 @@
       '"><use href="./assets/icons/skyrim.svg#' + esc(iconKey) + '"></use></svg>';
   }
 
+
+  function itemVisualMarkup(section, item, mode) {
+    const artwork = itemArt[item.id];
+    if (artwork && artwork.imageUrl) {
+      const frameClass = mode === 'detail' ? 'detail-photo' : 'item-photo';
+      const sourceUrl = esc(artwork.sourceUrl || '');
+      const sourceName = esc(artwork.sourceName || 'Источник');
+      const credit = esc(artwork.credit || 'Правообладатель не указан');
+      const sourceLink = sourceUrl
+        ? '<a data-art-source href="' + sourceUrl + '" target="_blank" rel="noopener noreferrer">источник ↗</a>'
+        : '';
+      return '<figure class="' + frameClass + '">' +
+        '<img src="' + esc(artwork.imageUrl) + '" alt="' + esc(artwork.alt || item.name) +
+        '" loading="lazy" decoding="async" referrerpolicy="no-referrer">' +
+        '<figcaption><span>СКРИНШОТ · ' + credit + '</span>' + sourceLink +
+        '</figcaption></figure>';
+    }
+
+    const iconKey = iconFor(section, item);
+    const label = item.type || item.school || item.category || 'Тип предмета';
+    const iconClass = mode === 'detail' ? 'detail-icon' : 'item-icon';
+    const glyphClass = mode === 'detail' ? 'game-glyph detail-glyph' : 'game-glyph item-glyph';
+    return '<div class="' + iconClass + '" data-icon="' + iconKey + '">' +
+      iconMarkup(iconKey, label, glyphClass) + '</div>';
+  }
+
   function renderCatalog(key) {
     const all = records(key);
     const config = PAGE_INFO[key];
@@ -220,10 +247,9 @@
       cards.innerHTML = visible.length ? visible.map((item) => {
         const idLabel = item.formId || item.formIdNote || item.formIds?.join(' · ') || 'Открыть';
         const label = item.type || item.school || item.category || 'Справочник';
-        const glyph = iconMarkup(iconFor(key, item), label, 'game-glyph item-glyph');
+        const visual = itemVisualMarkup(key, item, 'catalog');
         return '<article class="item" tabindex="0" role="link" data-id="' +
-          esc(item.id) + '"><div class="item-heading"><div class="item-icon" data-icon="' + iconFor(key, item) + '">' + glyph +
-          '</div><div class="item-heading-text"><div class="item-top"><span>' +
+          esc(item.id) + '">' + visual + '<div class="item-heading"><div class="item-heading-text"><div class="item-top"><span>'
           esc(label) + '</span><span>' + esc(item.dlc || 'SKYRIM') +
           '</span></div><h3>' + esc(item.name) + '</h3><div class="original">' +
           esc(item.originalName || '') + '</div></div></div><p class="desc">' +
@@ -241,6 +267,10 @@
     category.addEventListener('change', () => { limit = 24; draw(); });
     more.addEventListener('click', () => { limit += 24; draw(); });
     cards.addEventListener('click', (event) => {
+      if (event.target.closest('[data-art-source]')) {
+        event.stopPropagation();
+        return;
+      }
       const card = event.target.closest('[data-id]');
       if (card) navigate(key, card.dataset.id);
     });
@@ -323,12 +353,10 @@
       '<div class="notice"><b>Как завербовать:</b> ' + esc(item.recruitment) + '</div>' : '';
     const desc = item.description || item.detail || 'Описание будет дополнено после сверки с игровыми источниками.';
 
-    const detailIconKey = iconFor(page, item);
-    const detailGlyph = iconMarkup(detailIconKey,
-      item.type || item.school || item.category || 'Тип предмета', 'game-glyph detail-glyph');
+    const detailVisual = itemVisualMarkup(page, item, 'detail');
     app.innerHTML = '<a class="back" href="#' + page + '">← Назад в каталог</a>' +
-      '<section class="detail"><div class="detail-heading"><div class="detail-icon" data-icon="' + detailIconKey + '">' +
-      detailGlyph + '</div><div class="detail-title"><div class="kicker">КАРТОЧКА СПРАВОЧНИКА</div><h1>' +
+      '<section class="detail"><div class="detail-heading">' + detailVisual +
+      '<div class="detail-title"><div class="kicker">КАРТОЧКА СПРАВОЧНИКА</div><h1>'
       esc(item.name) + '</h1><div class="original">' + esc(item.originalName || '') +
       '</div></div></div><p>' + esc(desc) + '</p><div class="facts">' +
       facts.map((fact) => '<div class="fact"><small>' + esc(fact[0]) +
@@ -368,9 +396,14 @@
     fetch('./data/sources.json').then((response) => {
       if (!response.ok) throw new Error('Could not load data/sources.json');
       return response.json();
-    })
-  ]).then(([database, sources]) => {
+    }),
+    fetch('./data/item-art.json').then((response) => {
+      if (!response.ok) return { items: {} };
+      return response.json();
+    }).catch(() => ({ items: {} }))
+  ]).then(([database, sources, artwork]) => {
     db = database;
+    itemArt = artwork.items || {};
     const sourceList = document.getElementById('sources-list');
     sourceList.innerHTML = (sources.sources || []).map((source) =>
       '<li><a href="' + esc(source.url) + '" target="_blank" rel="noopener noreferrer">' +
