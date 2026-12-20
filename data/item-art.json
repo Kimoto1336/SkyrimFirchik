@@ -555,6 +555,66 @@
       "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3377177425",
       "sourceTitle": "TESV: A COMPLETE COMPENDIUM OF SKYRIM'S ARMOR SETS [FULLY ILLUSTRATED]",
       "imageType": "set"
+    },
+    "weapon-xx00575e-aetherial-staff": {
+      "imageUrl": "https://orcz.com/images/thumb/8/84/SkyrimAetherialStaff.jpg/400px-SkyrimAetherialStaff.jpg",
+      "alt": "Игровой экран кузницы Эфирия с карточкой Aetherial Staff, его уроном, весом и стоимостью.",
+      "credit": "Orcz — The Video Games Wiki",
+      "sourceName": "Orcz — Lost to the Ages",
+      "sourceUrl": "https://orcz.com/Skyrim%3A_Lost_to_the_Ages",
+      "sourceTitle": "Skyrim: Lost to the Ages"
+    },
+    "weapon-xx029a61-miraak-s-staff": {
+      "imageUrl": "https://images.steamusercontent.com/ugc/2279451480467660703/7BC529B8993A622F1AA9475D1E551FBBDE9E467C/",
+      "alt": "Игровая карточка Miraak's Staff: виден посох и описание эффекта щупалец, а также урон, вес и стоимость.",
+      "credit": "Torack — Steam Community guide",
+      "sourceName": "Steam Community — Build: Necrotic Thane",
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3141910754",
+      "sourceTitle": "Build: Necrotic Thane"
+    },
+    "weapon-xx01a578-champions-cudgel": {
+      "imageUrl": "https://images.uesp.net/9/96/SR-item-Champion%27s_Cudgel.jpg",
+      "alt": "Изолированная игровая модель Champion's Cudgel из Skyrim: узнаваемая двусторонняя головка молота с имперской символикой.",
+      "credit": "UESP — The Unofficial Elder Scrolls Pages",
+      "sourceName": "UESP — Champion's Cudgel",
+      "sourceUrl": "https://en.m.uesp.net/wiki/Skyrim%3AChampion%27s_Cudgel",
+      "sourceTitle": "Champion's Cudgel — UESP",
+      "imageType": "model"
+    },
+    "armor-xx02ad33-blackguard-s-armor": {
+      "imageUrl": "https://img.eso-ui.com/e/e5/Skyrim_Blackguard%27s_Armor.webp",
+      "alt": "Изолированная игровая модель кирасы Blackguard's Armor из Dragonborn.",
+      "credit": "ESO-UI Wiki",
+      "sourceName": "ESO-UI Wiki — Blackguard's Armor",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Blackguard%27s_Armor",
+      "sourceTitle": "Blackguard's Armor: Location, Upgrades and ID",
+      "imageType": "model"
+    },
+    "armor-xx012e8a-shellbug-helmet": {
+      "imageUrl": "https://img.eso-ui.com/9/94/Skyrim_Shellbug_Helmet.webp",
+      "alt": "Изолированная игровая модель шлема Shellbug Helmet из Dawnguard.",
+      "credit": "ESO-UI Wiki",
+      "sourceName": "ESO-UI Wiki — Shellbug Helmet",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Shellbug_Helmet",
+      "sourceTitle": "Shellbug Helmet: Location, Upgrades and ID",
+      "imageType": "model"
+    },
+    "armor-xx011baf-dawnguard-rune-shield": {
+      "imageUrl": "https://images.uesp.net/thumb/c/cb/SR-item-Dawnguard_Rune_Shield.jpg/1200px-SR-item-Dawnguard_Rune_Shield.jpg",
+      "alt": "Изолированная игровая модель Dawnguard Rune Shield из дополнения Dawnguard.",
+      "credit": "UESP — The Unofficial Elder Scrolls Pages",
+      "sourceName": "UESP — Dawnguard Rune Shield",
+      "sourceUrl": "https://en.m.uesp.net/wiki/Skyrim:Dawnguard_Rune_Shield",
+      "sourceTitle": "Dawnguard Rune Shield — UESP",
+      "imageType": "model"
+    },
+    "armor-xx038add-visage-of-mzund": {
+      "imageUrl": "https://scrollsguided.com/wp-content/uploads/2022/05/Loot-the-Visage-of-Mzund.jpg",
+      "alt": "Игровой скриншот финальной комнаты Фальбтарза: на столе лежит Лик Мзунда рядом с добычей.",
+      "credit": "Eoin Black — Scrolls Guided",
+      "sourceName": "Scrolls Guided — Fahlbtharz Guide",
+      "sourceUrl": "https://scrollsguided.com/skyrim/fahlbtharz-guide/",
+      "sourceTitle": "Fahlbtharz Guide"
     }
   }
 }
