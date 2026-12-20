@@ -126,6 +126,62 @@
     ].join(' ').toLowerCase();
   }
 
+  // Original Skyrim-inspired glyphs are kept locally in the repository.
+  function iconFor(section, item) {
+    const type = String(item.type || item.category || '').toLowerCase();
+    const name = String(item.name || '').toLowerCase();
+    const original = String(item.originalName || '').toLowerCase();
+    const school = String(item.school || '').toLowerCase();
+    const text = name + ' ' + original + ' ' + String(item.description || '').toLowerCase();
+
+    if (section === 'ammo') return /болт|bolt/.test(type + ' ' + text) ? 'bolt' : 'arrow';
+    if (section === 'weapons') {
+      if (/кинжал|dagger/.test(type + ' ' + text)) return 'dagger';
+      if (/двуручн.*меч|greatsword|great sword/.test(type + ' ' + text)) return 'greatsword';
+      if (/одноручн.*меч|sword/.test(type + ' ' + text)) return 'sword';
+      if (/боев.*топор|war axe/.test(type + ' ' + text)) return 'axe';
+      if (/секир|battleaxe|battle axe/.test(type + ' ' + text)) return 'battleaxe';
+      if (/булав|mace/.test(type + ' ' + text)) return 'mace';
+      if (/боев.*молот|warhammer|war hammer/.test(type + ' ' + text)) return 'warhammer';
+      if (/арбалет|crossbow/.test(type + ' ' + text)) return 'crossbow';
+      if (/лук|bow/.test(type + ' ' + text)) return 'bow';
+      if (/посох|staff/.test(type + ' ' + text)) return 'staff';
+      if (/кирк|pickaxe|топор/.test(type + ' ' + text)) return 'axe';
+      return 'sword';
+    }
+    if (section === 'armor') {
+      if (/щит|shield/.test(name + ' ' + original)) return 'shield';
+      if (/сапог|ботин|boots|shoes/.test(name + ' ' + original)) return 'boots';
+      if (/перчат|наруч|glove|gauntlet|bracer/.test(name + ' ' + original)) return 'gloves';
+      if (/маск|mask/.test(name + ' ' + original)) return 'mask';
+      if (/шлем|корон|helmet|crown|hood/.test(name + ' ' + original)) return 'helmet';
+      if (/лёгкая броня|light armor/.test(type)) return 'armor-light';
+      return 'armor-heavy';
+    }
+    if (section === 'spells') {
+      if (/дракон.*крик|shout/.test(school + ' ' + type)) return 'shout';
+      if (/восстанов|restoration/.test(school)) return 'spell-restoration';
+      if (/колдов|conjuration/.test(school)) return 'spell-conjuration';
+      if (/иллюз|illusion/.test(school)) return 'spell-illusion';
+      if (/изменен|alteration/.test(school)) return 'spell-alteration';
+      if (/огн|fire|flame|incinerat/.test(original + ' ' + name)) return 'spell-fire';
+      if (/лед|мороз|frost|ice|blizzard/.test(original + ' ' + name)) return 'spell-frost';
+      if (/молни|электр|lightning|shock|storm/.test(original + ' ' + name)) return 'spell-shock';
+      return 'spell-destruction';
+    }
+    if (section === 'alchemy') return /зель|potion|poison/.test(type + ' ' + text) ? 'potion' : 'ingredient';
+    if (section === 'artifacts') return 'artifact';
+    if (section === 'collectibles') return /книг|book|journal|том/.test(text) ? 'book' : 'gem';
+    if (section === 'companions') return 'companion';
+    return 'default';
+  }
+
+  function iconMarkup(iconKey, label, className) {
+    return '<svg class="' + esc(className || 'game-glyph') +
+      '" viewBox="0 0 64 64" role="img" aria-label="' + esc(label || 'Тип предмета') +
+      '"><use href="./assets/icons/skyrim.svg#' + esc(iconKey) + '"></use></svg>';
+  }
+
   function renderCatalog(key) {
     const all = records(key);
     const config = PAGE_INFO[key];
@@ -141,7 +197,7 @@
       categoryOptions.map((value) =>
         '<option value="' + esc(value) + '">' + esc(value) + '</option>'
       ).join('') + '</select></div>' +
-      '<div class="meta"><span id="result-count"></span><span>ПОИСК ПО НАЗВАНИЮ · ID · ОПИСАНИЮ</span></div>' +
+      '<div class="meta"><span id="result-count"></span><span>ЗНАЧОК УКАЗЫВАЕТ ТИП ПРЕДМЕТА / ШКОЛУ МАГИИ</span></div>' +
       '<div id="cards" class="grid"></div><button id="more" class="more" hidden>Показать ещё</button>';
 
     const search = document.getElementById('catalog-search');
@@ -163,12 +219,14 @@
 
       cards.innerHTML = visible.length ? visible.map((item) => {
         const idLabel = item.formId || item.formIdNote || item.formIds?.join(' · ') || 'Открыть';
+        const label = item.type || item.school || item.category || 'Справочник';
+        const glyph = iconMarkup(iconFor(key, item), label, 'game-glyph item-glyph');
         return '<article class="item" tabindex="0" role="link" data-id="' +
-          esc(item.id) + '"><div class="item-top"><span>' +
-          esc(item.type || item.school || item.category || 'Справочник') +
-          '</span><span>' + esc(item.dlc || 'SKYRIM') + '</span></div><h3>' +
-          esc(item.name) + '</h3><div class="original">' +
-          esc(item.originalName || '') + '</div><p class="desc">' +
+          esc(item.id) + '"><div class="item-heading"><div class="item-icon">' + glyph +
+          '</div><div class="item-heading-text"><div class="item-top"><span>' +
+          esc(label) + '</span><span>' + esc(item.dlc || 'SKYRIM') +
+          '</span></div><h3>' + esc(item.name) + '</h3><div class="original">' +
+          esc(item.originalName || '') + '</div></div></div><p class="desc">' +
           esc(item.description || item.recruitment || '') +
           '</p><div class="item-foot"><span>' +
           esc(item.location || item.region || 'Подробнее') + '</span><span class="code">' +
@@ -265,10 +323,13 @@
       '<div class="notice"><b>Как завербовать:</b> ' + esc(item.recruitment) + '</div>' : '';
     const desc = item.description || item.detail || 'Описание будет дополнено после сверки с игровыми источниками.';
 
+    const detailGlyph = iconMarkup(iconFor(page, item),
+      item.type || item.school || item.category || 'Тип предмета', 'game-glyph detail-glyph');
     app.innerHTML = '<a class="back" href="#' + page + '">← Назад в каталог</a>' +
-      '<section class="detail"><div class="kicker">КАРТОЧКА СПРАВОЧНИКА</div><h1>' +
+      '<section class="detail"><div class="detail-heading"><div class="detail-icon">' +
+      detailGlyph + '</div><div class="detail-title"><div class="kicker">КАРТОЧКА СПРАВОЧНИКА</div><h1>' +
       esc(item.name) + '</h1><div class="original">' + esc(item.originalName || '') +
-      '</div><p>' + esc(desc) + '</p><div class="facts">' +
+      '</div></div></div><p>' + esc(desc) + '</p><div class="facts">' +
       facts.map((fact) => '<div class="fact"><small>' + esc(fact[0]) +
         '</small><b>' + esc(fact[1]) + '</b></div>').join('') +
       '</div>' + idDisplay + commandDisplay + variableWarning + extraNote +
