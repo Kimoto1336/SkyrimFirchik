@@ -94,9 +94,11 @@
 .item-art-icon figcaption,.detail-art-icon figcaption{width:100%;display:flex;justify-content:center;align-items:center;gap:3px;padding:3px 2px;color:#a0a79f;background:#101512;font:7px/1.15 var(--mono);letter-spacing:.02em;text-align:center}
 .item-art-icon figcaption span,.detail-art-icon figcaption span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .item-art-icon figcaption a,.detail-art-icon figcaption a{color:var(--accent);font-size:7px}
-.photo-fallback{display:none;position:absolute;inset:0;place-items:center;background:radial-gradient(circle at 50% 42%,#263329 0,#141b16 72%);color:#c5aa7a}
+.item-photo,.detail-photo,.item-art-icon,.detail-art-icon{position:relative}
+.photo-fallback{display:none;position:absolute;inset:0 0 24px;place-items:center;background:radial-gradient(circle at 50% 42%,#263329 0,#141b16 72%);color:#c5aa7a}
 .photo-fallback[hidden]{display:none}
-.photo-fallback:not([hidden]){display:grid}
+figure.is-missing>img{visibility:hidden}
+figure.is-missing>.photo-fallback:not([hidden]){display:grid}
 .photo-fallback svg{width:70%;height:70%;fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
 .item-icon[data-material="daedric"],.detail-icon[data-material="daedric"],figure[data-material="daedric"]{color:#d08c86}
 .item-icon[data-material="dwarven"],.detail-icon[data-material="dwarven"],figure[data-material="dwarven"]{color:#d0a44f}
