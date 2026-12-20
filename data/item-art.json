@@ -49,6 +49,38 @@
       "sourceName": "Bethesda Game Studios — Redguard Elite Armaments",
       "sourceUrl": "https://elderscrolls.bethesda.net/en-ZA/news/skyrim-anniversary-edition-sneak-peek-variety-2",
       "sourceTitle": "Skyrim Anniversary Edition Sneak Peek: Farming, Goldbrand, Bittercup and More"
+    },
+    "cc-ruin-s-edge": {
+      "imageUrl": "https://res.cloudinary.com/dewzjk72j/image/authenticated/s--k6h0aQYu--/c_lfill%2Cw_640/f_auto%3Aimage%2Cq_auto/v1/contentful/rporu91m20dc/515FlVpoZi2CWMqCaWs8wi/66582b757fa3d01628d60ba22a895cb9/Skyrim_CreationClubLaunch_RuinsEdge.png",
+      "alt": "Официальный игровой кадр Bethesda с луком Ruin's Edge из Skyrim Creation Club.",
+      "credit": "Bethesda Game Studios",
+      "sourceName": "Bethesda Game Studios — Ruin's Edge",
+      "sourceUrl": "https://elderscrolls.bethesda.net/en-NZ/news/skyrim-creation-club-now-live",
+      "sourceTitle": "Skyrim Creation Club Now Live"
+    },
+    "cc-staff-of-sheogorath": {
+      "imageUrl": "https://res.cloudinary.com/dewzjk72j/image/authenticated/s--EbO3LkG_--/c_lfill%2Cw_640/f_auto%3Aimage%2Cq_auto/v1/contentful/rporu91m20dc/1sN16VtuagU48GWMWCaUC0/430adb81a20797bc4e08008ab7a7f5e8/Skyrim_CreationClubLaunch_StaffofSheogorath.png",
+      "alt": "Официальный игровой кадр Bethesda с посохом Шеогората из Skyrim Creation Club.",
+      "credit": "Bethesda Game Studios",
+      "sourceName": "Bethesda Game Studios — Staff of Sheogorath",
+      "sourceUrl": "https://elderscrolls.bethesda.net/en-NZ/news/skyrim-creation-club-now-live",
+      "sourceTitle": "Skyrim Creation Club Now Live"
+    },
+    "cc-stendarr-s-hammer": {
+      "imageUrl": "https://res.cloudinary.com/dewzjk72j/image/authenticated/s--Ad2gJ6rY--/c_lfill%2Cw_640/f_auto%3Aimage%2Cq_auto/v1/contentful/rporu91m20dc/4Zs4pKpjwQOcAYkGoKUquG/98dd709b590cb828944b6f5ee5031ed4/Skyrim_CreationClubLaunch_StendarrsHammer.png",
+      "alt": "Официальный игровой кадр Bethesda с Молотом Стендарра из Skyrim Creation Club.",
+      "credit": "Bethesda Game Studios",
+      "sourceName": "Bethesda Game Studios — Stendarr's Hammer",
+      "sourceUrl": "https://elderscrolls.bethesda.net/en-NZ/news/skyrim-creation-club-now-live",
+      "sourceTitle": "Skyrim Creation Club Now Live"
+    },
+    "cc-divine-crusader-set": {
+      "imageUrl": "https://res.cloudinary.com/dewzjk72j/image/authenticated/s--4R8y7Wcr--/c_lfill%2Cw_640/f_auto%3Aimage%2Cq_auto/v1/contentful/rporu91m20dc/2Zx64cdFYcwqMau4QOMs4Y/227c1ff7988a7198c845940b01a751f0/Skyrim_CreationClubLaunch_DivineCrusader.png",
+      "alt": "Официальный игровой кадр Bethesda с экипировкой Divine Crusader из Skyrim Creation Club.",
+      "credit": "Bethesda Game Studios",
+      "sourceName": "Bethesda Game Studios — Divine Crusader",
+      "sourceUrl": "https://elderscrolls.bethesda.net/en-NZ/news/skyrim-creation-club-now-live",
+      "sourceTitle": "Skyrim Creation Club Now Live"
     }
   }
 }
