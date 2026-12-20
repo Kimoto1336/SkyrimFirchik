@@ -85,3 +85,38 @@
 .detail-photo{width:min(280px,42%);min-width:190px;max-width:42%;margin:0;flex:0 0 auto;overflow:hidden;border:1px solid var(--line);background:#0c120e}
 .detail-photo img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#0b100d}
 @media(max-width:740px){.detail-heading{align-items:flex-start;flex-direction:column}.detail-photo{width:100%;max-width:440px;min-width:0}.detail-photo img{aspect-ratio:16/9}}
+
+/* Item illustrations: compact game icons, original portraits and resilient image fallbacks. */
+.item-art-icon,.detail-art-icon{position:relative;display:grid;grid-template-rows:minmax(0,1fr) auto;place-items:center;overflow:hidden;margin:0 0 12px;border:1px solid #39483c;background:radial-gradient(circle at 50% 42%,#263329 0,#141b16 72%);color:#c5aa7a}
+.item-art-icon{width:68px;height:76px}
+.detail-art-icon{width:92px;height:104px;flex:0 0 92px}
+.item-art-icon img,.detail-art-icon img{display:block;width:100%;height:100%;min-height:0;aspect-ratio:1;object-fit:contain;padding:7px;background:transparent}
+.item-art-icon figcaption,.detail-art-icon figcaption{width:100%;display:flex;justify-content:center;align-items:center;gap:3px;padding:3px 2px;color:#a0a79f;background:#101512;font:7px/1.15 var(--mono);letter-spacing:.02em;text-align:center}
+.item-art-icon figcaption span,.detail-art-icon figcaption span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.item-art-icon figcaption a,.detail-art-icon figcaption a{color:var(--accent);font-size:7px}
+.photo-fallback{display:none;position:absolute;inset:0;place-items:center;background:radial-gradient(circle at 50% 42%,#263329 0,#141b16 72%);color:#c5aa7a}
+.photo-fallback[hidden]{display:none}
+.photo-fallback:not([hidden]){display:grid}
+.photo-fallback svg{width:70%;height:70%;fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.item-icon[data-material="daedric"],.detail-icon[data-material="daedric"],figure[data-material="daedric"]{color:#d08c86}
+.item-icon[data-material="dwarven"],.detail-icon[data-material="dwarven"],figure[data-material="dwarven"]{color:#d0a44f}
+.item-icon[data-material="elven"],.detail-icon[data-material="elven"],figure[data-material="elven"]{color:#d7c77b}
+.item-icon[data-material="glass"],.detail-icon[data-material="glass"],figure[data-material="glass"]{color:#91d3c3}
+.item-icon[data-material="stalhrim"],.detail-icon[data-material="stalhrim"],figure[data-material="stalhrim"]{color:#91bdd0}
+.item-icon[data-material="dragon"],.detail-icon[data-material="dragon"],figure[data-material="dragon"]{color:#d7c1a0}
+.item-icon[data-material="ebony"],.detail-icon[data-material="ebony"],figure[data-material="ebony"]{color:#9b9aab}
+.item-icon[data-material="iron"],.detail-icon[data-material="iron"],figure[data-material="iron"]{color:#aab4b4}
+.item-icon[data-material="steel"],.detail-icon[data-material="steel"],figure[data-material="steel"]{color:#c0c8ca}
+.item-icon[data-material="orcish"],.detail-icon[data-material="orcish"],figure[data-material="orcish"]{color:#b69a69}
+.item-icon[data-material="leather"],.detail-icon[data-material="leather"],figure[data-material="leather"]{color:#bd966b}
+.item-icon[data-icon="ingredient-fish"],.detail-icon[data-icon="ingredient-fish"],.photo-fallback[data-icon="ingredient-fish"]{color:#8db9c4}
+.item-icon[data-icon="ingredient-insect"],.detail-icon[data-icon="ingredient-insect"],.photo-fallback[data-icon="ingredient-insect"]{color:#d8bd77}
+.item-icon[data-icon="ingredient-egg"],.detail-icon[data-icon="ingredient-egg"],.photo-fallback[data-icon="ingredient-egg"]{color:#d4c7a6}
+.item-icon[data-icon="ingredient-mushroom"],.detail-icon[data-icon="ingredient-mushroom"],.photo-fallback[data-icon="ingredient-mushroom"]{color:#c39a7d}
+.item-icon[data-icon="ingredient-heart"],.detail-icon[data-icon="ingredient-heart"],.photo-fallback[data-icon="ingredient-heart"]{color:#c77f79}
+.item-icon[data-icon="ingredient-beast"],.detail-icon[data-icon="ingredient-beast"],.photo-fallback[data-icon="ingredient-beast"]{color:#c4bba1}
+.item-icon[data-icon="ingredient-crystal"],.detail-icon[data-icon="ingredient-crystal"],.photo-fallback[data-icon="ingredient-crystal"]{color:#8ab4c6}
+.item-icon[data-icon="ingredient-flower"],.detail-icon[data-icon="ingredient-flower"],.photo-fallback[data-icon="ingredient-flower"]{color:#d3a2b3}
+.item-icon[data-icon="ingredient-herb"],.detail-icon[data-icon="ingredient-herb"],.photo-fallback[data-icon="ingredient-herb"]{color:#9db98a}
+.item-icon[data-icon^="companion-"],.detail-icon[data-icon^="companion-"]{color:#c9b18a}
+@media(max-width:740px){.detail-art-icon{width:78px;height:90px;flex-basis:78px}.detail-art-icon img{padding:5px}}
