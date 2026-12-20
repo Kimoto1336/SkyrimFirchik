@@ -8298,17 +8298,24 @@
       "sourceTitle": "Изображение Helm of Winterhold"
     },
     "armor-000295f3-helm-of-yngol": {
-      "imageUrl": "https://images.uesp.net/a/a4/SR-icon-armor-Helm_of_Yngol.png",
-      "imageType": "icon",
-      "alt": "Игровая инвентарная иконка Skyrim: Шлем Ингола.",
-      "credit": "UESP",
-      "sourceName": "UESP — Helm of Yngol",
-      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Helm_of_Yngol",
-      "sourceTitle": "Страница предмета Helm of Yngol в UESP",
-      "fallbackImageUrls": [
-        "https://images.uesp.net/b/bc/SR-icon-armor-HelmofYngol.png",
-        "https://en.uesp.net/wiki/Special:FilePath/SR-icon-armor-Helm_of_Yngol.png",
-        "https://en.uesp.net/wiki/Special:FilePath/SR-icon-armor-HelmofYngol.png"
+      "imageUrl": "https://img.eso-ui.com/thumb/b/b3/Skyrim_Helm_of_Yngol.webp/128px-Skyrim_Helm_of_Yngol.webp",
+      "imageType": "model",
+      "alt": "Игровая модель Skyrim: Шлем Ингола.",
+      "credit": "Bethesda / ESO-UI Wiki",
+      "sourceName": "ESO-UI Wiki — Helm of Yngol",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Helm_of_Yngol",
+      "sourceTitle": "Источник изображения: Helm of Yngol (ESO-UI Wiki)",
+      "detailImageUrl": "https://img.eso-ui.com/b/b3/Skyrim_Helm_of_Yngol.webp",
+      "alternatives": [
+        {
+          "imageUrl": "https://www.elderscrollsportal.de/wiki/images/thumb/2/2b/SR_Helm_von_Yngol.png/154px-SR_Helm_von_Yngol.png",
+          "imageType": "model",
+          "credit": "Bethesda / Tamriel-Almanach",
+          "sourceName": "Tamriel-Almanach — Helm von Yngol",
+          "sourceUrl": "https://www.elderscrollsportal.de/almanach/Skyrim:Helm_von_Yngol",
+          "sourceTitle": "Helm von Yngol",
+          "alt": "Игровая модель Skyrim: Шлем Ингола."
+        }
       ]
     },
     "armor-0009610d-imperial-helmet-closed": {
