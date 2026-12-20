@@ -400,6 +400,26 @@
       "name": "skyrim-alchemy-toolbox — ingredient image index",
       "url": "https://github.com/zsiciarz/skyrim-alchemy-toolbox/blob/master/data/ingredients.json",
       "purpose": "Name-to-image URL cross-reference for all 91 ingredients; thumbnail files remain hosted by UESP."
+    },
+    {
+      "name": "Bloxodes — All 59 Skyrim Followers",
+      "url": "https://bloxodes.com/wiki/skyrim/followers",
+      "purpose": "Индивидуальные игровые кадры спутников; кадры загружаются с хостинга источника, ссылка указана в карточке каждого персонажа."
+    },
+    {
+      "name": "UESP — Skyrim: Weapons",
+      "url": "https://en.uesp.net/wiki/Skyrim:Weapons",
+      "purpose": "Оригинальные инвентарные иконки оружия и страницы предметов."
+    },
+    {
+      "name": "UESP — Skyrim: Armor",
+      "url": "https://en.uesp.net/wiki/Skyrim:Armor",
+      "purpose": "Оригинальные инвентарные иконки брони и страницы предметов."
+    },
+    {
+      "name": "Nexus Mods — Moth gro-Bagol screenshot",
+      "url": "https://www.nexusmods.com/skyrimspecialedition/images/151683",
+      "purpose": "Индивидуальный игровой кадр Мота гро-Багола; автор изображения — noobz0r."
     }
   ],
   "personalUse": {
@@ -620,6 +640,26 @@
           "name": "UESP — Skyrim: Ingredients",
           "url": "https://en.uesp.net/wiki/Skyrim:Ingredients",
           "purpose": "Справочник ингредиентов; точная страница источника значка также указана в карточке каждого ингредиента."
+        },
+        {
+          "name": "Bloxodes — All 59 Skyrim Followers",
+          "url": "https://bloxodes.com/wiki/skyrim/followers",
+          "purpose": "Индивидуальные игровые кадры спутников; кадры загружаются с хостинга источника, ссылка указана в карточке каждого персонажа."
+        },
+        {
+          "name": "UESP — Skyrim: Weapons",
+          "url": "https://en.uesp.net/wiki/Skyrim:Weapons",
+          "purpose": "Оригинальные инвентарные иконки оружия и страницы предметов."
+        },
+        {
+          "name": "UESP — Skyrim: Armor",
+          "url": "https://en.uesp.net/wiki/Skyrim:Armor",
+          "purpose": "Оригинальные инвентарные иконки брони и страницы предметов."
+        },
+        {
+          "name": "Nexus Mods — Moth gro-Bagol screenshot",
+          "url": "https://www.nexusmods.com/skyrimspecialedition/images/151683",
+          "purpose": "Индивидуальный игровой кадр Мота гро-Багола; автор изображения — noobz0r."
         }
       ]
     },
