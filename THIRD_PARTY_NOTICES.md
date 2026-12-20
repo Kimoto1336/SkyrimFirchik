@@ -16,6 +16,13 @@ Weapon, armor, spell, shout, artifact, follower and location facts were independ
 
 The catalog is still being expanded. A source citation is not a claim that every item, item variant, Creation Club record or location in the source has been imported into this project.
 
+
+## Alchemy inventory icons
+
+The 91 ingredient icon URLs in `data/item-art.json` are matched by item name against the public `zsiciarz/skyrim-alchemy-toolbox` ingredient index. The thumbnail files remain hosted by UESP and are linked remotely; this project does not download or bundle them. The index is used only as a name-to-image reference, not as a grant of image rights. UESP, Bethesda and respective creators retain their rights in game imagery. Each ingredient image links to its UESP entry.
+
+The repository's companion portraits and ingredient fallback glyphs are original SVG drawings created for SkyrimFirchik. They are stylised race/species markers, not canonical screenshots or official character portraits.
+
 ## Game content and trademarks
 
 The Elder Scrolls, Skyrim, Anniversary Edition, Bethesda, ZeniMax and related names, marks, characters, in-game text and artwork belong to their respective owners. This project uses names and short factual descriptions for informational indexing. No Bethesda artwork or game assets are bundled with the current static site.
