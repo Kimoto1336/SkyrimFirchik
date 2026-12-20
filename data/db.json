@@ -2082,6 +2082,221 @@
       "dlc": "Creation Club — Saints & Seducers",
       "description": "Двуручная секира из янтаря, добавленная Saints & Seducers.",
       "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Weapons"
+    },
+    {
+      "id": "cc-goldbrand",
+      "name": "Золотой клинок",
+      "originalName": "Goldbrand",
+      "type": "Одноручные мечи",
+      "description": "Даэдрический клинок из Creation Club, наносит дополнительный огненный урон. ESL Form ID зависит от порядка загрузки.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "formIdNote": "FEXXXD61",
+      "location": "Скаллум Боэтии",
+      "region": "eastmarch",
+      "quest": "Вопрос гордости"
+    },
+    {
+      "id": "cc-dawnfang-duskfang",
+      "name": "Рассвет и Закат",
+      "originalName": "Dawnfang/Duskfang",
+      "type": "Одноручные мечи",
+      "description": "Меч меняет эффект в зависимости от времени суток: днём наносит огненный урон, ночью — морозный. ESL Form ID зависит от порядка загрузки.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "formIdNote": "FEXXXD63",
+      "location": "Ратвей, Рифтен",
+      "region": "rift",
+      "quest": "Расколотая душа"
+    },
+    {
+      "id": "cc-ruin-s-edge",
+      "name": "Край погибели",
+      "originalName": "Ruin's Edge",
+      "type": "Луки",
+      "description": "Лук Creation Club со случайными магическими эффектами при попадании. ESL Form ID зависит от порядка загрузки.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "formIdNote": "FEXXXD63",
+      "location": "Каменная пещера",
+      "region": "eastmarch",
+      "quest": "Край погибели"
+    },
+    {
+      "id": "cc-stendarr-s-hammer",
+      "name": "Молот Стендарра",
+      "originalName": "Stendarr's Hammer",
+      "type": "Боевые молоты",
+      "description": "Уникальный тяжёлый молот Creation Club с дополнительным уроном; мощный удар расходует запас сил владельца.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "formIdNote": "FEXXXD62",
+      "location": "Квест Creation Club: Молот Стендарра"
+    },
+    {
+      "id": "cc-akatosh-s-talon",
+      "name": "Талон Акатоша",
+      "originalName": "Akatosh's Talon",
+      "type": "Боевые молоты",
+      "description": "Двуручное оружие из Creation Club, наносит дополнительный огненный урон.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "formIdNote": "FEXXXD62",
+      "location": "Creation Club"
+    },
+    {
+      "id": "cc-ice-blade-of-the-monarch",
+      "name": "Ледяной клинок монарха",
+      "originalName": "Ice Blade of the Monarch",
+      "type": "Двуручные мечи",
+      "description": "Двуручный меч Creation Club, наносит морозный урон здоровью и запасу сил. ESL Form ID зависит от порядка загрузки.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "formIdNote": "FEXXX815"
+    },
+    {
+      "id": "cc-torment",
+      "name": "Клинок Бездны",
+      "originalName": "Torment",
+      "type": "Одноручные мечи",
+      "description": "Уникальный меч Creation Club, наносит огненный урон. Переменный Form ID Saints & Seducers.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "formIdNote": "XX000B5F"
+    },
+    {
+      "id": "cc-scourge",
+      "name": "Бич",
+      "originalName": "Scourge",
+      "type": "Булавы",
+      "description": "Булава Creation Club, способная изгонять призванных даэдра. Переменный Form ID.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "formIdNote": "XX000B5E"
+    },
+    {
+      "id": "cc-sword-of-the-crusader",
+      "name": "Клинок Крестоносца",
+      "originalName": "Sword of the Crusader",
+      "type": "Одноручные мечи",
+      "description": "Оружие набора Divine Crusader. ESL Form ID зависит от порядка загрузки.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "formIdNote": "FEXXX80C"
+    },
+    {
+      "id": "cc-mace-of-the-crusader",
+      "name": "Булава Крестоносца",
+      "originalName": "Mace of the Crusader",
+      "type": "Булавы",
+      "description": "Оружие набора Divine Crusader, наносит дополнительный огненный урон. ESL Form ID зависит от порядка загрузки.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "formIdNote": "FEXXX80D"
+    },
+    {
+      "id": "cc-grand-champion-s-sword",
+      "name": "Меч Великого чемпиона",
+      "originalName": "Grand Champion's Sword",
+      "type": "Одноручные мечи",
+      "description": "Награда за линию заданий Creation Club The Contest. ESL Form ID зависит от порядка загрузки.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "formIdNote": "FEXXX807"
+    },
+    {
+      "id": "cc-blackwater-blade",
+      "name": "Чёрный клинок",
+      "originalName": "Blackwater Blade",
+      "type": "Одноручные мечи",
+      "description": "Уникальный клинок Creation Club, поглощает запас сил. Переменный Form ID.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "formIdNote": "XX000A4B"
+    },
+    {
+      "id": "cc-cyrus-sabre",
+      "name": "Сабля Кира",
+      "originalName": "Cyrus' Sabre",
+      "type": "Одноручные мечи",
+      "description": "Сабля из Creation Club Dead Man's Dread. Переменный Form ID.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "formIdNote": "XX000D63"
+    },
+    {
+      "id": "cc-bloodthirst",
+      "name": "Кровожадность",
+      "originalName": "Bloodthirst",
+      "type": "Одноручные мечи",
+      "description": "Уникальный клинок Creation Club, поглощает здоровье и ускоряет атаки. ESL Form ID зависит от порядка загрузки.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "formIdNote": "FEXXXC92"
+    },
+    {
+      "id": "cc-cleaver-of-st-felms",
+      "name": "Тесак Святого Фельмса",
+      "originalName": "Cleaver of St. Felms",
+      "type": "Боевые топоры",
+      "description": "Оружие Ghosts of the Tribunal на Солстхейме. Переменный Form ID.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "formIdNote": "XX057384"
+    },
+    {
+      "id": "cc-sunder",
+      "name": "Сокрушитель душ",
+      "originalName": "Sunder",
+      "type": "Булавы",
+      "description": "Оружие из Creation Club Sunder & Wraithguard. ESL Form ID зависит от порядка загрузки.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "formIdNote": "FEXXX801"
+    },
+    {
+      "id": "cc-storm-bear-sword",
+      "name": "Оружие Бурого Медведя",
+      "originalName": "Storm-Bear Sword",
+      "type": "Одноручные мечи",
+      "description": "Creation Club weapon with frost damage; ESL Form ID depends on plugin order.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "formIdNote": "FEXXXD61"
+    },
+    {
+      "id": "cc-dragon-s-oath",
+      "name": "Клятва дракона",
+      "originalName": "Dragon's Oath",
+      "type": "Одноручные мечи",
+      "description": "Одноручный меч Creation Club Redguard Elite Armaments. ESL Form ID зависит от порядка загрузки.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "formIdNote": "FEXXX84F"
+    },
+    {
+      "id": "cc-staff-of-hasedoki",
+      "name": "Посох Хаседоки",
+      "originalName": "Staff of Hasedoki",
+      "type": "Посохи",
+      "description": "Посох из Creation Club. Встречается в задании The Staff of Hasedoki; точный Form ID для своей сборки следует получить через консольную команду help.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "formId": "",
+      "command": "player.additem  1",
+      "note": "Form ID пока не опубликован в карточке: используй help \"Staff of Hasedoki\" 0 в игре."
+    },
+    {
+      "id": "cc-staff-of-sheogorath",
+      "name": "Посох Шеогората",
+      "originalName": "Staff of Sheogorath",
+      "type": "Посохи",
+      "description": "Посох из Creation Club, связанный с заданием по следам Безумного Бога.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+      "formId": "",
+      "command": "player.additem  1",
+      "note": "Form ID пока не опубликован в карточке: используй help \"Staff of Sheogorath\" 0 в игре."
     }
   ],
   "armor": [
@@ -4595,6 +4810,106 @@
       "dlc": "Creation Club — Saints & Seducers",
       "description": "Кираса тяжёлой брони Saints & Seducers; создаётся после получения знания о ковке безумного материала.",
       "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Madness_Armor"
+    },
+    {
+      "id": "cc-armor-ebony-spell-knight-armor",
+      "name": "Эбонитовая броня Рыцаря Заклинаний",
+      "originalName": "Ebony Spell Knight Armor",
+      "type": "Тяжёлая броня",
+      "description": "Кираса набора Spell Knight Armor из Creation Club, награда за задание Crypt of the Heart.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Madness_Armor",
+      "formIdNote": "FEXXXD7C"
+    },
+    {
+      "id": "cc-armor-ebony-spell-knight-boots",
+      "name": "Сапоги Эбонитового Рыцаря Заклинаний",
+      "originalName": "Ebony Spell Knight Boots",
+      "type": "Тяжёлая броня",
+      "description": "Сапоги набора Spell Knight Armor из Creation Club.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Madness_Armor",
+      "formIdNote": "FEXXXD7B"
+    },
+    {
+      "id": "cc-armor-ebony-spell-knight-gauntlets",
+      "name": "Перчатки Эбонитового Рыцаря Заклинаний",
+      "originalName": "Ebony Spell Knight Gauntlets",
+      "type": "Тяжёлая броня",
+      "description": "Перчатки набора Spell Knight Armor из Creation Club.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Madness_Armor",
+      "formIdNote": "FEXXXD7D"
+    },
+    {
+      "id": "cc-armor-ebony-spell-knight-helmet",
+      "name": "Шлем Эбонитового Рыцаря Заклинаний",
+      "originalName": "Ebony Spell Knight Helmet",
+      "type": "Тяжёлая броня",
+      "description": "Шлем набора Spell Knight Armor из Creation Club.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Madness_Armor",
+      "formIdNote": "FEXXXD7E"
+    },
+    {
+      "id": "cc-armor-steel-spell-knight-armor",
+      "name": "Стальная броня Рыцаря Заклинаний",
+      "originalName": "Steel Spell Knight Armor",
+      "type": "Тяжёлая броня",
+      "description": "Стальная кираса набора Spell Knight Armor из Creation Club.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Madness_Armor",
+      "formIdNote": "FEXXXD74"
+    },
+    {
+      "id": "cc-armor-ebony-plate-armor",
+      "name": "Эбонитовая пластинчатая броня",
+      "originalName": "Ebony Plate Armor",
+      "type": "Тяжёлая броня",
+      "description": "Кираса альтернативного набора Ebony Plate из Creation Club.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Madness_Armor",
+      "formIdNote": "FEXXX801"
+    },
+    {
+      "id": "cc-armor-ebony-plate-helmet",
+      "name": "Шлем эбонитовой пластинчатой брони",
+      "originalName": "Ebony Plate Helmet",
+      "type": "Тяжёлая броня",
+      "description": "Шлем альтернативного набора Ebony Plate из Creation Club.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Madness_Armor",
+      "formIdNote": "FEXXX803"
+    },
+    {
+      "id": "cc-armor-silver-armor",
+      "name": "Серебряная броня",
+      "originalName": "Silver Armor",
+      "type": "Тяжёлая броня",
+      "description": "Кираса альтернативного набора Silver из Creation Club.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Madness_Armor",
+      "formIdNote": "FEXXX801"
+    },
+    {
+      "id": "cc-armor-silver-helmet",
+      "name": "Серебряный шлем",
+      "originalName": "Silver Helmet",
+      "type": "Тяжёлая броня",
+      "description": "Шлем альтернативного набора Silver из Creation Club.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Madness_Armor",
+      "formIdNote": "FEXXX803"
+    },
+    {
+      "id": "cc-armor-dragonplate-insulated-helmet",
+      "name": "Утеплённый драконий шлем",
+      "originalName": "Dragonplate Insulated Helmet",
+      "type": "Тяжёлая броня",
+      "description": "Шлем набора Alternative Armors — Dragon Plate из Creation Club.",
+      "dlc": "Creation Club / Anniversary Edition",
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Madness_Armor",
+      "formIdNote": "FEXXX803"
     }
   ],
   "spells": [
@@ -9221,6 +9536,28 @@
       "x": 91,
       "y": 16,
       "description": "Храм на севере Солстхейма, ключевая точка основного сюжета Dragonborn."
+    },
+    {
+      "id": "goldbrand-scullum",
+      "name": "Скаллум Боэтии",
+      "region": "eastmarch",
+      "category": "weapon",
+      "x": 68,
+      "y": 59,
+      "description": "Место, связанное с заданием «Вопрос гордости» и получением Золотого клинка.",
+      "itemId": "cc-goldbrand",
+      "itemType": "weapons"
+    },
+    {
+      "id": "stony-creek-cave",
+      "name": "Каменная пещера",
+      "region": "eastmarch",
+      "category": "weapon",
+      "x": 75,
+      "y": 54,
+      "description": "Место, связанное с получением лука Край погибели.",
+      "itemId": "cc-ruin-s-edge",
+      "itemType": "weapons"
     }
   ]
 }
