@@ -149,3 +149,40 @@ figure.is-missing>.photo-fallback:not([hidden]){display:grid}
 .detail-portrait{width:min(280px,42%);min-width:190px;max-width:42%;margin:0;flex:0 0 auto}
 .detail-portrait img{max-height:280px}
 @media(max-width:740px){.detail-portrait{width:100%;max-width:440px;min-width:0}.detail-portrait img{max-height:380px}}
+
+
+/* Larger item artwork for comfortable reading on desktop and mobile. */
+.item-art-icon {
+  width: 112px;
+  height: 126px;
+  margin: 0 0 15px;
+  border-radius: 4px;
+  box-shadow: inset 0 0 22px #0004;
+}
+.detail-art-icon {
+  width: 154px;
+  height: 170px;
+  flex: 0 0 154px;
+  border-radius: 5px;
+}
+.item-art-icon img { padding: 4px; }
+.detail-art-icon img { padding: 7px; }
+.item-art-icon figcaption,.detail-art-icon figcaption {
+  min-height: 23px;
+  padding: 5px 4px;
+  font-size: 8px;
+}
+.item-art-icon figcaption a,.detail-art-icon figcaption a { font-size: 8px; }
+.photo-fallback { inset: 0 0 27px; }
+.photo-fallback svg { width: 82%; height: 82%; }
+.item-photo img { aspect-ratio: 4 / 3; max-height: 250px; object-fit: contain; }
+.detail-photo { width: min(360px, 48%); max-width: 48%; }
+.detail-photo img { aspect-ratio: 4 / 3; max-height: 360px; object-fit: contain; }
+.item-portrait img { max-height: 260px; }
+.detail-portrait { width: min(320px, 46%); max-width: 46%; }
+.detail-portrait img { max-height: 320px; }
+@media (max-width: 740px) {
+  .item-art-icon { width: 104px; height: 118px; }
+  .detail-art-icon { width: 136px; height: 150px; flex-basis: 136px; }
+  .detail-photo,.detail-portrait { width: 100%; max-width: 440px; min-width: 0; }
+}
