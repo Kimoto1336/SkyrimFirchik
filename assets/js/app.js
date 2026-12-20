@@ -240,18 +240,23 @@
     const label = item.type || item.school || item.category || 'Тип предмета';
     const material = materialFor(section, item);
     const glyphClass = mode === 'detail' ? 'game-glyph detail-glyph' : 'game-glyph item-glyph';
-    const fallback = '<div class="photo-fallback" hidden>' +
+    const fallback = '<div class="photo-fallback" data-icon="' + iconKey +
+      '" data-material="' + material + '" hidden>' +
       iconMarkup(iconKey, label, glyphClass) + '</div>';
 
     if (artwork && artwork.imageUrl) {
       const isIcon = artwork.imageType === 'icon';
+      const isPortrait = artwork.imageType === 'portrait';
       const frameClass = isIcon
         ? (mode === 'detail' ? 'detail-art-icon' : 'item-art-icon')
-        : (mode === 'detail' ? 'detail-photo' : 'item-photo');
+        : isPortrait
+          ? (mode === 'detail' ? 'detail-portrait' : 'item-portrait')
+          : (mode === 'detail' ? 'detail-photo' : 'item-photo');
       const sourceUrl = esc(artwork.sourceUrl || '');
       const sourceName = esc(artwork.sourceName || 'Источник');
       const credit = esc(artwork.credit || 'Правообладатель не указан');
       const visualLabel = isIcon ? 'ЗНАЧОК ИЗ ИГРЫ' :
+        isPortrait ? 'ПОРТРЕТ СПУТНИКА' :
         artwork.imageType === 'model' ? 'МОДЕЛЬ ИЗ ИГРЫ' :
         artwork.imageType === 'set' ? 'ОБРАЗ КОМПЛЕКТА' : 'ИГРОВОЙ СКРИНШОТ';
       const sourceLink = sourceUrl
@@ -270,7 +275,6 @@
     return '<div class="' + iconClass + '" data-icon="' + iconKey + '" data-material="' + material + '">' +
       iconMarkup(iconKey, label, glyphClass) + '</div>';
   }
-
   function renderCatalog(key) {
     const all = records(key);
     const config = PAGE_INFO[key];
