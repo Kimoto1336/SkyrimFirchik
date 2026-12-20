@@ -48,6 +48,6 @@ No images are claimed as created by SkyrimFirchik. The original category glyphs 
 
 ## Personal-use statement
 
-SkyrimFirchik is created exclusively for the repository owner's personal use. The owner does not plan to monetize the site, charge for access, sell project materials, publish a paid edition, or offer commercial licences. No separate open licence is granted for third-party reuse or commercial reuse of the repository contents. The public availability of this repository does not transfer ownership or permissions for Bethesda game assets, screenshots, text, or other third-party materials.
+SkyrimFirchik is created exclusively for the repository owner's personal use. The project is intended to remain free and non-commercial. Paid access, monetisation, sale of project materials, a paid edition, and commercial licensing are not planned. No separate open licence is granted for third-party reuse or commercial reuse of the repository contents. The public availability of this repository does not transfer ownership or permissions for Bethesda game assets, screenshots, text, or other third-party materials.
 
 The website footer groups links to image sources, Daedric Artifact acquisition/location references, follower recruitment/location references, and general reference material. Each illustrated item also links to its specific image source where available.
