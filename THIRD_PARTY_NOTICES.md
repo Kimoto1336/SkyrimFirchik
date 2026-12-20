@@ -58,3 +58,8 @@ The website footer groups links to image sources, Daedric Artifact acquisition/l
 Additional weapon and armor inventory icon URLs are linked to individual UESP file pages (the `SR-icon-weapon-*` and `SR-icon-armor-*` image families). The files remain hosted by UESP and are not copied into this repository. Each card links to the matching UESP file page; when a particular file is absent, the locally drawn category glyph is shown instead.
 
 Individual follower screenshots are linked from Bloxodes' [Skyrim followers gallery](https://bloxodes.com/wiki/skyrim/followers). The Moth gro-Bagol screenshot links to the contributor image page on Nexus Mods. These screenshots remain hosted by their respective publishers. A public image URL or source credit is not a licence to download, modify, or redistribute the image. Please contact the relevant author or platform for permissions before any republication.
+
+
+## Pet companion screenshots
+
+Individual pet images are linked from UESP, ActiGamer, Backlog Magazine and Push Square. The eight pet entries use screenshots, creature images or Creation Club imagery matching the named pet. They remain hosted by those publishers; no image files are copied into the repository. Source links are displayed on the corresponding cards.
