@@ -437,9 +437,11 @@
       '<section class="detail"><div class="detail-heading">' + detailVisual +
       '<div class="detail-title"><div class="kicker">КАРТОЧКА СПРАВОЧНИКА</div><h1>' +
       esc(item.name) + '</h1><div class="original">' + esc(item.originalName || '') +
-      '</div></div></div><p>' + esc(desc) + '</p><div class="facts">' +
-      facts.map((fact) => '<div class="fact"><small>' + esc(fact[0]) +
-        '</small><b>' + esc(fact[1]) + '</b></div>').join('') +
+      '</div></div></div><p>' + esc(desc) + '</p><div class="facts' +
+      (page === 'companions' ? ' companion-facts' : '') + '">' +
+      facts.map((fact) => '<div class="fact' +
+        (page === 'companions' && fact[0] === 'Боевой профиль' ? ' fact-wide' : '') +
+        '"><small>' + esc(fact[0]) + '</small><b>' + esc(fact[1]) + '</b></div>').join('') +
       '</div>' + idDisplay + commandDisplay + variableWarning + extraNote +
       (item.quest ? '<div class="notice"><b>Задание:</b> ' + esc(item.quest) + '</div>' : '') +
       recruitment + mapLink + sourceLink + '</section>';
