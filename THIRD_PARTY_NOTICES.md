@@ -51,3 +51,10 @@ No images are claimed as created by SkyrimFirchik. The original category glyphs 
 SkyrimFirchik is created exclusively for the repository owner's personal use. The project is intended to remain free and non-commercial. Paid access, monetisation, sale of project materials, a paid edition, and commercial licensing are not planned. No separate open licence is granted for third-party reuse or commercial reuse of the repository contents. The public availability of this repository does not transfer ownership or permissions for Bethesda game assets, screenshots, text, or other third-party materials.
 
 The website footer groups links to image sources, Daedric Artifact acquisition/location references, follower recruitment/location references, and general reference material. Each illustrated item also links to its specific image source where available.
+
+
+## Weapon, armor and follower images
+
+Additional weapon and armor inventory icon URLs are linked to individual UESP file pages (the `SR-icon-weapon-*` and `SR-icon-armor-*` image families). The files remain hosted by UESP and are not copied into this repository. Each card links to the matching UESP file page; when a particular file is absent, the locally drawn category glyph is shown instead.
+
+Individual follower screenshots are linked from Bloxodes' [Skyrim followers gallery](https://bloxodes.com/wiki/skyrim/followers). The Moth gro-Bagol screenshot links to the contributor image page on Nexus Mods. These screenshots remain hosted by their respective publishers. A public image URL or source credit is not a licence to download, modify, or redistribute the image. Please contact the relevant author or platform for permissions before any republication.
