@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "description": "Remote Skyrim gameplay screenshots and inventory icons. The 91 alchemy icons are linked to UESP-hosted thumbnails and are not copied into this repository. Each image credits and links to its source.",
+  "description": "721 image mappings: 72 previously sourced item/set screenshots, 500 UESP weapon and armor inventory icon references, 91 UESP ingredient icons, and 58 individual follower/pet images. Third-party media remains hosted by the original publishers and is linked rather than copied into this repository. Missing remote images fall back to local original SVG glyphs.",
   "items": {
     "bow-of-shadows": {
       "imageUrl": "https://res.cloudinary.com/dewzjk72j/image/authenticated/s--fV1fQHWM--/c_lfill%2Cw_640/f_auto%3Aimage%2Cq_auto/v1/contentful/rporu91m20dc/PqZlSnJqHzUrVjpHurKR1/d3cdb32ddd93f864f9c6b7c4a8490e96/SKY10_Bow_in-body.png",
