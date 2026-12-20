@@ -6384,6 +6384,78 @@
       "sourceName": "Bloxodes — Skyrim Followers",
       "sourceUrl": "https://bloxodes.com/wiki/skyrim/followers",
       "sourceTitle": "All 59 Followers and How to Get Them in The Elder Scrolls V: Skyrim"
+    },
+    "hilda": {
+      "imageUrl": "https://www.actigamer.pt/cnt/uploads/I22H001petsofskyrimhilda.jpg",
+      "imageType": "portrait",
+      "alt": "Игровой кадр питомца Hilda — козы из Pets of Skyrim.",
+      "credit": "ActiGamer",
+      "sourceName": "ActiGamer — Pets of Skyrim",
+      "sourceUrl": "https://www.actigamer.pt/noticias/pets-of-skyrim-todos-os-locais-e-como-encontrar-os-animais-de-estimacao/",
+      "sourceTitle": "Pets of Skyrim: Todos os locais e como encontrar os animais de estimação"
+    },
+    "thistle": {
+      "imageUrl": "https://images.uesp.net/f/f1/SR-creature-Thistle.jpg",
+      "imageType": "portrait",
+      "alt": "Игровой кадр питомца Thistle — кролика из Pets of Skyrim.",
+      "credit": "UESP",
+      "sourceName": "UESP — Thistle",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Thistle_(creature)",
+      "sourceTitle": "Skyrim: Thistle (creature)"
+    },
+    "sweet-roll": {
+      "imageUrl": "https://www.actigamer.pt/cnt/uploads/I22H001petsofskyrimsweetroll.jpg",
+      "imageType": "portrait",
+      "alt": "Игровой кадр питомца Sweet Roll — лисы из Pets of Skyrim.",
+      "credit": "ActiGamer",
+      "sourceName": "ActiGamer — Pets of Skyrim",
+      "sourceUrl": "https://www.actigamer.pt/noticias/pets-of-skyrim-todos-os-locais-e-como-encontrar-os-animais-de-estimacao/",
+      "sourceTitle": "Pets of Skyrim: Todos os locais e como encontrar os animais de estimação"
+    },
+    "scritch": {
+      "imageUrl": "https://www.actigamer.pt/cnt/uploads/I22H001petsofskyrimskritch.jpg",
+      "imageType": "portrait",
+      "alt": "Игровой кадр питомца Scritch — скивера из Pets of Skyrim.",
+      "credit": "ActiGamer",
+      "sourceName": "ActiGamer — Pets of Skyrim",
+      "sourceUrl": "https://www.actigamer.pt/noticias/pets-of-skyrim-todos-os-locais-e-como-encontrar-os-animais-de-estimacao/",
+      "sourceTitle": "Pets of Skyrim: Todos os locais e como encontrar os animais de estimação"
+    },
+    "arachnia": {
+      "imageUrl": "https://www.actigamer.pt/cnt/uploads/I22H001petsofskyrimarachnia.jpg",
+      "imageType": "portrait",
+      "alt": "Игровой кадр питомца Arachnia — паука из Pets of Skyrim.",
+      "credit": "ActiGamer",
+      "sourceName": "ActiGamer — Pets of Skyrim",
+      "sourceUrl": "https://www.actigamer.pt/noticias/pets-of-skyrim-todos-os-locais-e-como-encontrar-os-animais-de-estimacao/",
+      "sourceTitle": "Pets of Skyrim: Todos os locais e como encontrar os animais de estimação"
+    },
+    "nix-hound": {
+      "imageUrl": "https://www.backlogmag.com/content/images/2024/01/https-3a-2f-2fsubstack-post-media-s3-amazonaws-com-2fpublic-2fimages-2fbf9ad2de-1bae-40aa-bd9b-fc8e3bbe8a15_1920x1080-jpeg.jpg",
+      "imageType": "portrait",
+      "alt": "Игровой кадр спутника Nix-Hound из Skyrim.",
+      "credit": "Backlog Magazine",
+      "sourceName": "Backlog Magazine — Skyrim and a life ignoring destiny",
+      "sourceUrl": "https://www.backlogmag.com/skyrim-and-a-life-ignoring-destiny/",
+      "sourceTitle": "Skyrim and a life ignoring destiny"
+    },
+    "bone-wolf": {
+      "imageUrl": "https://images.pushsquare.com/e1dad36536026/skyrim-anniversary-edition-all-creation-club-content.large.jpg",
+      "imageType": "portrait",
+      "alt": "Изображение питомца Bone Wolf из Creation Club в Skyrim Anniversary Edition.",
+      "credit": "Push Square",
+      "sourceName": "Push Square — Skyrim Anniversary Edition Creation Club",
+      "sourceUrl": "https://www.pushsquare.com/guides/skyrim-anniversary-edition-all-new-content-all-creation-club-dlc-listed",
+      "sourceTitle": "Skyrim Anniversary Edition: All New Content, All Creation Club DLC Listed"
+    },
+    "mudcrab-pet": {
+      "imageUrl": "https://images.uesp.net/f/f6/SR-menu-Dwarven_Armored_Mudcrab.jpg",
+      "imageType": "portrait",
+      "alt": "Игровая модель питомца Dwarven Armored Mudcrab.",
+      "credit": "UESP",
+      "sourceName": "UESP — Dwarven Armored Mudcrab",
+      "sourceUrl": "https://en.uesp.net/wiki/Skyrim:Dwarven_Armored_Mudcrab",
+      "sourceTitle": "Skyrim: Dwarven Armored Mudcrab"
     }
   }
 }
