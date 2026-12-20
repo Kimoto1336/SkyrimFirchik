@@ -90,6 +90,36 @@
       "name": "Bethesda — Skyrim Creation Club",
       "url": "https://bethesda.net/en-US/news/skyrim-creation-club-now-live",
       "purpose": "Описания и общая информация о Creation Club предметах, заданиях и наборах."
+    },
+    {
+      "name": "ESO-UI — Ebony Spell Knight Armor",
+      "url": "https://wiki.eso-ui.com/index.php/Skyrim:Ebony_Spell_Knight_Armor",
+      "purpose": "Form ID и сведения о частях комплекта Ebony Spell Knight."
+    },
+    {
+      "name": "ESO-UI — Silver Armor",
+      "url": "https://wiki.eso-ui.com/index.php/Skyrim:Silver_Armor",
+      "purpose": "Form ID серебряной брони из Alternative Armors — Silver."
+    },
+    {
+      "name": "ESO-UI — Ebony Plate Armor",
+      "url": "https://wiki.eso-ui.com/index.php/Skyrim:Ebony_Plate_Armor",
+      "purpose": "Form ID комплекта Alternative Armors — Ebony Plate."
+    },
+    {
+      "name": "ESO-UI — Steel Spell Knight Armor",
+      "url": "https://wiki.eso-ui.com/index.php/Skyrim:Steel_Spell_Knight_Armor",
+      "purpose": "Form ID кирасы Steel Spell Knight."
+    },
+    {
+      "name": "UESP — Skyrim: Followers",
+      "url": "https://en.uesp.net/wiki/Skyrim:Followers",
+      "purpose": "Сверка спутников, их локаций, условий найма и сюжетных ограничений."
+    },
+    {
+      "name": "UESP — Skyrim: Daedric Quests",
+      "url": "https://en.uesp.net/wiki/Skyrim:Daedric_Quests",
+      "purpose": "Сверка заданий и способов получения даэдрических артефактов."
     }
   ]
 }
