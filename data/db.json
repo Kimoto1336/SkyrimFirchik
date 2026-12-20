@@ -3188,6 +3188,45 @@
       "quest": "Interception",
       "location": "Камень Шора — поговорить с Азади",
       "sourceUrl": "https://elderscrolls.bethesda.net/en-ZA/news/skyrim-anniversary-edition-sneak-peek-variety-2"
+    },
+    {
+      "id": "weapon-xx00575e-aetherial-staff",
+      "name": "Эфирный посох",
+      "originalName": "Aetherial Staff",
+      "type": "Посохи",
+      "dlc": "Dawnguard",
+      "formIdNote": "XX00575E",
+      "description": "Создаётся в Эфириальной кузнице по завершении задания Lost to the Ages. Призывает двемерского паука или сферу на 60 секунд.",
+      "damage": 0,
+      "weight": 8,
+      "value": 1970,
+      "sourceUrl": "https://orcz.com/Skyrim%3A_Lost_to_the_Ages"
+    },
+    {
+      "id": "weapon-xx029a61-miraak-s-staff",
+      "name": "Посох Мирака",
+      "originalName": "Miraak's Staff",
+      "type": "Посохи",
+      "dlc": "Dragonborn",
+      "formIdNote": "XX029A61 — основной вариант; встречаются отдельные экземпляры и варианты",
+      "description": "Посох Мирака из дополнения Dragonborn. Создаёт на земле щупальца, которые ошеломляют и отравляют противников.",
+      "damage": 0,
+      "weight": 8,
+      "value": 1749,
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3141910754"
+    },
+    {
+      "id": "weapon-xx01a578-champions-cudgel",
+      "name": "Дубина чемпиона",
+      "originalName": "Champion's Cudgel",
+      "type": "Боевые молоты",
+      "dlc": "Dragonborn",
+      "formIdNote": "XX01A578",
+      "description": "Уникальный боевой молот генерала Фалкса Кария. Каждое попадание отдельно проверяет шанс нанести дополнительный огненный, морозный и электрический урон.",
+      "damage": 24,
+      "weight": 27,
+      "value": 1767,
+      "sourceUrl": "https://wiki.eso-ui.com/index.php/Skyrim:Champion%27s_Cudgel"
     }
   ],
   "armor": [
