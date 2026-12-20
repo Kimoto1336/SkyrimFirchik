@@ -170,11 +170,61 @@
       if (/молни|электр|lightning|shock|storm/.test(original + ' ' + name)) return 'spell-shock';
       return 'spell-destruction';
     }
-    if (section === 'alchemy') return /зель|potion|poison/.test(type + ' ' + text) ? 'potion' : 'ingredient';
+    if (section === 'alchemy') {
+      if (/fish|perch|carp|longfin|spadetail|betty|рыб|оку|карп/.test(text)) return 'ingredient-fish';
+      if (/butterfly|moth|dartwing|bee|thorax|feather|бабоч|мотыл|стрекоз|пчел|светляч|перья/.test(text)) return 'ingredient-insect';
+      if (/egg|яйц/.test(text)) return 'ingredient-egg';
+      if (/mushroom|fung|cap|rot|stool|pholiota|гриб|гниль|колпак/.test(text)) return 'ingredient-mushroom';
+      if (/heart|flesh|fat|сердц|плоть|жир/.test(text)) return 'ingredient-heart';
+      if (/tooth|claw|antler|beak|ear|hide|tail|когт|зуб|рог|клюв|ухо|шкур|хвост/.test(text)) return 'ingredient-beast';
+      if (/salt|dust|oil|sap|ectoplasm|powder|pearl|sugar|соль|пыль|масло|сок|эктоплазм|порош|жемч|сахар|хитин|чешу/.test(text)) return 'ingredient-crystal';
+      if (/flower|berry|grape|lavender|garlic|wheat|blossom|цвет|ягод|виноград|лаванд|чеснок|пшениц/.test(text)) return 'ingredient-flower';
+      if (/root|cluster|branch|pod|lichen|moss|cotton|herb|корен|лоз|ветк|струч|лишайн|мох|хлоп|трав/.test(text)) return 'ingredient-herb';
+      return 'ingredient';
+    }
     if (section === 'artifacts') return 'artifact';
-    if (section === 'collectibles') return /книг|book|journal|том/.test(text) ? 'book' : 'gem';
-    if (section === 'companions') return 'companion';
+    if (section === 'collectibles') {
+      if (/маск|mask/.test(text)) return 'mask';
+      if (/книг|book|journal|том/.test(text)) return 'book';
+      return 'gem';
+    }
+    if (section === 'companions') {
+      const race = String(item.race || '').toLowerCase();
+      if (/коза/.test(race)) return 'companion-goat';
+      if (/кролик/.test(race)) return 'companion-rabbit';
+      if (/лиса/.test(race)) return 'companion-fox';
+      if (/скивер/.test(race)) return 'companion-skeever';
+      if (/паук/.test(race)) return 'companion-spider';
+      if (/никс/.test(race)) return 'companion-hound';
+      if (/нежить/.test(race)) return 'companion-undead';
+      if (/краб/.test(race)) return 'companion-crab';
+      if (/данмер/.test(race)) return 'companion-dunmer';
+      if (/босмер/.test(race)) return 'companion-bosmer';
+      if (/аргони/.test(race)) return 'companion-argonian';
+      if (/каджит/.test(race)) return 'companion-khajiit';
+      if (/орк/.test(race)) return 'companion-orc';
+      if (/редгард/.test(race)) return 'companion-redguard';
+      if (/вампир/.test(race)) return 'companion-vampire';
+      return 'companion-nord';
+    }
     return 'default';
+  }
+
+  function materialFor(section, item) {
+    if (!['weapons','armor','ammo'].includes(section)) return '';
+    const material = [item.name, item.originalName, item.description].join(' ').toLowerCase();
+    if (/даэдр|daedric/.test(material)) return 'daedric';
+    if (/двемер|dwarven|aetherial/.test(material)) return 'dwarven';
+    if (/эльф|elven/.test(material)) return 'elven';
+    if (/стекл|glass/.test(material)) return 'glass';
+    if (/сталгрим|stalhrim/.test(material)) return 'stalhrim';
+    if (/дракон|dragonbone/.test(material)) return 'dragon';
+    if (/эбонит|ebony/.test(material)) return 'ebony';
+    if (/желез|iron/.test(material)) return 'iron';
+    if (/сталь|steel/.test(material)) return 'steel';
+    if (/орочь|orcish/.test(material)) return 'orcish';
+    if (/кож|leather|hide/.test(material)) return 'leather';
+    return '';
   }
 
   function iconMarkup(iconKey, label, className) {
@@ -186,32 +236,45 @@
 
   function itemVisualMarkup(section, item, mode) {
     const artwork = itemArt[item.id];
+    const iconKey = iconFor(section, item);
+    const label = item.type || item.school || item.category || 'Тип предмета';
+    const material = materialFor(section, item);
+    const glyphClass = mode === 'detail' ? 'game-glyph detail-glyph' : 'game-glyph item-glyph';
+    const fallback = '<div class="photo-fallback" data-icon="' + iconKey +
+      '" data-material="' + material + '" hidden>' +
+      iconMarkup(iconKey, label, glyphClass) + '</div>';
+
     if (artwork && artwork.imageUrl) {
-      const frameClass = mode === 'detail' ? 'detail-photo' : 'item-photo';
+      const isIcon = artwork.imageType === 'icon';
+      const isPortrait = artwork.imageType === 'portrait';
+      const frameClass = isIcon
+        ? (mode === 'detail' ? 'detail-art-icon' : 'item-art-icon')
+        : isPortrait
+          ? (mode === 'detail' ? 'detail-portrait' : 'item-portrait')
+          : (mode === 'detail' ? 'detail-photo' : 'item-photo');
       const sourceUrl = esc(artwork.sourceUrl || '');
       const sourceName = esc(artwork.sourceName || 'Источник');
       const credit = esc(artwork.credit || 'Правообладатель не указан');
-      const visualLabel = artwork.imageType === 'model' ? 'МОДЕЛЬ ИЗ ИГРЫ' :
+      const visualLabel = isIcon ? 'ЗНАЧОК ИЗ ИГРЫ' :
+        isPortrait ? 'ПОРТРЕТ СПУТНИКА' :
+        artwork.imageType === 'model' ? 'МОДЕЛЬ ИЗ ИГРЫ' :
         artwork.imageType === 'set' ? 'ОБРАЗ КОМПЛЕКТА' : 'ИГРОВОЙ СКРИНШОТ';
       const sourceLink = sourceUrl
         ? '<a data-art-source href="' + sourceUrl + '" target="_blank" rel="noopener noreferrer" title="' +
           esc(artwork.sourceTitle || 'Открыть первоисточник') + '">' + sourceName + ' ↗</a>'
         : '';
-      return '<figure class="' + frameClass + '">' +
+      return '<figure class="' + frameClass + '" data-icon="' + iconKey + '" data-material="' + material + '">' +
         '<img src="' + esc(artwork.imageUrl) + '" alt="' + esc(artwork.alt || item.name) +
-        '" loading="lazy" decoding="async" referrerpolicy="no-referrer">' +
+        '" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(&quot;is-missing&quot;);this.nextElementSibling.hidden=false">' +
+        fallback +
         '<figcaption><span>' + visualLabel + ' · ' + credit + '</span>' + sourceLink +
         '</figcaption></figure>';
     }
 
-    const iconKey = iconFor(section, item);
-    const label = item.type || item.school || item.category || 'Тип предмета';
     const iconClass = mode === 'detail' ? 'detail-icon' : 'item-icon';
-    const glyphClass = mode === 'detail' ? 'game-glyph detail-glyph' : 'game-glyph item-glyph';
-    return '<div class="' + iconClass + '" data-icon="' + iconKey + '">' +
+    return '<div class="' + iconClass + '" data-icon="' + iconKey + '" data-material="' + material + '">' +
       iconMarkup(iconKey, label, glyphClass) + '</div>';
   }
-
   function renderCatalog(key) {
     const all = records(key);
     const config = PAGE_INFO[key];
@@ -227,7 +290,7 @@
       categoryOptions.map((value) =>
         '<option value="' + esc(value) + '">' + esc(value) + '</option>'
       ).join('') + '</select></div>' +
-      '<div class="meta"><span id="result-count"></span><span>ЗНАЧОК УКАЗЫВАЕТ ТИП ПРЕДМЕТА / ШКОЛУ МАГИИ</span></div>' +
+      '<div class="meta"><span id="result-count"></span><span>ИЗОБРАЖЕНИЕ ИЛИ ОРИГИНАЛЬНЫЙ ЗНАЧОК ПРЕДМЕТА</span></div>' +
       '<div id="cards" class="grid"></div><button id="more" class="more" hidden>Показать ещё</button>';
 
     const search = document.getElementById('catalog-search');
@@ -408,10 +471,23 @@
     db = database;
     itemArt = artwork.items || {};
     const sourceList = document.getElementById('sources-list');
-    sourceList.innerHTML = (sources.sources || []).map((source) =>
+    const personalUse = document.getElementById('personal-use-text');
+    if (personalUse && sources.personalUse && sources.personalUse.text) {
+      personalUse.textContent = sources.personalUse.text;
+    }
+    const sourceLink = (source) =>
       '<li><a href="' + esc(source.url) + '" target="_blank" rel="noopener noreferrer">' +
-      esc(source.name) + '</a> — ' + esc(source.purpose) + '</li>'
-    ).join('');
+      esc(source.name) + '</a>' +
+      (source.purpose ? ' — ' + esc(source.purpose) : '') + '</li>';
+    if (Array.isArray(sources.footerGroups) && sources.footerGroups.length) {
+      sourceList.innerHTML = sources.footerGroups.map((group) =>
+        '<section class="source-group"><h3>' + esc(group.title) + '</h3>' +
+        (group.note ? '<p>' + esc(group.note) + '</p>' : '') +
+        '<ul>' + (group.sources || []).map(sourceLink).join('') + '</ul></section>'
+      ).join('');
+    } else {
+      sourceList.innerHTML = '<ul>' + (sources.sources || []).map(sourceLink).join('') + '</ul>';
+    }
     const counters = [
       ['weapons-count', 'weapons'], ['armor-count', 'armor'], ['ammo-count', 'ammo'],
       ['spells-count', 'spells'], ['alchemy-count', 'alchemy'],

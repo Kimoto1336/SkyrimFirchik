@@ -390,6 +390,566 @@
       "name": "Scrolls Guided — Fahlbtharz Guide",
       "url": "https://scrollsguided.com/skyrim/fahlbtharz-guide/",
       "purpose": "Игровой скриншот места получения Visage of Mzund в финальной комнате Фальбтарза."
+    },
+    {
+      "name": "UESP — Skyrim: Alchemy",
+      "url": "https://en.uesp.net/wiki/Skyrim:Alchemy",
+      "purpose": "Individual inventory icons for the 91 Skyrim alchemy ingredients; images remain hosted by UESP."
+    },
+    {
+      "name": "skyrim-alchemy-toolbox — ingredient image index",
+      "url": "https://github.com/zsiciarz/skyrim-alchemy-toolbox/blob/master/data/ingredients.json",
+      "purpose": "Name-to-image URL cross-reference for all 91 ingredients; thumbnail files remain hosted by UESP."
+    },
+    {
+      "name": "Bloxodes — All 59 Skyrim Followers",
+      "url": "https://bloxodes.com/wiki/skyrim/followers",
+      "purpose": "Индивидуальные игровые кадры спутников; кадры загружаются с хостинга источника, ссылка указана в карточке каждого персонажа."
+    },
+    {
+      "name": "UESP — Skyrim: Weapons",
+      "url": "https://en.uesp.net/wiki/Skyrim:Weapons",
+      "purpose": "Оригинальные инвентарные иконки оружия и страницы предметов."
+    },
+    {
+      "name": "UESP — Skyrim: Armor",
+      "url": "https://en.uesp.net/wiki/Skyrim:Armor",
+      "purpose": "Оригинальные инвентарные иконки брони и страницы предметов."
+    },
+    {
+      "name": "Nexus Mods — Moth gro-Bagol screenshot",
+      "url": "https://www.nexusmods.com/skyrimspecialedition/images/151683",
+      "purpose": "Индивидуальный игровой кадр Мота гро-Багола; автор изображения — noobz0r."
+    },
+    {
+      "name": "ActiGamer — Pets of Skyrim",
+      "url": "https://www.actigamer.pt/noticias/pets-of-skyrim-todos-os-locais-e-como-encontrar-os-animais-de-estimacao/",
+      "purpose": "Игровые изображения Хильды, Сладкого рулета, Арахнии и Скрича; тот же материал описывает места нахождения и способы приручения питомцев."
+    },
+    {
+      "name": "UESP — Thistle (creature)",
+      "url": "https://en.uesp.net/wiki/Skyrim:Thistle_(creature)",
+      "purpose": "Игровой кадр кролика Thistle и сведения о питомце."
+    },
+    {
+      "name": "Backlog Magazine — Skyrim and a life ignoring destiny",
+      "url": "https://www.backlogmag.com/skyrim-and-a-life-ignoring-destiny/",
+      "purpose": "Игровой скриншот спутника Nix-Hound."
+    },
+    {
+      "name": "Push Square — Skyrim Anniversary Edition Creation Club",
+      "url": "https://www.pushsquare.com/guides/skyrim-anniversary-edition-all-new-content-all-creation-club-dlc-listed",
+      "purpose": "Изображение записи Bone Wolf в меню Creation Club."
+    },
+    {
+      "name": "UESP — Dwarven Armored Mudcrab",
+      "url": "https://en.uesp.net/wiki/Skyrim:Dwarven_Armored_Mudcrab",
+      "purpose": "Изображение игровой модели двемерского бронированного грязевого краба."
+    }
+  ],
+  "personalUse": {
+    "title": "Личное использование",
+    "text": "SkyrimFirchik создан исключительно для личного использования владельца. Проект остаётся бесплатным и некоммерческим: платный доступ, монетизация, продажа материалов, платная версия и коммерческое лицензирование не планируются. Для проекта не предоставляется отдельная открытая лицензия, разрешающая стороннее или коммерческое использование его содержимого. Это заявление не отменяет прав Bethesda, авторов скриншотов и других правообладателей на принадлежащие им материалы."
+  },
+  "footerGroups": [
+    {
+      "title": "Изображения и игровые материалы",
+      "note": "Здесь собраны страницы, с которых взяты изображения предметов. Ссылка на точную страницу источника дополнительно есть в каждой карточке с изображением. Значки ингредиентов ведут на соответствующие страницы UESP.",
+      "sources": [
+        {
+          "name": "Bethesda — Skyrim Anniversary Edition: Bow of Shadows and Headman's Cleaver",
+          "url": "https://elderscrolls.bethesda.net/en-AU/news/3d96X7h2O32iOztdbs3Y25/skyrim-anniversary-edition-sneak-peek-variety-1",
+          "purpose": "Официальные игровые скриншоты Bow of Shadows и Headman's Cleaver; источник изображений в карточках."
+        },
+        {
+          "name": "Bethesda — Skyrim Anniversary Edition: Goldbrand and Redguard Elite Armaments",
+          "url": "https://elderscrolls.bethesda.net/en-ZA/news/skyrim-anniversary-edition-sneak-peek-variety-2",
+          "purpose": "Официальные игровые скриншоты Goldbrand и Redguard Elite Armaments; источник изображений и описание задания Interception."
+        },
+        {
+          "name": "Bethesda — Skyrim Creation Club Now Live",
+          "url": "https://elderscrolls.bethesda.net/en-NZ/news/skyrim-creation-club-now-live",
+          "purpose": "Официальный анонс и игровой скриншот Chrysamere."
+        },
+        {
+          "name": "Bethesda — Golden Saints & Dark Seducers Arrive in Skyrim",
+          "url": "https://elderscrolls.bethesda.net/en-AU/news/fxoBorhkvKlhvAjkiMBuU/golden-saints-and-dark-seducers-arrive-in-skyrim",
+          "purpose": "Официальный игровой скриншот набора Madness Armor из Saints & Seducers."
+        },
+        {
+          "name": "Gaming Exploits — All 16 Daedric Artifacts in Skyrim RANKED",
+          "url": "https://www.gamingexploits.co.uk/post/all-16-daedric-artifacts-in-skyrim-ranked",
+          "purpose": "Отдельные внутриигровые карточки большинства даэдрических артефактов, включая Dawnbreaker, Mehrunes' Razor, Ebony Mail, Spellbreaker, Volendrung, Mace of Molag Bal, Skeleton Key, кольца, Oghma Infinium, Masque, Rueful Axe, Sanguine Rose и Wabbajack."
+        },
+        {
+          "name": "Gaming Reality — Skyrim Rare Item Locations",
+          "url": "https://www.gamingreality.com/2011/11/skyrim-rare-item-locations-guide.html",
+          "purpose": "Игровой скриншот Azura's Star и сведения о местонахождении ряда редких предметов."
+        },
+        {
+          "name": "eGames News — Skyrim soul gems",
+          "url": "https://www.egames.news/entretenimiento/The-Elder-Scrolls-5-Skyrim-como-llenar-las-gemas-del-alma-20210411-0030.html",
+          "purpose": "Игровой скриншот Azura's Black Star / Чёрной звезды."
+        },
+        {
+          "name": "Arqade / Stack Exchange — Ebony Blade",
+          "url": "https://gaming.stackexchange.com/questions/36442/how-do-i-obtain-the-ebony-blade-and-how-do-i-power-it-up",
+          "purpose": "Пользовательский игровой скриншот Эбонитового клинка с карточкой предмета."
+        },
+        {
+          "name": "Orcz — Savior's Hide",
+          "url": "https://orcz.com/Skyrim:Savior%27s_Hide",
+          "purpose": "Игровая карточка брони Savior's Hide."
+        },
+        {
+          "name": "Einfo Games — Top 15 Daedric Artifacts",
+          "url": "https://einfogames.com/hub/top-15-daedric-artifacts-scattered-across-skyrim/",
+          "purpose": "Игровая карточка посоха Skull of Corruption."
+        },
+        {
+          "name": "Tom's Hardware Forums — How to Get Chillrend",
+          "url": "https://forums.tomshardware.com/faq/how-to-get-chillrend-in-skyrim.2762054/",
+          "purpose": "Игровой скриншот меча Chillrend с интерфейсом характеристик."
+        },
+        {
+          "name": "Orcz — Bloodskal Blade",
+          "url": "https://orcz.com/Skyrim_Dragonborn:Bloodskal_Blade",
+          "purpose": "Игровая карточка Bloodskal Blade из дополнения Dragonborn."
+        },
+        {
+          "name": "GameSkinny — Hevnoraak",
+          "url": "https://www.gameskinny.com/tips/skyrim-how-to-get-all-dragon-priest-masks/",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Hevnoraak, Krosis, Morokei, Otar, Rahgot, Vokun, Volsung, Konahrik."
+        },
+        {
+          "name": "ESO-UI Wiki — Nahkriin",
+          "url": "https://wiki.eso-ui.com/index.php/Skyrim:Nahkriin",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Nahkriin."
+        },
+        {
+          "name": "Steam Community — Wooden Mask inventory screenshot",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=148017801",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Wooden Mask."
+        },
+        {
+          "name": "WeMod Maps — Ahzidal mask inventory",
+          "url": "https://wand.com/maps/the-elder-scrolls-v-skyrim-special-edition/solstheim/checklist/collectibles/armor-sets",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Ahzidal, Dukaan, Deathbrand Armor."
+        },
+        {
+          "name": "ESO-UI Wiki — Miraak mask",
+          "url": "https://wiki.eso-ui.com/index.php/Skyrim:Miraak",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Miraak."
+        },
+        {
+          "name": "UESP — Zahkriisos",
+          "url": "https://en.uesp.net/wiki/Skyrim:Zahkriisos_(item)",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Zahkriisos."
+        },
+        {
+          "name": "GameRiv — Best Bows in Skyrim",
+          "url": "https://gameriv.com/best-bows-in-skyrim/",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Zephyr."
+        },
+        {
+          "name": "High Ground Gaming — Lord Harkon's Sword",
+          "url": "https://www.highgroundgaming.com/best-one-handed-weapons-in-skyrim/",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Harkon's Sword."
+        },
+        {
+          "name": "ESO-UI Wiki — Auriel's Bow",
+          "url": "https://wiki.eso-ui.com/index.php/Skyrim:Auriel%27s_Bow",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Auriel's Bow."
+        },
+        {
+          "name": "Ranker — Dawnguard Rune Axe",
+          "url": "https://www.ranker.com/list/best-weapons-in-skyrim/zack-howe",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Dawnguard Rune Axe."
+        },
+        {
+          "name": "rdd.media — Dawnguard Rune Hammer",
+          "url": "https://rdd.media/15-luchshih-kuvaldy-moloty-warhammers-v-skajrime/",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Dawnguard Rune Hammer."
+        },
+        {
+          "name": "GameRiv — Drainblood Battleaxe",
+          "url": "https://gameriv.com/best-two-handed-weapons-in-skyrim-special-edition/",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Drainblood Battleaxe."
+        },
+        {
+          "name": "WeMod Maps — Miraak's Sword inventory",
+          "url": "https://wand.com/maps/the-elder-scrolls-v-skyrim-special-edition/solstheim/checklist/collectibles/weapons",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Miraak's Sword, Soulrender, Dwarven Black Bow of Fate."
+        },
+        {
+          "name": "ESO-UI Wiki — Bloodscythe",
+          "url": "https://wiki.eso-ui.com/index.php/Skyrim:Bloodscythe",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Bloodscythe."
+        },
+        {
+          "name": "SPUF — Glass Bow of the Stag Prince",
+          "url": "https://spuf.org/2023/05/10/my-5-favorite-bows-in-gaming/",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Glass Bow of the Stag Prince."
+        },
+        {
+          "name": "FandomSpot — Horksbane",
+          "url": "https://www.fandomspot.com/skyrim-best-maces/",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Horksbane."
+        },
+        {
+          "name": "Gamer Guides — Nightingale Armor",
+          "url": "https://www.gamerguides.com/the-elder-scrolls-v-skyrim-anniversary-edition/guide/thieves-guild/thieves-guild-main-quests/trinity-restored",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Nightingale Armor."
+        },
+        {
+          "name": "Steam Community — Ancient Shrouded Armor",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2709602402",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Ancient Shrouded Armor."
+        },
+        {
+          "name": "Steam Community — Ancient Falmer Armor",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3377177425",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Ancient Falmer Cuirass, Dawnguard Heavy Armor."
+        },
+        {
+          "name": "Nerevarine.fr — Stalhrim Light Armor",
+          "url": "https://www.nerevarine.fr/skyrim_armureslegeres.php",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Stalhrim Light Armor."
+        },
+        {
+          "name": "ESO-UI Wiki — Vampire Royal Armor",
+          "url": "https://wiki.eso-ui.com/index.php/Skyrim:Vampire_Royal_Armor",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Vampire Royal Armor."
+        },
+        {
+          "name": "ESO-UI Wiki — Ahzidal's Armor of Retribution",
+          "url": "https://wiki.eso-ui.com/index.php/Skyrim:Ahzidal%27s_Armor_of_Retribution",
+          "purpose": "Игровые скриншоты и/или изображения моделей предметов для карточек: Ahzidal's Armor of Retribution."
+        },
+        {
+          "name": "Orcz — Aetherial Staff / Lost to the Ages",
+          "url": "https://orcz.com/Skyrim%3A_Lost_to_the_Ages",
+          "purpose": "Игровой экран создания Aetherial Staff с названием и характеристиками."
+        },
+        {
+          "name": "Steam Community — Build: Necrotic Thane",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3141910754",
+          "purpose": "Игровая карточка Miraak's Staff с описанием эффекта и характеристиками."
+        },
+        {
+          "name": "UESP — Champion's Cudgel",
+          "url": "https://en.m.uesp.net/wiki/Skyrim%3AChampion%27s_Cudgel",
+          "purpose": "Изображение оригинальной игровой модели Champion's Cudgel и сведения о предмете."
+        },
+        {
+          "name": "ESO-UI Wiki — Blackguard's Armor",
+          "url": "https://wiki.eso-ui.com/index.php/Skyrim:Blackguard%27s_Armor",
+          "purpose": "Оригинальная модель предмета и состав комплекта Blackguard's Armor из Dragonborn."
+        },
+        {
+          "name": "ESO-UI Wiki — Shellbug Helmet",
+          "url": "https://wiki.eso-ui.com/index.php/Skyrim:Shellbug_Helmet",
+          "purpose": "Оригинальная модель Shellbug Helmet из Dawnguard."
+        },
+        {
+          "name": "UESP — Dawnguard Rune Shield",
+          "url": "https://en.m.uesp.net/wiki/Skyrim:Dawnguard_Rune_Shield",
+          "purpose": "Изображение игровой модели уникального щита Dawnguard Rune Shield."
+        },
+        {
+          "name": "Scrolls Guided — Fahlbtharz Guide",
+          "url": "https://scrollsguided.com/skyrim/fahlbtharz-guide/",
+          "purpose": "Игровой скриншот места получения Visage of Mzund в финальной комнате Фальбтарза."
+        },
+        {
+          "name": "UESP — Skyrim: Ingredients",
+          "url": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+          "purpose": "Справочник ингредиентов; точная страница источника значка также указана в карточке каждого ингредиента."
+        },
+        {
+          "name": "Bloxodes — All 59 Skyrim Followers",
+          "url": "https://bloxodes.com/wiki/skyrim/followers",
+          "purpose": "Индивидуальные игровые кадры спутников; кадры загружаются с хостинга источника, ссылка указана в карточке каждого персонажа."
+        },
+        {
+          "name": "UESP — Skyrim: Weapons",
+          "url": "https://en.uesp.net/wiki/Skyrim:Weapons",
+          "purpose": "Оригинальные инвентарные иконки оружия и страницы предметов."
+        },
+        {
+          "name": "UESP — Skyrim: Armor",
+          "url": "https://en.uesp.net/wiki/Skyrim:Armor",
+          "purpose": "Оригинальные инвентарные иконки брони и страницы предметов."
+        },
+        {
+          "name": "Nexus Mods — Moth gro-Bagol screenshot",
+          "url": "https://www.nexusmods.com/skyrimspecialedition/images/151683",
+          "purpose": "Индивидуальный игровой кадр Мота гро-Багола; автор изображения — noobz0r."
+        },
+        {
+          "name": "ActiGamer — Pets of Skyrim",
+          "url": "https://www.actigamer.pt/noticias/pets-of-skyrim-todos-os-locais-e-como-encontrar-os-animais-de-estimacao/",
+          "purpose": "Игровые изображения Хильды, Сладкого рулета, Арахнии и Скрича; тот же материал описывает места нахождения и способы приручения питомцев."
+        },
+        {
+          "name": "UESP — Thistle (creature)",
+          "url": "https://en.uesp.net/wiki/Skyrim:Thistle_(creature)",
+          "purpose": "Игровой кадр кролика Thistle и сведения о питомце."
+        },
+        {
+          "name": "Backlog Magazine — Skyrim and a life ignoring destiny",
+          "url": "https://www.backlogmag.com/skyrim-and-a-life-ignoring-destiny/",
+          "purpose": "Игровой скриншот спутника Nix-Hound."
+        },
+        {
+          "name": "Push Square — Skyrim Anniversary Edition Creation Club",
+          "url": "https://www.pushsquare.com/guides/skyrim-anniversary-edition-all-new-content-all-creation-club-dlc-listed",
+          "purpose": "Изображение записи Bone Wolf в меню Creation Club."
+        },
+        {
+          "name": "UESP — Dwarven Armored Mudcrab",
+          "url": "https://en.uesp.net/wiki/Skyrim:Dwarven_Armored_Mudcrab",
+          "purpose": "Изображение игровой модели двемерского бронированного грязевого краба."
+        }
+      ]
+    },
+    {
+      "title": "Даэдрические артефакты: получение и расположение",
+      "note": "Справочники по даэдрическим заданиям, местам нахождения и условиям получения предметов. В карточках артефактов также указаны конкретные задания и локации.",
+      "sources": [
+        {
+          "name": "GameBanshee — Dawnbreaker",
+          "url": "https://www.gamebanshee.com/cgi-bin/search/banshee_search.pl?_cgifunction=search&_layout=skyrim_items_page&skyrim_items.itemname=dawnbreaker",
+          "purpose": "Характеристики и получение Сияния Рассвета."
+        },
+        {
+          "name": "GameBanshee — Ebony Blade",
+          "url": "https://www.gamebanshee.com/cgi-bin/search/banshee_search.pl?_cgifunction=search&_layout=skyrim_items_page&skyrim_items.itemid=0004a38f",
+          "purpose": "Характеристики и Form ID Эбонитового клинка."
+        },
+        {
+          "name": "UESP — Skyrim: Daedric Quests",
+          "url": "https://en.uesp.net/wiki/Skyrim:Daedric_Quests",
+          "purpose": "Сверка заданий и способов получения даэдрических артефактов."
+        },
+        {
+          "name": "Gaming Exploits — All 16 Daedric Artifacts in Skyrim RANKED",
+          "url": "https://www.gamingexploits.co.uk/post/all-16-daedric-artifacts-in-skyrim-ranked",
+          "purpose": "Отдельные внутриигровые карточки большинства даэдрических артефактов, включая Dawnbreaker, Mehrunes' Razor, Ebony Mail, Spellbreaker, Volendrung, Mace of Molag Bal, Skeleton Key, кольца, Oghma Infinium, Masque, Rueful Axe, Sanguine Rose и Wabbajack."
+        },
+        {
+          "name": "Gaming Reality — Skyrim Rare Item Locations",
+          "url": "https://www.gamingreality.com/2011/11/skyrim-rare-item-locations-guide.html",
+          "purpose": "Игровой скриншот Azura's Star и сведения о местонахождении ряда редких предметов."
+        },
+        {
+          "name": "eGames News — Skyrim soul gems",
+          "url": "https://www.egames.news/entretenimiento/The-Elder-Scrolls-5-Skyrim-como-llenar-las-gemas-del-alma-20210411-0030.html",
+          "purpose": "Игровой скриншот Azura's Black Star / Чёрной звезды."
+        },
+        {
+          "name": "Orcz — Aetherial Staff / Lost to the Ages",
+          "url": "https://orcz.com/Skyrim%3A_Lost_to_the_Ages",
+          "purpose": "Игровой экран создания Aetherial Staff с названием и характеристиками."
+        }
+      ]
+    },
+    {
+      "title": "Спутники: места и условия найма",
+      "note": "Списки последователей, наёмников и спутников из DLC с их локациями и требованиями для присоединения.",
+      "sources": [
+        {
+          "name": "UESP — Skyrim: Followers",
+          "url": "https://en.uesp.net/wiki/Skyrim:Followers",
+          "purpose": "Сверка спутников, их локаций, условий найма и сюжетных ограничений."
+        },
+        {
+          "name": "ESO-UI — Skyrim Followers",
+          "url": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+          "purpose": "Сверка постоянных спутников, наёмников, сюжетных спутников и их домов/мест встречи."
+        },
+        {
+          "name": "Prima Games — Skyrim Followers Guide",
+          "url": "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/Training/training-part-3-adventuring-across-skyrim/followers",
+          "purpose": "Условия найма и сюжетные ограничения спутников базовой игры и Dawnguard."
+        },
+        {
+          "name": "GameFront — Dragonborn New Followers",
+          "url": "https://www.gamefront.com/news/skyrim-dragonborn-new-followers",
+          "purpose": "Спутники Dragonborn: Фрея, Тельдрин Серо и Талвас Фатрион."
+        },
+        {
+          "name": "GameFront — Skyrim Followers Guide",
+          "url": "https://www.gamefront.com/news/skyrim-followers-guide",
+          "purpose": "Места обитания и требования к найму спутников."
+        },
+        {
+          "name": "Gamepressure — Skyrim: Followers",
+          "url": "https://www.gamepressure.com/theelderscrollsvskyrim/followers/zf3705",
+          "purpose": "Сводный список спутников, их локаций и условий вербовки."
+        }
+      ]
+    },
+    {
+      "title": "Остальные справочные источники",
+      "note": "Материалы для сверки Form ID, характеристик оружия и брони, заклинаний, алхимии и Creation Club.",
+      "sources": [
+        {
+          "name": "UESP — Skyrim",
+          "url": "https://en.uesp.net/wiki/Skyrim:Skyrim",
+          "purpose": "Общий справочник по игре, механикам и предметам."
+        },
+        {
+          "name": "ESO-UI — Iron Sword",
+          "url": "https://wiki.eso-ui.com/index.php/Skyrim:Iron_Sword",
+          "purpose": "Характеристики и Form ID железного меча."
+        },
+        {
+          "name": "ESO-UI — Daedric Sword",
+          "url": "https://wiki.eso-ui.com/index.php/Skyrim:Daedric_Sword",
+          "purpose": "Характеристики и Form ID даэдрического меча."
+        },
+        {
+          "name": "ESO-UI — Zephyr",
+          "url": "https://wiki.eso-ui.com/index.php/Skyrim:Zephyr",
+          "purpose": "Характеристики и переменный Form ID Зефира из Dawnguard."
+        },
+        {
+          "name": "Nukes & Dragons — Alchemy ingredients",
+          "url": "https://nukesdragons.com/skyrim/db/ingredients",
+          "purpose": "Сверка эффектов алхимических ингредиентов."
+        },
+        {
+          "name": "Официальный сайт Skyrim",
+          "url": "https://elderscrolls.bethesda.net/en/skyrim",
+          "purpose": "Официальная информация об игре."
+        },
+        {
+          "name": "Gamepur — Skyrim weapon and armor item codes",
+          "url": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+          "purpose": "Сверка названий и Form ID оружия и брони; переменные DLC-ID сохраняются с префиксом XX."
+        },
+        {
+          "name": "cbednarski/skyrim-alchemy — UESP ingredient dataset",
+          "url": "https://github.com/cbednarski/skyrim-alchemy/blob/master/data/uesp-ingredients-list.txt",
+          "purpose": "91 базовый алхимический ингредиент, Form ID, эффекты, вес и цена. Данные производны от UESP и распространяются по CC BY-SA 2.5; перевод и форматирование — SkyrimFirchik."
+        },
+        {
+          "name": "Skyrim Commands — Spell & Shout IDs",
+          "url": "https://skyrimcommands.com/spells",
+          "purpose": "Сверка Form ID заклинаний, слов драконьих криков и переменных DLC-кодов."
+        },
+        {
+          "name": "UESP — Skyrim: Spells",
+          "url": "https://en.uesp.net/wiki/Skyrim:Spells",
+          "purpose": "Справочник школ магии и игровых заклинаний."
+        },
+        {
+          "name": "ESO-UI — Skyrim unique weapons",
+          "url": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
+          "purpose": "Сверка уникального оружия базовой игры и ряда Creation Club предметов, включая Bow of Shadows, Umbra, Chrysamere, Shadowrend и Goldbrand."
+        },
+        {
+          "name": "ESO-UI — Skyrim ID structure",
+          "url": "https://wiki.eso-ui.com/index.php/Skyrim:ID_Structure",
+          "purpose": "Объяснение префиксов XX и FE для DLC и ESL Creation Club, а также способ найти ID через help \"название предмета\"."
+        },
+        {
+          "name": "ESO-UI — Madness Armor",
+          "url": "https://wiki.eso-ui.com/index.php/Skyrim:Madness_Armor",
+          "purpose": "Form ID и характеристики кирасы Madness Armor из Saints & Seducers."
+        },
+        {
+          "name": "GOG — Skyrim Anniversary Edition Creation Club content",
+          "url": "https://support.gog.com/hc/en-us/articles/6852264113309-The-Elder-Scrolls-V-Skyrim-Anniversary-Edition-Creation-Club-content",
+          "purpose": "Контрольный список из 74 Creation Club creations, включённых в Anniversary Edition."
+        },
+        {
+          "name": "Bethesda — Skyrim Creation Club",
+          "url": "https://bethesda.net/en-US/news/skyrim-creation-club-now-live",
+          "purpose": "Описания и общая информация о Creation Club предметах, заданиях и наборах."
+        },
+        {
+          "name": "ESO-UI — Ebony Spell Knight Armor",
+          "url": "https://wiki.eso-ui.com/index.php/Skyrim:Ebony_Spell_Knight_Armor",
+          "purpose": "Form ID и сведения о частях комплекта Ebony Spell Knight."
+        },
+        {
+          "name": "ESO-UI — Silver Armor",
+          "url": "https://wiki.eso-ui.com/index.php/Skyrim:Silver_Armor",
+          "purpose": "Form ID серебряной брони из Alternative Armors — Silver."
+        },
+        {
+          "name": "ESO-UI — Ebony Plate Armor",
+          "url": "https://wiki.eso-ui.com/index.php/Skyrim:Ebony_Plate_Armor",
+          "purpose": "Form ID комплекта Alternative Armors — Ebony Plate."
+        },
+        {
+          "name": "ESO-UI — Steel Spell Knight Armor",
+          "url": "https://wiki.eso-ui.com/index.php/Skyrim:Steel_Spell_Knight_Armor",
+          "purpose": "Form ID кирасы Steel Spell Knight."
+        },
+        {
+          "name": "ESO-UI — Skyrim ranged weapons, arrows and crossbows",
+          "url": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Ranged_Weapons",
+          "purpose": "Form ID и характеристики луков, арбалетов, стрел и болтов."
+        },
+        {
+          "name": "Nexus Mods Forum — Dawnguard item codes",
+          "url": "https://forums.nexusmods.com/topic/748231-anyone-found-dawnguard-item-codes-for-the-console-yet/",
+          "purpose": "Сверка Form ID Dawnguard bolts, arrows и crossbow ammo; коды хранятся как load-order dependent."
+        },
+        {
+          "name": "Skyrim Item Codes — weapon reference",
+          "url": "https://skyrimitemcodes.wordpress.com/weapons-skyrim/",
+          "purpose": "Сверка категорий оружия, уровневых вариантов, характеристик и Form ID для базовой игры и DLC."
+        },
+        {
+          "name": "GameFront — Dragonborn item codes",
+          "url": "https://www.gamefront.com/news/skyrim-dragonborn-pc-console-item-codes",
+          "purpose": "Сверка уникального оружия, Nordic/Stalhrim наборов и других предметов Dragonborn."
+        },
+        {
+          "name": "ESO-UI — Skyrim Chest Armor",
+          "url": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Chest_Armor",
+          "purpose": "Показатели защиты, вес, стоимость и категории лёгких/тяжёлых кирас, включая DLC и Creation Club."
+        },
+        {
+          "name": "ESO-UI — Skyrim Boots",
+          "url": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Boots",
+          "purpose": "Показатели защиты, вес и стоимость сапог базовой игры, DLC и Creation Club."
+        },
+        {
+          "name": "ESO-UI — Skyrim Gauntlets",
+          "url": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Gauntlets",
+          "purpose": "Показатели защиты, вес и стоимость перчаток и наручей."
+        },
+        {
+          "name": "ESO-UI — Skyrim Helmets and Dragon Priest Masks",
+          "url": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Helmets",
+          "purpose": "Показатели защиты, вес и стоимость шлемов, уникальных головных уборов и масок драконьих жрецов."
+        },
+        {
+          "name": "ESO-UI — Skyrim Shields",
+          "url": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Shields",
+          "purpose": "Показатели защиты, вес и стоимость щитов базовой игры, DLC и Creation Club."
+        },
+        {
+          "name": "ESO-UI — Skyrim Armor",
+          "url": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Armor",
+          "purpose": "Общий каталог слотов брони, типов, комплектов и характеристик."
+        },
+        {
+          "name": "UESP — Skyrim: Alchemy",
+          "url": "https://en.uesp.net/wiki/Skyrim:Alchemy",
+          "purpose": "Individual inventory icons for the 91 Skyrim alchemy ingredients; images remain hosted by UESP."
+        },
+        {
+          "name": "skyrim-alchemy-toolbox — ingredient image index",
+          "url": "https://github.com/zsiciarz/skyrim-alchemy-toolbox/blob/master/data/ingredients.json",
+          "purpose": "Name-to-image URL cross-reference for all 91 ingredients; thumbnail files remain hosted by UESP."
+        }
+      ]
     }
   ]
 }
