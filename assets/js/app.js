@@ -467,10 +467,23 @@
     db = database;
     itemArt = artwork.items || {};
     const sourceList = document.getElementById('sources-list');
-    sourceList.innerHTML = (sources.sources || []).map((source) =>
+    const personalUse = document.getElementById('personal-use-text');
+    if (personalUse && sources.personalUse && sources.personalUse.text) {
+      personalUse.textContent = sources.personalUse.text;
+    }
+    const sourceLink = (source) =>
       '<li><a href="' + esc(source.url) + '" target="_blank" rel="noopener noreferrer">' +
-      esc(source.name) + '</a> — ' + esc(source.purpose) + '</li>'
-    ).join('');
+      esc(source.name) + '</a>' +
+      (source.purpose ? ' — ' + esc(source.purpose) : '') + '</li>';
+    if (Array.isArray(sources.footerGroups) && sources.footerGroups.length) {
+      sourceList.innerHTML = sources.footerGroups.map((group) =>
+        '<section class="source-group"><h3>' + esc(group.title) + '</h3>' +
+        (group.note ? '<p>' + esc(group.note) + '</p>' : '') +
+        '<ul>' + (group.sources || []).map(sourceLink).join('') + '</ul></section>'
+      ).join('');
+    } else {
+      sourceList.innerHTML = '<ul>' + (sources.sources || []).map(sourceLink).join('') + '</ul>';
+    }
     const counters = [
       ['weapons-count', 'weapons'], ['armor-count', 'armor'], ['ammo-count', 'ammo'],
       ['spells-count', 'spells'], ['alchemy-count', 'alchemy'],
