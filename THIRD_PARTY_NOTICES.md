@@ -44,3 +44,10 @@ Third-party image sources used in the expanded gallery include Gaming Exploits, 
 All Skyrim gameplay images, screenshots and related game materials remain the property of Bethesda Softworks / ZeniMax Media and/or the respective screenshot creators and publishers. A public page, an accessible image URL, or an attribution line does **not** create an open licence or grant blanket permission to reproduce the material. The site owner should obtain any permissions required for the site's actual distribution and remove a mapping if a rights holder or image creator requests it. These external image embeds are provided as an attributed reference aid and are not represented as original SkyrimFirchik artwork.
 
 No images are claimed as created by SkyrimFirchik. The original category glyphs in `assets/icons/skyrim.svg` are separately authored project artwork; gameplay screenshots are always identified with a distinct screenshot caption and source link.
+
+
+## Personal-use statement
+
+SkyrimFirchik is created exclusively for the repository owner's personal use. The owner does not plan to monetize the site, charge for access, sell project materials, publish a paid edition, or offer commercial licences. No separate open licence is granted for third-party reuse or commercial reuse of the repository contents. The public availability of this repository does not transfer ownership or permissions for Bethesda game assets, screenshots, text, or other third-party materials.
+
+The website footer groups links to image sources, Daedric Artifact acquisition/location references, follower recruitment/location references, and general reference material. Each illustrated item also links to its specific image source where available.
