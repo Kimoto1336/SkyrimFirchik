@@ -420,6 +420,31 @@
       "name": "Nexus Mods — Moth gro-Bagol screenshot",
       "url": "https://www.nexusmods.com/skyrimspecialedition/images/151683",
       "purpose": "Индивидуальный игровой кадр Мота гро-Багола; автор изображения — noobz0r."
+    },
+    {
+      "name": "ActiGamer — Pets of Skyrim",
+      "url": "https://www.actigamer.pt/noticias/pets-of-skyrim-todos-os-locais-e-como-encontrar-os-animais-de-estimacao/",
+      "purpose": "Игровые изображения Хильды, Сладкого рулета, Арахнии и Скрича; тот же материал описывает места нахождения и способы приручения питомцев."
+    },
+    {
+      "name": "UESP — Thistle (creature)",
+      "url": "https://en.uesp.net/wiki/Skyrim:Thistle_(creature)",
+      "purpose": "Игровой кадр кролика Thistle и сведения о питомце."
+    },
+    {
+      "name": "Backlog Magazine — Skyrim and a life ignoring destiny",
+      "url": "https://www.backlogmag.com/skyrim-and-a-life-ignoring-destiny/",
+      "purpose": "Игровой скриншот спутника Nix-Hound."
+    },
+    {
+      "name": "Push Square — Skyrim Anniversary Edition Creation Club",
+      "url": "https://www.pushsquare.com/guides/skyrim-anniversary-edition-all-new-content-all-creation-club-dlc-listed",
+      "purpose": "Изображение записи Bone Wolf в меню Creation Club."
+    },
+    {
+      "name": "UESP — Dwarven Armored Mudcrab",
+      "url": "https://en.uesp.net/wiki/Skyrim:Dwarven_Armored_Mudcrab",
+      "purpose": "Изображение игровой модели двемерского бронированного грязевого краба."
     }
   ],
   "personalUse": {
@@ -660,6 +685,31 @@
           "name": "Nexus Mods — Moth gro-Bagol screenshot",
           "url": "https://www.nexusmods.com/skyrimspecialedition/images/151683",
           "purpose": "Индивидуальный игровой кадр Мота гро-Багола; автор изображения — noobz0r."
+        },
+        {
+          "name": "ActiGamer — Pets of Skyrim",
+          "url": "https://www.actigamer.pt/noticias/pets-of-skyrim-todos-os-locais-e-como-encontrar-os-animais-de-estimacao/",
+          "purpose": "Игровые изображения Хильды, Сладкого рулета, Арахнии и Скрича; тот же материал описывает места нахождения и способы приручения питомцев."
+        },
+        {
+          "name": "UESP — Thistle (creature)",
+          "url": "https://en.uesp.net/wiki/Skyrim:Thistle_(creature)",
+          "purpose": "Игровой кадр кролика Thistle и сведения о питомце."
+        },
+        {
+          "name": "Backlog Magazine — Skyrim and a life ignoring destiny",
+          "url": "https://www.backlogmag.com/skyrim-and-a-life-ignoring-destiny/",
+          "purpose": "Игровой скриншот спутника Nix-Hound."
+        },
+        {
+          "name": "Push Square — Skyrim Anniversary Edition Creation Club",
+          "url": "https://www.pushsquare.com/guides/skyrim-anniversary-edition-all-new-content-all-creation-club-dlc-listed",
+          "purpose": "Изображение записи Bone Wolf в меню Creation Club."
+        },
+        {
+          "name": "UESP — Dwarven Armored Mudcrab",
+          "url": "https://en.uesp.net/wiki/Skyrim:Dwarven_Armored_Mudcrab",
+          "purpose": "Изображение игровой модели двемерского бронированного грязевого краба."
         }
       ]
     },
