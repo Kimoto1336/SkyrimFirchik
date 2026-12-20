@@ -1,1 +1,60 @@
-{"policy":"Ссылки используются для сверки фактов. Права на тексты и изображения остаются у правообладателей.","sources":[{"name":"UESP — Skyrim","url":"https://en.uesp.net/wiki/Skyrim:Skyrim","purpose":"Общий справочник по игре, механикам и предметам."},{"name":"ESO-UI — Iron Sword","url":"https://wiki.eso-ui.com/index.php/Skyrim:Iron_Sword","purpose":"Характеристики и Form ID железного меча."},{"name":"ESO-UI — Daedric Sword","url":"https://wiki.eso-ui.com/index.php/Skyrim:Daedric_Sword","purpose":"Характеристики и Form ID даэдрического меча."},{"name":"GameBanshee — Dawnbreaker","url":"https://www.gamebanshee.com/cgi-bin/search/banshee_search.pl?_cgifunction=search&_layout=skyrim_items_page&skyrim_items.itemname=dawnbreaker","purpose":"Характеристики и получение Сияния Рассвета."},{"name":"GameBanshee — Ebony Blade","url":"https://www.gamebanshee.com/cgi-bin/search/banshee_search.pl?_cgifunction=search&_layout=skyrim_items_page&skyrim_items.itemid=0004a38f","purpose":"Характеристики и Form ID Эбонитового клинка."},{"name":"ESO-UI — Zephyr","url":"https://wiki.eso-ui.com/index.php/Skyrim:Zephyr","purpose":"Характеристики и переменный Form ID Зефира из Dawnguard."},{"name":"Nukes & Dragons — Alchemy ingredients","url":"https://nukesdragons.com/skyrim/db/ingredients","purpose":"Сверка эффектов алхимических ингредиентов."},{"name":"Официальный сайт Skyrim","url":"https://elderscrolls.bethesda.net/en/skyrim","purpose":"Официальная информация об игре."}]}
+{
+  "policy": "Ссылки используются для сверки фактов. Права на тексты и изображения остаются у правообладателей.",
+  "sources": [
+    {
+      "name": "UESP — Skyrim",
+      "url": "https://en.uesp.net/wiki/Skyrim:Skyrim",
+      "purpose": "Общий справочник по игре, механикам и предметам."
+    },
+    {
+      "name": "ESO-UI — Iron Sword",
+      "url": "https://wiki.eso-ui.com/index.php/Skyrim:Iron_Sword",
+      "purpose": "Характеристики и Form ID железного меча."
+    },
+    {
+      "name": "ESO-UI — Daedric Sword",
+      "url": "https://wiki.eso-ui.com/index.php/Skyrim:Daedric_Sword",
+      "purpose": "Характеристики и Form ID даэдрического меча."
+    },
+    {
+      "name": "GameBanshee — Dawnbreaker",
+      "url": "https://www.gamebanshee.com/cgi-bin/search/banshee_search.pl?_cgifunction=search&_layout=skyrim_items_page&skyrim_items.itemname=dawnbreaker",
+      "purpose": "Характеристики и получение Сияния Рассвета."
+    },
+    {
+      "name": "GameBanshee — Ebony Blade",
+      "url": "https://www.gamebanshee.com/cgi-bin/search/banshee_search.pl?_cgifunction=search&_layout=skyrim_items_page&skyrim_items.itemid=0004a38f",
+      "purpose": "Характеристики и Form ID Эбонитового клинка."
+    },
+    {
+      "name": "ESO-UI — Zephyr",
+      "url": "https://wiki.eso-ui.com/index.php/Skyrim:Zephyr",
+      "purpose": "Характеристики и переменный Form ID Зефира из Dawnguard."
+    },
+    {
+      "name": "Nukes & Dragons — Alchemy ingredients",
+      "url": "https://nukesdragons.com/skyrim/db/ingredients",
+      "purpose": "Сверка эффектов алхимических ингредиентов."
+    },
+    {
+      "name": "Официальный сайт Skyrim",
+      "url": "https://elderscrolls.bethesda.net/en/skyrim",
+      "purpose": "Официальная информация об игре."
+    },
+    {
+      "name": "Gamepur — Skyrim weapon and armor item codes",
+      "url": "https://www.gamepur.com/guides/item-codes-for-weapons-and-armor-in-skyrim",
+      "purpose": "Сверка названий и Form ID оружия и брони; переменные DLC-ID сохраняются с префиксом XX."
+    },
+    {
+      "name": "cbednarski/skyrim-alchemy — UESP ingredient dataset",
+      "url": "https://github.com/cbednarski/skyrim-alchemy/blob/master/data/uesp-ingredients-list.txt",
+      "purpose": "91 базовый алхимический ингредиент, Form ID, эффекты, вес и цена. Данные производны от UESP и распространяются по CC BY-SA 2.5; перевод и форматирование — SkyrimFirchik."
+    },
+    {
+      "name": "UESP — Skyrim: Ingredients",
+      "url": "https://en.uesp.net/wiki/Skyrim:Ingredients",
+      "purpose": "Первичный справочник по ингредиентам и алхимическим эффектам."
+    }
+  ]
+}
