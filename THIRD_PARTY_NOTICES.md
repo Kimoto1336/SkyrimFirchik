@@ -63,3 +63,8 @@ Individual follower portraits are linked from Bloxodes' [Skyrim followers galler
 ## Pet companion screenshots
 
 Individual pet images are linked from UESP, ActiGamer, Backlog Magazine and Push Square. The eight pet entries use screenshots, creature images or Creation Club imagery matching the named pet. They remain hosted by those publishers; no image files are copied into the repository. Source links are displayed on the corresponding cards.
+
+
+## Updated equipment image references
+
+The equipment catalog now links to individually matched WebP renders in the [ESO-UI Skyrim Wiki](https://wiki.eso-ui.com/index.php/Category:Skyrim), as well as existing UESP image references and attributed gameplay screenshots. Some enchanted or leveled variants share the same base model and are identified as such. All imagery stays on the respective source hosts. No third-party game assets are downloaded, re-encoded, or distributed in the build. The audit workflow requests image headers/signatures without saving image files, and does not automatically replace or remove a source based on a temporary failure.

@@ -15,6 +15,28 @@
   };
   let db = null;
   let itemArt = {};
+  const version = document.querySelector('meta[name="site-version"]')?.content || '';
+  const artRequests = new Map();
+  const catalogIndexes = new Map();
+  const imageFailures = new Set();
+  const imageSuccesses = new Map();
+  let fullArtRequest;
+  let renderToken = 0;
+  const dataUrl = (file) => './data/' + file + (version ? '?v=' + encodeURIComponent(version) : '');
+  const loadJson = async (file) => {
+    const response = await fetch(dataUrl(file));
+    if (!response.ok) throw new Error('Не удалось загрузить ' + file);
+    return response.json();
+  };
+  function loadArt(section) {
+    if (!artRequests.has(section)) {
+      const request = (version ? loadJson('art/' + section + '.json') :
+        (fullArtRequest ||= loadJson('item-art.json'))).then((data) => data.items || {})
+        .catch((error) => { console.warn(error); artRequests.delete(section); return {}; });
+      artRequests.set(section, request);
+    }
+    return artRequests.get(section);
+  }
   let page = 'home';
   let itemId = null;
   let limit = 24;
@@ -42,16 +64,15 @@
     '</p></div><div class="count">' + esc(count) + '</div></header>';
 
   function navigate(nextPage, nextItem = null) {
-    page = nextPage;
-    itemId = nextItem;
-    limit = 24;
     const nextHash = nextItem ? nextPage + '/' + nextItem : nextPage;
     if (location.hash.slice(1) !== nextHash) location.hash = nextHash;
-    render();
+    else { readRoute(); render(); }
   }
 
   function readRoute() {
-    const parts = decodeURIComponent(location.hash.replace(/^#/, '')).split('/');
+    let hash;
+    try { hash = decodeURIComponent(location.hash.replace(/^#/, '')); } catch { hash = ''; }
+    const parts = hash.split('/');
     const requestedPage = parts[0] || 'home';
     const validPages = ['home', 'commands', 'map', ...Object.keys(PAGE_INFO)];
     page = validPages.includes(requestedPage) ? requestedPage : 'home';
@@ -137,6 +158,13 @@
 
     if (section === 'ammo') return /болт|bolt/.test(type + ' ' + text) ? 'bolt' : 'arrow';
     if (section === 'weapons') {
+      const types = [
+        [/кинжал/, 'dagger'], [/двуручн.*меч/, 'greatsword'], [/одноручн.*меч/, 'sword'],
+        [/боев.*топор/, 'axe'], [/секир/, 'battleaxe'], [/булав/, 'mace'], [/боев.*молот/, 'warhammer'],
+        [/арбалет/, 'crossbow'], [/лук/, 'bow'], [/посох/, 'staff'], [/инструмент/, 'axe']
+      ];
+      const match = types.find(([pattern]) => pattern.test(type));
+      if (match) return match[1];
       if (/кинжал|dagger/.test(type + ' ' + text)) return 'dagger';
       if (/двуручн.*меч|greatsword|great sword/.test(type + ' ' + text)) return 'greatsword';
       if (/одноручн.*меч|sword/.test(type + ' ' + text)) return 'sword';
@@ -151,7 +179,7 @@
       return 'sword';
     }
     if (section === 'armor') {
-      if (/щит|shield/.test(name + ' ' + original)) return 'shield';
+      if (/щит|shield/.test(type + ' ' + name + ' ' + original)) return 'shield';
       if (/сапог|ботин|boots|shoes/.test(name + ' ' + original)) return 'boots';
       if (/перчат|наруч|glove|gauntlet|bracer/.test(name + ' ' + original)) return 'gloves';
       if (/маск|mask/.test(name + ' ' + original)) return 'mask';
@@ -234,54 +262,125 @@
   }
 
 
+  const safeUrl = (value) => {
+    if (typeof value !== 'string' || !value.trim()) return '';
+    try { const url = new URL(value, location.href); return url.protocol === 'https:' || url.origin === location.origin ? url.href : ''; }
+    catch { return ''; }
+  };
+
+  function artCandidates(artwork, detail = false) {
+    if (!artwork) return [];
+    const original = detail && artwork.detailImageUrl ? [{ ...artwork, imageUrl: artwork.detailImageUrl }] : [];
+    const candidates = [...original, artwork, ...(artwork.alternatives || []),
+      ...(artwork.fallbackImageUrls || []).map((imageUrl) => ({ ...artwork, imageUrl }))];
+    const seen = new Set();
+    return candidates.flatMap((candidate) => {
+      const imageUrl = safeUrl(candidate.imageUrl);
+      if (!imageUrl || seen.has(imageUrl)) return [];
+      seen.add(imageUrl);
+      return [{ ...candidate, imageUrl, sourceUrl: safeUrl(candidate.sourceUrl) }];
+    });
+  }
+
   function itemVisualMarkup(section, item, mode) {
     const artwork = itemArt[item.id];
     const iconKey = iconFor(section, item);
-    const label = item.type || item.school || item.category || 'Тип предмета';
     const material = materialFor(section, item);
+    const label = item.type || item.school || item.category || 'Тип предмета';
     const glyphClass = mode === 'detail' ? 'game-glyph detail-glyph' : 'game-glyph item-glyph';
-    const fallback = '<div class="photo-fallback" data-icon="' + iconKey +
-      '" data-material="' + material + '" hidden>' +
-      iconMarkup(iconKey, label, glyphClass) + '</div>';
-
-    if (artwork && artwork.imageUrl) {
-      const isIcon = artwork.imageType === 'icon';
-      const isPortrait = artwork.imageType === 'portrait';
-      const frameClass = isIcon
-        ? (mode === 'detail' ? 'detail-art-icon' : 'item-art-icon')
-        : isPortrait
-          ? (mode === 'detail' ? 'detail-portrait' : 'item-portrait')
-          : (mode === 'detail' ? 'detail-photo' : 'item-photo');
-      const sourceUrl = esc(artwork.sourceUrl || '');
-      const sourceName = esc(artwork.sourceName || 'Источник');
-      const credit = esc(artwork.credit || 'Правообладатель не указан');
-      const visualLabel = isIcon ? 'ЗНАЧОК ИЗ ИГРЫ' :
-        isPortrait ? 'ПОРТРЕТ СПУТНИКА' :
-        artwork.imageType === 'model' ? 'МОДЕЛЬ ИЗ ИГРЫ' :
-        artwork.imageType === 'set' ? 'ОБРАЗ КОМПЛЕКТА' : 'ИГРОВОЙ СКРИНШОТ';
-      const sourceLink = sourceUrl
-        ? '<a data-art-source href="' + sourceUrl + '" target="_blank" rel="noopener noreferrer" title="' +
-          esc(artwork.sourceTitle || 'Открыть первоисточник') + '">' + sourceName + ' ↗</a>'
-        : '';
-      const fallbackUrls = Array.isArray(artwork.fallbackImageUrls)
-        ? artwork.fallbackImageUrls.filter((url) => typeof url === 'string' && url && url !== artwork.imageUrl)
-        : [];
-      return '<figure class="' + frameClass + '" data-icon="' + iconKey + '" data-material="' + material + '">' +
-        '<img src="' + esc(artwork.imageUrl) + '" alt="' + esc(artwork.alt || item.name) +
-        '" data-fallback-urls="' + esc(fallbackUrls.join('|')) +
-        '" loading="lazy" decoding="async" referrerpolicy="strict-origin-when-cross-origin" ' +
-        'onerror="var urls=(this.dataset.fallbackUrls||&quot;&quot;).split(&quot;|&quot;).filter(Boolean);if(urls.length){this.dataset.fallbackUrls=urls.slice(1).join(&quot;|&quot;);this.src=urls[0];}else{this.parentNode.classList.add(&quot;is-missing&quot;);this.nextElementSibling.hidden=false;}">' +
-        fallback +
-        '<figcaption><span>' + visualLabel + ' · ' + credit + '</span>' + sourceLink +
-        '</figcaption></figure>';
+    const glyph = iconMarkup(iconKey, 'Схематичный значок: ' + label, glyphClass);
+    const candidates = artCandidates(artwork, mode === 'detail');
+    if (!candidates.length) {
+      const iconClass = mode === 'detail' ? 'detail-icon' : 'item-icon';
+      return '<div class="' + iconClass + '" data-icon="' + iconKey + '" data-material="' + material + '">' +
+        glyph + '</div>' + (artwork?.sourceUrl && safeUrl(artwork.sourceUrl) ?
+        '<p class="art-unavailable"><a data-art-source href="' + esc(safeUrl(artwork.sourceUrl)) +
+        '" target="_blank" rel="noopener noreferrer">Изображение в источнике ↗</a></p>' : '');
     }
-
-    const iconClass = mode === 'detail' ? 'detail-icon' : 'item-icon';
-    return '<div class="' + iconClass + '" data-icon="' + iconKey + '" data-material="' + material + '">' +
-      iconMarkup(iconKey, label, glyphClass) + '</div>';
+    const kind = section === 'weapons' || section === 'armor' ? 'equipment' :
+      artwork.imageType === 'icon' ? 'art-icon' : artwork.imageType === 'portrait' ? 'portrait' : 'photo';
+    return '<figure class="artwork ' + (mode === 'detail' ? 'detail-' : 'item-') + kind +
+      '" data-art-mode="' + mode + '" data-art-id="' + esc(item.id) + '" data-icon="' + iconKey + '" data-material="' + material + '">' +
+      '<div class="art-media"><div class="art-placeholder" aria-hidden="true">' + glyph + '</div>' +
+      '<img alt="' + esc(item.name) + '" decoding="async" loading="' + (mode === 'detail' ? 'eager' : 'lazy') +
+      '" referrerpolicy="no-referrer" hidden></div>' +
+      '<figcaption><span class="art-credit">Загрузка изображения…</span>' +
+      '<a data-art-source href="' + esc(candidates[0].sourceUrl || candidates[0].imageUrl) +
+      '" target="_blank" rel="noopener noreferrer">Источник ↗</a></figcaption></figure>';
   }
+
+  function activateArt(root) {
+    root.querySelectorAll('figure[data-art-id]:not([data-art-ready])').forEach((figure) => {
+      figure.dataset.artReady = 'true';
+      const id = figure.dataset.artId;
+      const artwork = itemArt[id];
+      const detail = figure.dataset.artMode === 'detail';
+      const candidates = artCandidates(artwork, detail);
+      const cacheId = id + ':' + figure.dataset.artMode;
+      const preferred = imageSuccesses.get(cacheId);
+      if (preferred) candidates.sort((a, b) => Number(b.imageUrl === preferred) - Number(a.imageUrl === preferred));
+      const img = figure.querySelector('img');
+      const credit = figure.querySelector('.art-credit');
+      const source = figure.querySelector('[data-art-source]');
+      let index = 0;
+      function next() {
+        if (!figure.isConnected) return;
+        let candidate;
+        while (index < candidates.length && !candidate) {
+          const entry = candidates[index++];
+          if (!imageFailures.has(entry.imageUrl)) candidate = entry;
+        }
+        if (!candidate) {
+          img.hidden = true;
+          figure.classList.add('is-missing');
+          credit.textContent = 'Схематичный значок · фото недоступно';
+          source.textContent = 'Открыть источник ↗';
+          return;
+        }
+        img.onload = () => {
+          imageSuccesses.set(cacheId, candidate.imageUrl);
+          img.hidden = false;
+          figure.classList.add('is-loaded');
+          const kind = candidate.imageType === 'icon' ? 'Игровая иконка' :
+            candidate.imageType === 'portrait' ? 'Портрет' : candidate.imageType === 'set' ? 'Комплект' :
+            candidate.imageType === 'model' ? 'Игровая модель' : 'Игровой кадр';
+          credit.textContent = kind + ' · ' + (candidate.credit || candidate.sourceName || 'Источник') +
+            (candidate.variant ? ' · внешний вид базовой модели' : '');
+          source.href = candidate.sourceUrl || candidate.imageUrl;
+          source.title = candidate.sourceTitle || candidate.sourceName || 'Открыть источник';
+        };
+        img.onerror = () => { imageFailures.add(candidate.imageUrl); next(); };
+        img.loading = 'eager';
+        img.src = candidate.imageUrl;
+      }
+      // Only request art close to the viewport, including the fallback requests.
+      if (observer && img.loading === 'lazy') {
+        pendingArt.set(figure, next);
+        observer.observe(figure);
+      } else next();
+    });
+  }
+  const pendingArt = new WeakMap();
+  const observer = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      observer.unobserve(entry.target);
+      pendingArt.get(entry.target)?.();
+      pendingArt.delete(entry.target);
+    });
+  }, { rootMargin: '350px' }) : null;
+
+  function clearObservedArt(root = app) {
+    root.querySelectorAll('figure[data-art-id]').forEach((figure) => observer?.unobserve(figure));
+  }
+
   function renderCatalog(key) {
-    const all = records(key);
+    if (!catalogIndexes.has(key)) {
+      const sorted = [...records(key)].sort((a, b) => a.name.localeCompare(b.name, 'ru'));
+      catalogIndexes.set(key, sorted.map((item) => ({ item, search: searchText(item) })));
+    }
+    const indexed = catalogIndexes.get(key);
+    const all = indexed.map((entry) => entry.item);
     const config = PAGE_INFO[key];
     const categoryOptions = Array.from(new Set(all.map((item) =>
       item.type || item.school || item.category
@@ -303,19 +402,24 @@
     const cards = document.getElementById('cards');
     const more = document.getElementById('more');
 
-    function draw() {
+    let rendered = 0;
+    let lastQuery = '', lastCategory = 'all';
+    let drawTimer;
+    function draw(append = false) {
       const query = search.value.trim().toLowerCase();
       const selectedCategory = category.value;
-      const filtered = all.filter((item) =>
-        (!query || searchText(item).includes(query)) &&
+      lastQuery = query; lastCategory = selectedCategory;
+      const filtered = indexed.filter(({item, search}) =>
+        (!query || search.includes(query)) &&
         (selectedCategory === 'all' ||
           (item.type || item.school || item.category) === selectedCategory)
-      ).sort((a, b) => a.name.localeCompare(b.name, 'ru'));
+      ).map(({item}) => item);
       const visible = filtered.slice(0, limit);
+      if (!append) { clearObservedArt(cards); rendered = 0; cards.replaceChildren(); }
       document.getElementById('result-count').textContent =
         'Найдено: ' + filtered.length + ' · Показано: ' + visible.length;
 
-      cards.innerHTML = visible.length ? visible.map((item) => {
+      const markup = visible.length ? visible.slice(rendered).map((item) => {
         const idLabel = item.formId || item.formIdNote || item.formIds?.join(' · ') || 'Открыть';
         const label = key === 'companions'
         ? (item.role || item.followerType || 'Спутник')
@@ -332,13 +436,20 @@
           esc(idLabel) + '</span></div></article>';
       }).join('') : '<div class="empty">По вашему запросу ничего не найдено.</div>';
 
+      cards.insertAdjacentHTML('beforeend', markup);
+      rendered = visible.length;
+      activateArt(cards);
       more.hidden = visible.length >= filtered.length;
       more.textContent = 'Показать ещё (' + (filtered.length - visible.length) + ')';
     }
 
-    search.addEventListener('input', () => { limit = 24; draw(); });
-    category.addEventListener('change', () => { limit = 24; draw(); });
-    more.addEventListener('click', () => { limit += 24; draw(); });
+    search.addEventListener('input', () => { clearTimeout(drawTimer); limit = 24; drawTimer = setTimeout(() => { if (cards.isConnected) draw(); }, 100); });
+    category.addEventListener('change', () => { clearTimeout(drawTimer); limit = 24; draw(); });
+    more.addEventListener('click', () => {
+      if (drawTimer) clearTimeout(drawTimer);
+      if (rendered && search.value.trim().toLowerCase() === lastQuery && category.value === lastCategory) { limit += 24; draw(true); }
+      else { limit = 24; draw(); }
+    });
     cards.addEventListener('click', (event) => {
       if (event.target.closest('[data-art-source]')) {
         event.stopPropagation();
@@ -348,6 +459,7 @@
       if (card) navigate(key, card.dataset.id);
     });
     cards.addEventListener('keydown', (event) => {
+      if (event.target.closest('[data-art-source]')) return;
       const card = event.target.closest('[data-id]');
       if (card && (event.key === 'Enter' || event.key === ' ')) {
         event.preventDefault();
@@ -445,16 +557,26 @@
       '</div>' + idDisplay + commandDisplay + variableWarning + extraNote +
       (item.quest ? '<div class="notice"><b>Задание:</b> ' + esc(item.quest) + '</div>' : '') +
       recruitment + mapLink + sourceLink + '</section>';
+    activateArt(app);
   }
 
-  function render() {
+  async function render() {
     if (!db) return;
+    const token = ++renderToken;
+    clearObservedArt();
     updateNavigation();
     if (page === 'home') home();
     else if (page === 'commands') renderCommands();
     else if (page === 'map') window.SKYRIM_MAP(db, itemId);
-    else if (itemId) renderDetail();
-    else renderCatalog(page);
+    else {
+      const section = page;
+      app.innerHTML = '<div class="loading">Загрузка раздела…</div>';
+      const artwork = await loadArt(section);
+      if (token !== renderToken) return;
+      itemArt = artwork;
+      if (itemId) renderDetail();
+      else renderCatalog(section);
+    }
   }
 
   document.addEventListener('click', (event) => {
@@ -469,29 +591,20 @@
     render();
   });
 
-  Promise.all([
-    fetch('./data/db.json').then((response) => {
-      if (!response.ok) throw new Error('Could not load data/db.json');
-      return response.json();
-    }),
-    fetch('./data/sources.json').then((response) => {
-      if (!response.ok) throw new Error('Could not load data/sources.json');
-      return response.json();
-    }),
-    fetch('./data/item-art.json').then((response) => {
-      if (!response.ok) return { items: {} };
-      return response.json();
-    }).catch(() => ({ items: {} }))
-  ]).then(([database, sources, artwork]) => {
-    db = database;
-    itemArt = artwork.items || {};
+  const sourcesDetails = document.querySelector('.source-details');
+  let sourcesLoaded = false;
+  sourcesDetails?.addEventListener('toggle', async () => {
+    if (!sourcesDetails.open || sourcesLoaded) return;
+    sourcesLoaded = true;
+    try {
+      const sources = await loadJson('sources.json');
     const sourceList = document.getElementById('sources-list');
     const personalUse = document.getElementById('personal-use-text');
     if (personalUse && sources.personalUse && sources.personalUse.text) {
       personalUse.textContent = sources.personalUse.text;
     }
     const sourceLink = (source) =>
-      '<li><a href="' + esc(source.url) + '" target="_blank" rel="noopener noreferrer">' +
+      '<li><a href="' + esc(safeUrl(source.url)) + '" target="_blank" rel="noopener noreferrer">' +
       esc(source.name) + '</a>' +
       (source.purpose ? ' — ' + esc(source.purpose) : '') + '</li>';
     if (Array.isArray(sources.footerGroups) && sources.footerGroups.length) {
@@ -503,6 +616,14 @@
     } else {
       sourceList.innerHTML = '<ul>' + (sources.sources || []).map(sourceLink).join('') + '</ul>';
     }
+    } catch (error) {
+      sourcesLoaded = false;
+      document.getElementById('sources-list').textContent = 'Источники временно недоступны. Открой список повторно.';
+      console.warn(error);
+    }
+  });
+  loadJson('db.json').then((database) => {
+    db = database;
     const counters = [
       ['weapons-count', 'weapons'], ['armor-count', 'armor'], ['ammo-count', 'ammo'],
       ['spells-count', 'spells'], ['alchemy-count', 'alchemy'],
