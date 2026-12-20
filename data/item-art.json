@@ -81,6 +81,157 @@
       "sourceName": "Bethesda Game Studios — Divine Crusader",
       "sourceUrl": "https://elderscrolls.bethesda.net/en-NZ/news/skyrim-creation-club-now-live",
       "sourceTitle": "Skyrim Creation Club Now Live"
+    },
+    "dawnbreaker": {
+      "imageUrl": "https://static.wixstatic.com/media/1bd59d_b0c38b6365934e8888fd0109c82a3c2d~mv2.jpg",
+      "alt": "Игровая карточка предмета Dawnbreaker в Skyrim.",
+      "credit": "Gaming Exploits — Liam A. Bartlett",
+      "sourceName": "Gaming Exploits — Liam A. Bartlett",
+      "sourceUrl": "https://www.gamingexploits.co.uk/post/all-16-daedric-artifacts-in-skyrim-ranked",
+      "sourceTitle": "All 16 Daedric Artifacts in Skyrim RANKED"
+    },
+    "mehrunes-razor": {
+      "imageUrl": "https://static.wixstatic.com/media/1bd59d_78522fddcfe1457cad9e67c51bf46fb8~mv2.webp",
+      "alt": "Игровая карточка предмета Mehrunes' Razor в Skyrim.",
+      "credit": "Gaming Exploits — Liam A. Bartlett",
+      "sourceName": "Gaming Exploits — Liam A. Bartlett",
+      "sourceUrl": "https://www.gamingexploits.co.uk/post/all-16-daedric-artifacts-in-skyrim-ranked",
+      "sourceTitle": "All 16 Daedric Artifacts in Skyrim RANKED"
+    },
+    "ebony-mail": {
+      "imageUrl": "https://static.wixstatic.com/media/1bd59d_31c96475bf684ba399a565980c42a3f3~mv2.png",
+      "alt": "Игровая карточка доспеха Ebony Mail в Skyrim.",
+      "credit": "Gaming Exploits — Liam A. Bartlett",
+      "sourceName": "Gaming Exploits — Liam A. Bartlett",
+      "sourceUrl": "https://www.gamingexploits.co.uk/post/all-16-daedric-artifacts-in-skyrim-ranked",
+      "sourceTitle": "All 16 Daedric Artifacts in Skyrim RANKED"
+    },
+    "spellbreaker": {
+      "imageUrl": "https://static.wixstatic.com/media/1bd59d_97c8021d69474056abb1d3bd0672aa87~mv2.webp",
+      "alt": "Игровая карточка щита Spellbreaker в Skyrim.",
+      "credit": "Gaming Exploits — Liam A. Bartlett",
+      "sourceName": "Gaming Exploits — Liam A. Bartlett",
+      "sourceUrl": "https://www.gamingexploits.co.uk/post/all-16-daedric-artifacts-in-skyrim-ranked",
+      "sourceTitle": "All 16 Daedric Artifacts in Skyrim RANKED"
+    },
+    "volendrung": {
+      "imageUrl": "https://static.wixstatic.com/media/1bd59d_fdd015645e764ef9959d5a2bb87e2d2e~mv2.png",
+      "alt": "Игровая карточка молота Volendrung в Skyrim.",
+      "credit": "Gaming Exploits — Liam A. Bartlett",
+      "sourceName": "Gaming Exploits — Liam A. Bartlett",
+      "sourceUrl": "https://www.gamingexploits.co.uk/post/all-16-daedric-artifacts-in-skyrim-ranked",
+      "sourceTitle": "All 16 Daedric Artifacts in Skyrim RANKED"
+    },
+    "mace-of-molag-bal": {
+      "imageUrl": "https://static.wixstatic.com/media/1bd59d_168eaabbc7f643bea8870a417f5e5ee0~mv2.jpg",
+      "alt": "Игровая карточка булавы Mace of Molag Bal в Skyrim.",
+      "credit": "Gaming Exploits — Liam A. Bartlett",
+      "sourceName": "Gaming Exploits — Liam A. Bartlett",
+      "sourceUrl": "https://www.gamingexploits.co.uk/post/all-16-daedric-artifacts-in-skyrim-ranked",
+      "sourceTitle": "All 16 Daedric Artifacts in Skyrim RANKED"
+    },
+    "skeleton-key": {
+      "imageUrl": "https://static.wixstatic.com/media/1bd59d_d54d6f42c0fc4bd098b494fea1cdca9c~mv2.jpg",
+      "alt": "Игровая карточка ключа Skeleton Key в Skyrim.",
+      "credit": "Gaming Exploits — Liam A. Bartlett",
+      "sourceName": "Gaming Exploits — Liam A. Bartlett",
+      "sourceUrl": "https://www.gamingexploits.co.uk/post/all-16-daedric-artifacts-in-skyrim-ranked",
+      "sourceTitle": "All 16 Daedric Artifacts in Skyrim RANKED"
+    },
+    "ring-of-namira": {
+      "imageUrl": "https://static.wixstatic.com/media/1bd59d_f728a9752f104b64934eb0b754440674~mv2.webp",
+      "alt": "Игровая карточка кольца Ring of Namira в Skyrim.",
+      "credit": "Gaming Exploits — Liam A. Bartlett",
+      "sourceName": "Gaming Exploits — Liam A. Bartlett",
+      "sourceUrl": "https://www.gamingexploits.co.uk/post/all-16-daedric-artifacts-in-skyrim-ranked",
+      "sourceTitle": "All 16 Daedric Artifacts in Skyrim RANKED"
+    },
+    "ring-of-hircine": {
+      "imageUrl": "https://static.wixstatic.com/media/1bd59d_7bb0687323244187b785966279932886~mv2.webp",
+      "alt": "Игровая карточка кольца Ring of Hircine в Skyrim.",
+      "credit": "Gaming Exploits — Liam A. Bartlett",
+      "sourceName": "Gaming Exploits — Liam A. Bartlett",
+      "sourceUrl": "https://www.gamingexploits.co.uk/post/all-16-daedric-artifacts-in-skyrim-ranked",
+      "sourceTitle": "All 16 Daedric Artifacts in Skyrim RANKED"
+    },
+    "oghma-infinium": {
+      "imageUrl": "https://static.wixstatic.com/media/1bd59d_2ab747a4846648139c235ae7b21d3d9f~mv2.png",
+      "alt": "Игровая карточка книги Oghma Infinium в Skyrim.",
+      "credit": "Gaming Exploits — Liam A. Bartlett",
+      "sourceName": "Gaming Exploits — Liam A. Bartlett",
+      "sourceUrl": "https://www.gamingexploits.co.uk/post/all-16-daedric-artifacts-in-skyrim-ranked",
+      "sourceTitle": "All 16 Daedric Artifacts in Skyrim RANKED"
+    },
+    "masque-clavicus-vile": {
+      "imageUrl": "https://static.wixstatic.com/media/1bd59d_88212db8b97a44b2951b008674daf163~mv2.webp",
+      "alt": "Игровая карточка маски Masque of Clavicus Vile в Skyrim.",
+      "credit": "Gaming Exploits — Liam A. Bartlett",
+      "sourceName": "Gaming Exploits — Liam A. Bartlett",
+      "sourceUrl": "https://www.gamingexploits.co.uk/post/all-16-daedric-artifacts-in-skyrim-ranked",
+      "sourceTitle": "All 16 Daedric Artifacts in Skyrim RANKED"
+    },
+    "rueful-axe": {
+      "imageUrl": "https://static.wixstatic.com/media/1bd59d_731964dc9e6447e2844cb29b51e91cdb~mv2.webp",
+      "credit": "Gaming Exploits — Liam A. Bartlett",
+      "sourceName": "Gaming Exploits — Liam A. Bartlett",
+      "sourceUrl": "https://www.gamingexploits.co.uk/post/all-16-daedric-artifacts-in-skyrim-ranked",
+      "sourceTitle": "All 16 Daedric Artifacts in Skyrim RANKED"
+    },
+    "sanguine-rose": {
+      "imageUrl": "https://static.wixstatic.com/media/1bd59d_b706dd85dd774e1f80be880719595811~mv2.webp",
+      "alt": "Игровая карточка посоха Sanguine Rose в Skyrim.",
+      "credit": "Gaming Exploits — Liam A. Bartlett",
+      "sourceName": "Gaming Exploits — Liam A. Bartlett",
+      "sourceUrl": "https://www.gamingexploits.co.uk/post/all-16-daedric-artifacts-in-skyrim-ranked",
+      "sourceTitle": "All 16 Daedric Artifacts in Skyrim RANKED"
+    },
+    "wabbajack": {
+      "imageUrl": "https://static.wixstatic.com/media/1bd59d_f6122e8e9cf145c48ccb8097892904d2~mv2.webp",
+      "alt": "Игровая карточка посоха Wabbajack в Skyrim.",
+      "credit": "Gaming Exploits — Liam A. Bartlett",
+      "sourceName": "Gaming Exploits — Liam A. Bartlett",
+      "sourceUrl": "https://www.gamingexploits.co.uk/post/all-16-daedric-artifacts-in-skyrim-ranked",
+      "sourceTitle": "All 16 Daedric Artifacts in Skyrim RANKED"
+    },
+    "azuras-star": {
+      "imageUrl": "https://2.bp.blogspot.com/-Zv8PDlKVbaY/TskJmAb_DxI/AAAAAAAABqY/kO63CPUs7Mc/s1600/azuras-star.png",
+      "alt": "Игровой экран Skyrim с предметом Azura's Star и его названием в панели характеристик.",
+      "credit": "Gaming Reality",
+      "sourceName": "Gaming Reality — Rare Item Locations",
+      "sourceUrl": "https://www.gamingreality.com/2011/11/skyrim-rare-item-locations-guide.html",
+      "sourceTitle": "Elder Scrolls V: Skyrim Rare Item Locations"
+    },
+    "black-star": {
+      "imageUrl": "https://www.egames.news/img/2021/04/11/copia_de_egames_x58x.jpg?__scale=c%3Atransparent%2Cw%3A728%2Ch%3A448%2Ct%3A3",
+      "alt": "Игровой экран Skyrim с предметом Azura's Black Star — Чёрная звезда — и его названием в панели характеристик.",
+      "credit": "eGames News",
+      "sourceName": "eGames News — Skyrim soul gems",
+      "sourceUrl": "https://www.egames.news/entretenimiento/The-Elder-Scrolls-5-Skyrim-como-llenar-las-gemas-del-alma-20210411-0030.html",
+      "sourceTitle": "The Elder Scrolls 5: Skyrim, cómo llenar las gemas del alma"
+    },
+    "ebony-blade": {
+      "imageUrl": "https://i.sstatic.net/Ypq6A.png",
+      "alt": "Игровая карточка двуручного меча Ebony Blade с игровыми характеристиками и описанием зачарования.",
+      "credit": "Arqade / Stack Exchange — пользовательский скриншот",
+      "sourceName": "Arqade — Ebony Blade question",
+      "sourceUrl": "https://gaming.stackexchange.com/questions/36442/how-do-i-obtain-the-ebony-blade-and-how-do-i-power-it-up",
+      "sourceTitle": "How do I obtain the ebony blade and how do I power it up?"
+    },
+    "saviors-hide": {
+      "imageUrl": "https://orcz.com/images/thumb/f/f3/SkyrimSaviorsHide.jpg/400px-SkyrimSaviorsHide.jpg",
+      "alt": "Игровая карточка лёгкой брони Savior's Hide с названием и характеристиками в Skyrim.",
+      "credit": "Orcz — The Video Games Wiki",
+      "sourceName": "Orcz — Savior's Hide",
+      "sourceUrl": "https://orcz.com/Skyrim:Savior%27s_Hide",
+      "sourceTitle": "Skyrim: Savior's Hide"
+    },
+    "skull-of-corruption": {
+      "imageUrl": "https://i1.wp.com/einfogames.com/hub/files/2014/01/Skull-of-Corruption.jpg",
+      "alt": "Игровая карточка посоха Skull of Corruption с названием и характеристиками в Skyrim.",
+      "credit": "Einfo Games — Damian Skinner",
+      "sourceName": "Einfo Games — Top 15 Daedric Artifacts",
+      "sourceUrl": "https://einfogames.com/hub/top-15-daedric-artifacts-scattered-across-skyrim/",
+      "sourceTitle": "Top 15 daedric artifacts scattered across Skyrim"
     }
   }
 }
