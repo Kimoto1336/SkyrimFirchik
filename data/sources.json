@@ -130,6 +130,21 @@
       "name": "Nexus Mods Forum — Dawnguard item codes",
       "url": "https://forums.nexusmods.com/topic/748231-anyone-found-dawnguard-item-codes-for-the-console-yet/",
       "purpose": "Сверка Form ID Dawnguard bolts, arrows и crossbow ammo; коды хранятся как load-order dependent."
+    },
+    {
+      "name": "ESO-UI — Skyrim Followers",
+      "url": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Followers",
+      "purpose": "Сверка постоянных спутников, наёмников, сюжетных спутников и их домов/мест встречи."
+    },
+    {
+      "name": "Prima Games — Skyrim Followers Guide",
+      "url": "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/Training/training-part-3-adventuring-across-skyrim/followers",
+      "purpose": "Условия найма и сюжетные ограничения спутников базовой игры и Dawnguard."
+    },
+    {
+      "name": "GameFront — Dragonborn New Followers",
+      "url": "https://www.gamefront.com/news/skyrim-dragonborn-new-followers",
+      "purpose": "Спутники Dragonborn: Фрея, Тельдрин Серо и Талвас Фатрион."
     }
   ]
 }
