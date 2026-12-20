@@ -45,3 +45,6 @@
 .map-open-item{display:inline-block;margin:5px 0 2px}
 @media(max-width:950px){.atlas-layout{grid-template-columns:1fr}.map-side{min-height:0}.map-results{max-height:280px}.map-toolbar{grid-template-columns:1fr 1fr}.map-toolbar .search{grid-column:1/-1}}
 @media(max-width:740px){.map-toolbar{grid-template-columns:1fr}.map-toolbar .search{grid-column:auto}.map-caption,.map-side-head{font-size:8px}.map-pin{width:16px;height:16px}.map-pin.city{width:18px;height:18px}.map-pin span{width:4px;height:4px}}
+
+.solstheim-shape{fill:#263328;stroke:#87927c;stroke-width:2;opacity:.95}
+.map-island-label{fill:#c1b99f;font:10px var(--mono);letter-spacing:1.6px;text-anchor:middle;opacity:.78}
