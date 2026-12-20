@@ -155,6 +155,36 @@
       "name": "GameFront — Dragonborn item codes",
       "url": "https://www.gamefront.com/news/skyrim-dragonborn-pc-console-item-codes",
       "purpose": "Сверка уникального оружия, Nordic/Stalhrim наборов и других предметов Dragonborn."
+    },
+    {
+      "name": "ESO-UI — Skyrim Chest Armor",
+      "url": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Chest_Armor",
+      "purpose": "Показатели защиты, вес, стоимость и категории лёгких/тяжёлых кирас, включая DLC и Creation Club."
+    },
+    {
+      "name": "ESO-UI — Skyrim Boots",
+      "url": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Boots",
+      "purpose": "Показатели защиты, вес и стоимость сапог базовой игры, DLC и Creation Club."
+    },
+    {
+      "name": "ESO-UI — Skyrim Gauntlets",
+      "url": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Gauntlets",
+      "purpose": "Показатели защиты, вес и стоимость перчаток и наручей."
+    },
+    {
+      "name": "ESO-UI — Skyrim Helmets and Dragon Priest Masks",
+      "url": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Helmets",
+      "purpose": "Показатели защиты, вес и стоимость шлемов, уникальных головных уборов и масок драконьих жрецов."
+    },
+    {
+      "name": "ESO-UI — Skyrim Shields",
+      "url": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Shields",
+      "purpose": "Показатели защиты, вес и стоимость щитов базовой игры, DLC и Creation Club."
+    },
+    {
+      "name": "ESO-UI — Skyrim Armor",
+      "url": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Armor",
+      "purpose": "Общий каталог слотов брони, типов, комплектов и характеристик."
     }
   ]
 }
