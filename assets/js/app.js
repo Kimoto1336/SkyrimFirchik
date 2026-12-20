@@ -54,7 +54,6 @@
     const validPages = ['home', 'commands', 'map', ...Object.keys(PAGE_INFO)];
     page = validPages.includes(requestedPage) ? requestedPage : 'home';
     itemId = parts[1] || null;
-    if (page === 'map') itemId = null;
     limit = 24;
   }
 
@@ -236,19 +235,25 @@
     const sourceLink = item.sourceUrl ?
       '<p class="source-link"><a href="' + esc(item.sourceUrl) +
       '" target="_blank" rel="noopener noreferrer">Источник и дополнительная информация ↗</a></p>' : '';
-    const mapLink = item.mapPointId ?
-      '<p><a class="back" href="#map">Посмотреть место на карте →</a></p>' : '';
-    const idDisplay = formId ?
-      '<div class="copyrow"><span><small>FORM ID</small><br><code>' + esc(formId) +
-      '</code></span><button class="copy" data-copy="' + esc(formId) +
+    const linkedMapPoint = item.mapPointId
+      ? db.mapPoints.find((point) => point.id === item.mapPointId)
+      : db.mapPoints.find((point) => point.itemId === item.id && point.itemType === page);
+    const mapLink = linkedMapPoint
+      ? '<p><a class="back" href="#map/' + esc(linkedMapPoint.id) + '">Посмотреть место на карте →</a></p>' : '';
+    const staticWordIds = formIdNote && !/(XX|FEXXX|зависит|проверить в своей сборке)/i.test(formIdNote);
+    const idValue = formId || (staticWordIds ? formIdNote : '');
+    const idLabel = staticWordIds && !formId ? 'FORM ID СЛОВ КРИКА' : 'FORM ID';
+    const idDisplay = idValue ?
+      '<div class="copyrow"><span><small>' + idLabel + '</small><br><code>' + esc(idValue) +
+      '</code></span><button class="copy" data-copy="' + esc(idValue) +
       '">Копировать ID</button></div>' : '';
     const commandDisplay = command ?
       '<div class="command-preview"><div class="command-preview-head"><small>КОМАНДА КОНСОЛИ</small>' +
       '<button class="copy" data-copy="' + esc(command) +
       '">Копировать команду</button></div><pre>' + esc(command) + '</pre></div>' : '';
-    const variableWarning = formIdNote ?
-      '<div class="notice">Переменный Form ID: <code>' + esc(formIdNote) +
-      '</code>. Для дополнения или Creation Club нужно подставить индекс из собственного порядка загрузки. Не копируй XX как готовый ID.</div>' : '';
+    const variableWarning = formIdNote && !staticWordIds ?
+      '<div class="notice">Переменный или требующий проверки Form ID: <code>' + esc(formIdNote) +
+      '</code>. Префикс DLC / ESL зависит от установленного плагина и порядка загрузки. Уточни его в игре через консольную команду help по названию предмета; XX и FEXXX не являются готовыми универсальными ID.</div>' : '';
     const extraNote = item.note ?
       '<div class="notice">' + esc(item.note) + '</div>' : '';
     const recruitment = item.recruitment ?
@@ -271,7 +276,7 @@
     updateNavigation();
     if (page === 'home') home();
     else if (page === 'commands') renderCommands();
-    else if (page === 'map') window.SKYRIM_MAP(db);
+    else if (page === 'map') window.SKYRIM_MAP(db, itemId);
     else if (itemId) renderDetail();
     else renderCatalog(page);
   }
