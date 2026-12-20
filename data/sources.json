@@ -145,6 +145,16 @@
       "name": "GameFront — Dragonborn New Followers",
       "url": "https://www.gamefront.com/news/skyrim-dragonborn-new-followers",
       "purpose": "Спутники Dragonborn: Фрея, Тельдрин Серо и Талвас Фатрион."
+    },
+    {
+      "name": "Skyrim Item Codes — weapon reference",
+      "url": "https://skyrimitemcodes.wordpress.com/weapons-skyrim/",
+      "purpose": "Сверка категорий оружия, уровневых вариантов, характеристик и Form ID для базовой игры и DLC."
+    },
+    {
+      "name": "GameFront — Dragonborn item codes",
+      "url": "https://www.gamefront.com/news/skyrim-dragonborn-pc-console-item-codes",
+      "purpose": "Сверка уникального оружия, Nordic/Stalhrim наборов и других предметов Dragonborn."
     }
   ]
 }
