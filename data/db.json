@@ -2282,9 +2282,7 @@
       "description": "Посох из Creation Club. Встречается в задании The Staff of Hasedoki; точный Form ID для своей сборки следует получить через консольную команду help.",
       "dlc": "Creation Club / Anniversary Edition",
       "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
-      "formId": "",
-      "command": "player.additem  1",
-      "note": "Form ID пока не опубликован в карточке: используй help \"Staff of Hasedoki\" 0 в игре."
+      "note": "Точный Form ID зависит от загруженного Creation Club плагина и пока не внесён в базу. В самой игре используй help \"Staff of Hasedoki\" 0."
     },
     {
       "id": "cc-staff-of-sheogorath",
@@ -2294,9 +2292,7 @@
       "description": "Посох из Creation Club, связанный с заданием по следам Безумного Бога.",
       "dlc": "Creation Club / Anniversary Edition",
       "sourceUrl": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Unique_Weapons",
-      "formId": "",
-      "command": "player.additem  1",
-      "note": "Form ID пока не опубликован в карточке: используй help \"Staff of Sheogorath\" 0 в игре."
+      "note": "Точный Form ID зависит от загруженного Creation Club плагина и пока не внесён в базу. В самой игре используй help \"Staff of Sheogorath\" 0."
     }
   ],
   "armor": [
