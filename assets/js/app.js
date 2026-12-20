@@ -191,6 +191,8 @@
       const sourceUrl = esc(artwork.sourceUrl || '');
       const sourceName = esc(artwork.sourceName || 'Источник');
       const credit = esc(artwork.credit || 'Правообладатель не указан');
+      const visualLabel = artwork.imageType === 'model' ? 'МОДЕЛЬ ИЗ ИГРЫ' :
+        artwork.imageType === 'set' ? 'ОБРАЗ КОМПЛЕКТА' : 'ИГРОВОЙ СКРИНШОТ';
       const sourceLink = sourceUrl
         ? '<a data-art-source href="' + sourceUrl + '" target="_blank" rel="noopener noreferrer" title="' +
           esc(artwork.sourceTitle || 'Открыть первоисточник') + '">' + sourceName + ' ↗</a>'
@@ -198,7 +200,7 @@
       return '<figure class="' + frameClass + '">' +
         '<img src="' + esc(artwork.imageUrl) + '" alt="' + esc(artwork.alt || item.name) +
         '" loading="lazy" decoding="async" referrerpolicy="no-referrer">' +
-        '<figcaption><span>СКРИНШОТ · ' + credit + '</span>' + sourceLink +
+        '<figcaption><span>' + visualLabel + ' · ' + credit + '</span>' + sourceLink +
         '</figcaption></figure>';
     }
 
