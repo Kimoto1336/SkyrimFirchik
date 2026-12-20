@@ -6284,6 +6284,18 @@
       "location": "Камень Шора — поговорить с Азади",
       "sourceUrl": "https://elderscrolls.bethesda.net/en-ZA/news/skyrim-anniversary-edition-sneak-peek-variety-2",
       "note": "Это общая карточка комплекта, а не отдельная часть брони. Не используй один Form ID для всего набора."
+    },
+    {
+      "id": "cc-divine-crusader-set",
+      "name": "Комплект брони Божественного Крестоносца",
+      "originalName": "Divine Crusader — Armor Sets",
+      "type": "Комплект брони",
+      "dlc": "Creation Club / Anniversary Edition — Divine Crusader",
+      "formIdNote": "Это запись комплекта. У отдельных частей брони собственные Form ID; сверяй их в своей сборке через help по английскому названию части.",
+      "description": "Снаряжение Пелинала Уайтстрейка из Creation Club. Bethesda указывает, что создание включает два комплекта брони, два вида оружия и задание для их получения.",
+      "quest": "Задание Divine Crusader",
+      "sourceUrl": "https://elderscrolls.bethesda.net/en-NZ/news/skyrim-creation-club-now-live",
+      "note": "Карточка объединяет комплектную иллюстрацию; она не заменяет отдельные записи частей брони и оружия."
     }
   ],
   "spells": [
