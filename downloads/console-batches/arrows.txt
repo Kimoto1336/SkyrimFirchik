@@ -1,0 +1,10 @@
+player.additem 0001397D 250
+player.additem 0001397F 250
+player.additem 000139BC 250
+player.additem 000139BD 250
+player.additem 000139BE 250
+player.additem 000139BF 250
+player.additem 000139C0 250
+player.additem 00034182 250
+player.additem 00038341 250
+player.additem 000CEE9E 250

@@ -1,0 +1,6 @@
+player.additem 0002E4E3 20
+player.additem 0002E4E5 20
+player.additem 0002E4F3 20
+player.additem 0002E4FB 20
+player.additem 0002E4FF 20
+player.additem 0002E504 20

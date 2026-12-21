@@ -1,0 +1,3 @@
+advskill smithing 5000
+advskill alchemy 5000
+advskill enchanting 5000

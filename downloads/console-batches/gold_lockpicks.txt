@@ -1,0 +1,2 @@
+player.additem 0000000F 50000
+player.additem 0000000A 200

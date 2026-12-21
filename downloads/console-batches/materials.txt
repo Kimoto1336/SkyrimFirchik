@@ -1,0 +1,17 @@
+player.additem 0005ACE4 100
+player.additem 0005ACE5 100
+player.additem 0005AD93 100
+player.additem 000DB8A2 100
+player.additem 0005AD9D 100
+player.additem 0005AD9E 100
+player.additem 0005AD99 100
+player.additem 0005ADA0 100
+player.additem 0005ADA1 100
+player.additem 0005AD9F 100
+player.additem 0005ACE3 100
+player.additem 000DB5D2 100
+player.additem 000800E4 100
+player.additem 0006F993 100
+player.additem 0003ADA4 100
+player.additem 0003ADA3 100
+player.additem 0003AD5B 100

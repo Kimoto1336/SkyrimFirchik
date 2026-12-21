@@ -21,6 +21,7 @@
   const imageFailures = new Set();
   const imageSuccesses = new Map();
   let fullArtRequest;
+  let batchesRequest;
   let renderToken = 0;
   const dataUrl = (file) => './data/' + file + (version ? '?v=' + encodeURIComponent(version) : '');
   const loadJson = async (file) => {
@@ -74,7 +75,7 @@
     try { hash = decodeURIComponent(location.hash.replace(/^#/, '')); } catch { hash = ''; }
     const parts = hash.split('/');
     const requestedPage = parts[0] || 'home';
-    const validPages = ['home', 'commands', 'map', ...Object.keys(PAGE_INFO)];
+    const validPages = ['home', 'commands', 'bats', 'map', ...Object.keys(PAGE_INFO)];
     page = validPages.includes(requestedPage) ? requestedPage : 'home';
     itemId = parts[1] || null;
     limit = 24;
@@ -90,6 +91,7 @@
   function home() {
     const sections = [
       ['commands', 'Консольные команды', 'Коды и команды'],
+      ['bats', 'BAT / TXT файлы', 'Готовые наборы консольных команд'],
       ['map', 'Карта Скайрима', 'Владения, города и находки'],
       ['weapons', 'Оружие', 'Клинки, луки, топоры и посохи'],
       ['armor', 'Броня', 'Комплекты, щиты и экипировка'],
@@ -131,6 +133,7 @@
     app.innerHTML = header('СПРАВОЧНИК / КОНСОЛЬ', 'Консольные команды',
       'Открой консоль клавишей тильды (~), введи команду и нажми Enter.',
       commands.length + ' КОМАНД') +
+      '<p><a class="back" href="#bats">Готовые BAT / TXT наборы для скачивания →</a></p>' +
       '<div class="command-list">' + commands.map((item) =>
         '<div class="command"><div><b>' + esc(item.name) + '</b><br><small>' +
         esc(item.category) + '</small></div><code>' + esc(item.command) +
@@ -568,6 +571,24 @@
     if (page === 'home') home();
     else if (page === 'commands') renderCommands();
     else if (page === 'map') window.SKYRIM_MAP(db, itemId);
+    else if (page === 'bats') {
+      app.innerHTML = '<div class="loading">Загрузка наборов команд…</div>';
+      try {
+        batchesRequest ||= loadJson('console-batches.json').catch(error => {
+          batchesRequest = null;
+          throw error;
+        });
+        const batches = await batchesRequest;
+        if (token !== renderToken) return;
+        const counter = document.getElementById('batches-count');
+        if (counter) counter.textContent = batches.groups.reduce((sum, group) => sum + group.files.length, 0);
+        window.SKYRIM_RENDER_BATCHES(batches, app);
+      } catch (error) {
+        if (token !== renderToken) return;
+        console.warn(error);
+        app.innerHTML = '<div class="empty">Не удалось загрузить наборы команд. Обнови страницу.</div>';
+      }
+    }
     else {
       const section = page;
       app.innerHTML = '<div class="loading">Загрузка раздела…</div>';

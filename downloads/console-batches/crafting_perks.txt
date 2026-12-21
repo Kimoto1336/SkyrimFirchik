@@ -1,0 +1,10 @@
+player.addperk 000CB40D
+player.addperk 000CB40E
+player.addperk 000CB410
+player.addperk 000CB412
+player.addperk 000CB413
+player.addperk 000CB40F
+player.addperk 000CB414
+player.addperk 000CB411
+player.addperk 0005218E
+player.addperk 00052190

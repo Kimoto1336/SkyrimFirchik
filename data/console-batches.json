@@ -1,0 +1,289 @@
+{
+  "groups": [
+    {
+      "id": "craft",
+      "title": "Ремесло и материалы",
+      "description": "Кузница, алхимическая лаборатория и зачарование.",
+      "files": [
+        {
+          "name": "materials.txt",
+          "title": "Большой набор материалов",
+          "description": "По 100 единиц 17 ресурсов: слитки, кожа, полоски кожи, дрова, кости и чешуя дракона, сердце даэдра. Может перегрузить персонажа.",
+          "commands": [
+            "player.additem 0005ACE4 100",
+            "player.additem 0005ACE5 100",
+            "player.additem 0005AD93 100",
+            "player.additem 000DB8A2 100",
+            "player.additem 0005AD9D 100",
+            "player.additem 0005AD9E 100",
+            "player.additem 0005AD99 100",
+            "player.additem 0005ADA0 100",
+            "player.additem 0005ADA1 100",
+            "player.additem 0005AD9F 100",
+            "player.additem 0005ACE3 100",
+            "player.additem 000DB5D2 100",
+            "player.additem 000800E4 100",
+            "player.additem 0006F993 100",
+            "player.additem 0003ADA4 100",
+            "player.additem 0003ADA3 100",
+            "player.additem 0003AD5B 100"
+          ]
+        },
+        {
+          "name": "materials_light.txt",
+          "title": "Материалы — лёгкий набор",
+          "description": "По 25 единиц тех же 17 ресурсов. Для начала игры и небольших улучшений.",
+          "commands": [
+            "player.additem 0005ACE4 25",
+            "player.additem 0005ACE5 25",
+            "player.additem 0005AD93 25",
+            "player.additem 000DB8A2 25",
+            "player.additem 0005AD9D 25",
+            "player.additem 0005AD9E 25",
+            "player.additem 0005AD99 25",
+            "player.additem 0005ADA0 25",
+            "player.additem 0005ADA1 25",
+            "player.additem 0005AD9F 25",
+            "player.additem 0005ACE3 25",
+            "player.additem 000DB5D2 25",
+            "player.additem 000800E4 25",
+            "player.additem 0006F993 25",
+            "player.additem 0003ADA4 25",
+            "player.additem 0003ADA3 25",
+            "player.additem 0003AD5B 25"
+          ]
+        },
+        {
+          "name": "alchemy.txt",
+          "title": "Алхимические ингредиенты",
+          "description": "По 25 штук 24 распространённых ингредиентов: цветы, пшеница, грибы, соль, крылья бабочек и другие.",
+          "commands": [
+            "player.additem 00077E1C 25",
+            "player.additem 00077E1D 25",
+            "player.additem 00077E1E 25",
+            "player.additem 0004B0BA 25",
+            "player.additem 00045C28 25",
+            "player.additem 0001B3BD 25",
+            "player.additem 000134AA 25",
+            "player.additem 0003F7F8 25",
+            "player.additem 00034D22 25",
+            "player.additem 00034CDF 25",
+            "player.additem 000727DE 25",
+            "player.additem 000727E0 25",
+            "player.additem 0004DA25 25",
+            "player.additem 0004DA00 25",
+            "player.additem 0004DA22 25",
+            "player.additem 000EC870 25",
+            "player.additem 0006F950 25",
+            "player.additem 000B2183 25",
+            "player.additem 0004DA23 25",
+            "player.additem 000516C8 25",
+            "player.additem 0002F44C 25",
+            "player.additem 0006ABCB 25",
+            "player.additem 0005076E 25",
+            "player.additem 0006BC00 25"
+          ]
+        },
+        {
+          "name": "soul_gems.txt",
+          "title": "Заполненные камни душ",
+          "description": "По 20 заполненных камней каждого из шести размеров и видов, включая чёрные. Для зачарования и подзарядки.",
+          "commands": [
+            "player.additem 0002E4E3 20",
+            "player.additem 0002E4E5 20",
+            "player.additem 0002E4F3 20",
+            "player.additem 0002E4FB 20",
+            "player.additem 0002E4FF 20",
+            "player.additem 0002E504 20"
+          ]
+        },
+        {
+          "name": "soul_gems_empty.txt",
+          "title": "Пустые камни душ",
+          "description": "По 20 пустых камней каждого из шести размеров и видов, включая чёрные.",
+          "commands": [
+            "player.additem 0002E4E2 20",
+            "player.additem 0002E4E4 20",
+            "player.additem 0002E4E6 20",
+            "player.additem 0002E4F4 20",
+            "player.additem 0002E4FC 20",
+            "player.additem 0002E500 20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "equipment",
+      "title": "Оружие, броня и боеприпасы",
+      "description": "Базовая экипировка без привязки к DLC и заданиям.",
+      "files": [
+        {
+          "name": "arrows.txt",
+          "title": "Стрелы",
+          "description": "По 250 стрел десяти видов: железные, стальные, двемерские, эльфийские, стеклянные, эбонитовые, даэдрические, древние нордские, фалмерские и Изгоев. Болты DLC не включены.",
+          "commands": [
+            "player.additem 0001397D 250",
+            "player.additem 0001397F 250",
+            "player.additem 000139BC 250",
+            "player.additem 000139BD 250",
+            "player.additem 000139BE 250",
+            "player.additem 000139BF 250",
+            "player.additem 000139C0 250",
+            "player.additem 00034182 250",
+            "player.additem 00038341 250",
+            "player.additem 000CEE9E 250"
+          ]
+        },
+        {
+          "name": "starter_gear.txt",
+          "title": "Стартовая экипировка",
+          "description": "Железный меч, охотничий лук, железные шлем, доспех, перчатки, сапоги и щит; 100 железных стрел.",
+          "commands": [
+            "player.additem 00012EB7 1",
+            "player.additem 00013985 1",
+            "player.additem 00012E4D 1",
+            "player.additem 00012E49 1",
+            "player.additem 00012E46 1",
+            "player.additem 00012E4B 1",
+            "player.additem 00012EB6 1",
+            "player.additem 0001397D 100"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "supplies",
+      "title": "Расходники и деньги",
+      "description": "Зелья, золото и отмычки.",
+      "files": [
+        {
+          "name": "aid.txt",
+          "title": "Зелья восстановления",
+          "description": "По 20 зелий полного восстановления здоровья, магии и запаса сил; по 10 зелий лечения болезней и ядов.",
+          "commands": [
+            "player.additem 00039BE5 20",
+            "player.additem 00039BE7 20",
+            "player.additem 00039CF3 20",
+            "player.additem 000AE723 10",
+            "player.additem 00065A64 10"
+          ]
+        },
+        {
+          "name": "gold_lockpicks.txt",
+          "title": "Золото и отмычки",
+          "description": "50 000 золотых и 200 отмычек.",
+          "commands": [
+            "player.additem 0000000F 50000",
+            "player.additem 0000000A 200"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "character",
+      "title": "Прокачка персонажа",
+      "description": "Команды изменяют персонажа. Сделай отдельное сохранение; не применяй без необходимости.",
+      "files": [
+        {
+          "name": "crafting_perks.txt",
+          "title": "Способности кузнеца",
+          "description": "Открывает 10 способностей ванильного кузнечного дела по порядку, включая волшебного кузнеца и драконьи доспехи. Не повышает сам навык; для модифицированных деревьев не подходит.",
+          "commands": [
+            "player.addperk 000CB40D",
+            "player.addperk 000CB40E",
+            "player.addperk 000CB410",
+            "player.addperk 000CB412",
+            "player.addperk 000CB413",
+            "player.addperk 000CB40F",
+            "player.addperk 000CB414",
+            "player.addperk 000CB411",
+            "player.addperk 0005218E",
+            "player.addperk 00052190"
+          ]
+        },
+        {
+          "name": "crafting_xp.txt",
+          "title": "Опыт ремесленных навыков",
+          "description": "По 5 000 XP кузнечного дела, алхимии и зачарования. Количество полученных уровней зависит от текущего навыка. Может привести к обычному повышению уровня.",
+          "commands": [
+            "advskill smithing 5000",
+            "advskill alchemy 5000",
+            "advskill enchanting 5000"
+          ]
+        },
+        {
+          "name": "level_50.txt",
+          "title": "Уровень 50",
+          "description": "Устанавливает уровень персонажа на 50 напрямую. Не выдаёт обычные очки способностей или прибавки характеристик. Не используй, если уровень уже выше.",
+          "commands": [
+            "player.setlevel 50"
+          ]
+        },
+        {
+          "name": "attributes.txt",
+          "title": "Дополнительные характеристики",
+          "description": "Добавляет по 100 к здоровью, магии и запасу сил. Повторный запуск добавляет ещё по 100.",
+          "commands": [
+            "player.modav health 100",
+            "player.modav magicka 100",
+            "player.modav stamina 100"
+          ]
+        },
+        {
+          "name": "carry_weight.txt",
+          "title": "Переносимый вес +1000",
+          "description": "Увеличивает максимальный переносимый вес на 1 000. Повторный запуск добавляет ещё 1 000.",
+          "commands": [
+            "player.modav carryweight 1000"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Skyrim Commands — консольные команды",
+      "url": "https://skyrimcommands.com/commands"
+    },
+    {
+      "title": "Skyrim Commands — команда bat",
+      "url": "https://skyrimcommands.com/command/bat"
+    },
+    {
+      "title": "Skyrim Special Edition — размещение TXT",
+      "url": "https://steamcommunity.com/app/489830/discussions/0/154641879449419107/"
+    },
+    {
+      "title": "Pro Game Guides — Form ID материалов, зелий и камней душ",
+      "url": "https://progameguides.com/skyrim/skyrim-item-codes/"
+    },
+    {
+      "title": "UESP — алхимические ингредиенты",
+      "url": "https://en.uesp.net/wiki/Skyrim:Ingredients"
+    },
+    {
+      "title": "ESO-UI Wiki — дальнобойное оружие",
+      "url": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Ranged_Weapons"
+    },
+    {
+      "title": "Skyrim Commands — охотничий лук",
+      "url": "https://skyrimcommands.com/item/hunting-bow"
+    },
+    {
+      "title": "GameBanshee — дерево кузнечного дела",
+      "url": "https://www.gamebanshee.com/skyrim/skills/smithing.php"
+    },
+    {
+      "title": "Skyrim Commands — изменение характеристик",
+      "url": "https://skyrimcommands.com/command/modav"
+    },
+    {
+      "title": "Skyrim Commands — опыт навыков",
+      "url": "https://skyrimcommands.com/command/advskill"
+    },
+    {
+      "title": "Skyrim Codex — уровень персонажа и опыт",
+      "url": "https://skyrimcodex.com/guides/level-up"
+    }
+  ]
+}

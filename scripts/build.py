@@ -5,6 +5,7 @@ from pathlib import Path
 import re
 import shutil
 from urllib.parse import urlsplit
+import console_batches
 
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
@@ -43,12 +44,16 @@ def main():
     db, source, images = (read_json(n) for n in ("db.json", "sources.json", "item-art.json"))
     art = images["items"]
     validate(db, art)
+    batches = console_batches.load_manifest()
+    console_batches.validate(batches)
     if DIST.exists():
         shutil.rmtree(DIST)
     shutil.copytree(ROOT / "assets", DIST / "assets")
     (DIST / ".nojekyll").touch()
     write_json(DIST / "data/db.json", db)
     write_json(DIST / "data/sources.json", source)
+    write_json(DIST / "data/console-batches.json", batches)
+    console_batches.publish(batches, DIST)
     for section in SECTIONS:
         write_json(DIST / "data/art" / f"{section}.json", {
             "items": {i["id"]: art[i["id"]] for i in db[section] if i["id"] in art}
@@ -60,6 +65,8 @@ def main():
             digest.update(path.relative_to(DIST).as_posix().encode())
             digest.update(path.read_bytes())
     html = (ROOT / "index.html").read_text(encoding="utf-8")
+    batch_count = sum(len(group["files"]) for group in batches["groups"])
+    html = html.replace('id="batches-count">—', f'id="batches-count">{batch_count}')
     digest.update(html.encode())
     version = digest.hexdigest()[:12]
     html = html.replace("</head>", f'<meta name="site-version" content="{version}"></head>')

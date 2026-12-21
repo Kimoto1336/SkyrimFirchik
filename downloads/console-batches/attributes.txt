@@ -1,0 +1,3 @@
+player.modav health 100
+player.modav magicka 100
+player.modav stamina 100

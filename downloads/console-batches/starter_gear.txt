@@ -1,0 +1,8 @@
+player.additem 00012EB7 1
+player.additem 00013985 1
+player.additem 00012E4D 1
+player.additem 00012E49 1
+player.additem 00012E46 1
+player.additem 00012E4B 1
+player.additem 00012EB6 1
+player.additem 0001397D 100

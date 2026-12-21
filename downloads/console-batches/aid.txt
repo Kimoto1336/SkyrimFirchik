@@ -1,0 +1,5 @@
+player.additem 00039BE5 20
+player.additem 00039BE7 20
+player.additem 00039CF3 20
+player.additem 000AE723 10
+player.additem 00065A64 10

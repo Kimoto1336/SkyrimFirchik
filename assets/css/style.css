@@ -230,3 +230,38 @@ figure.is-missing>.photo-fallback:not([hidden]){display:grid}
 .art-unavailable a { color:var(--accent); }
 @media (max-width:740px) { .detail-equipment { width:100%;max-width:440px; } .artwork.detail-art-icon{flex-basis:auto;} }
 @media (max-width:430px) { .item-equipment .art-media { aspect-ratio: 4/3; } }
+
+/* Skyrim console batches */
+.batch-install{margin-top:24px;padding:20px;border:1px solid var(--line);background:var(--surface);border-radius:4px}
+.batch-install .section-title,.batch-section-heading .section-title{margin:0 0 6px}
+.batch-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:17px 0;padding:0;list-style:none;counter-reset:batch-step}
+.batch-steps li{min-width:0;counter-increment:batch-step;padding:11px 12px;border:1px solid var(--line);background:var(--paper)}
+.batch-steps li::before{content:counter(batch-step,decimal-leading-zero);color:var(--accent);font:11px var(--mono);display:block;margin-bottom:7px}
+.batch-steps b,.batch-steps span{display:block}
+.batch-steps span{font-size:13px;color:var(--muted);margin-top:4px;overflow-wrap:anywhere}
+.batch-steps code,.batch-notice code{color:var(--ink);font:12px var(--mono)}
+.batch-all-actions,.batch-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.batch-download,.batch-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:7px 13px;border:1px solid var(--accent);border-radius:3px;font-size:13px;font-weight:600;line-height:1.35;text-align:center}
+.batch-download{background:var(--accent);color:var(--paper)}
+.batch-download:hover{background:#d4b68a}
+.batch-secondary{color:var(--accent);background:transparent}
+.batch-secondary:hover{background:var(--soft)}
+.batch-notice{color:var(--ink);font-size:13px;overflow-wrap:anywhere}
+.batch-section{margin-top:32px}
+.batch-section-heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:14px}
+.batch-section-heading p{margin:0;color:var(--muted);font-size:13px}
+.batch-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:12px}
+.batch-card{display:flex;flex-direction:column;min-width:0;padding:16px;border:1px solid var(--line);background:var(--surface);border-radius:4px}
+.batch-file-name{color:var(--accent);font:11px var(--mono);overflow-wrap:anywhere}
+.batch-card h3{margin:9px 0 5px;font:400 21px/1.3 var(--serif);color:var(--ink)}
+.batch-card p{margin:0 0 14px;color:var(--muted);font-size:13px;flex:1}
+.batch-run{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;background:var(--paper);border:1px solid var(--line);padding:8px}
+.batch-run code{min-width:0;overflow-wrap:anywhere;color:var(--ink);font:12px var(--mono)}
+.batch-run .copy{color:var(--ink);min-height:36px;border-radius:3px}
+.batch-preview,.batch-sources{margin-top:14px;color:var(--muted);font-size:13px}
+.batch-preview summary,.batch-sources summary{cursor:pointer;color:var(--accent);padding:6px 0}
+.batch-preview pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:240px;overflow:auto;background:var(--paper);padding:10px;border:1px solid var(--line);font:11px/1.6 var(--mono);color:var(--ink)}
+.batch-sources{margin-top:32px;border-top:1px solid var(--line);padding:12px 0}
+.batch-sources a{text-decoration:underline;text-underline-offset:3px;color:var(--accent)}
+@media(max-width:740px){.batch-steps{grid-template-columns:1fr}.batch-install{padding:15px}.batch-section-heading{align-items:flex-start}}
+@media(max-width:400px){.batch-card{padding:12px}.batch-run .copy{width:100%}.batch-all-actions a{width:100%}}
