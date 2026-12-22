@@ -265,3 +265,37 @@ figure.is-missing>.photo-fallback:not([hidden]){display:grid}
 .batch-sources a{text-decoration:underline;text-underline-offset:3px;color:var(--accent)}
 @media(max-width:740px){.batch-steps{grid-template-columns:1fr}.batch-install{padding:15px}.batch-section-heading{align-items:flex-start}}
 @media(max-width:400px){.batch-card{padding:12px}.batch-run .copy{width:100%}.batch-all-actions a{width:100%}}
+
+/* Character guide / quest guide / personal batch builder */
+.guide-intro,.guide-spoiler-control{margin:20px 0;padding:16px 18px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);font-size:14px;color:var(--muted)}
+.guide-intro b,.guide-spoiler-control label{color:var(--ink)}.guide-spoiler-control label{font-weight:600;display:flex;align-items:center;gap:11px;cursor:pointer}
+.guide-spoiler-control input{width:20px;height:20px;accent-color:var(--accent)}.guide-spoiler-control p{margin:5px 0 0;font-size:13px}
+.guide-toolbar{display:grid;grid-template-columns:minmax(0,1fr) minmax(150px,200px);gap:10px;margin:20px 0 10px}
+.guide-toolbar label,.generator label{display:grid;gap:5px;color:var(--muted);font-size:12px;min-width:0}.guide-toolbar input,.guide-toolbar select,.generator input{width:100%;min-width:0;font-size:14px}
+.guide-count{font-size:12px;color:var(--muted);margin:8px 0}.guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.guide-card{min-width:0;padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:4px;overflow-wrap:anywhere}
+.guide-card-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:11px;color:var(--muted)}
+.guide-tag{display:inline-block;padding:3px 8px;border:1px solid var(--strong);border-radius:3px;color:var(--accent);font-weight:600;background:var(--paper)}
+.guide-beginner{color:#a7d6a8;border-color:#48734e}.guide-advanced{color:#e2c58d;border-color:#786139}.guide-challenge{color:#f2b2a5;border-color:#8e5a4d}
+.guide-card h2{margin:12px 0 0;font:400 25px/1.2 var(--serif)}.guide-card h3,.generator h3{margin:16px 0 8px;font:400 19px/1.35 var(--serif)}
+.guide-card p{margin:6px 0 12px;color:var(--muted);font-size:13px}.guide-facts{margin:15px 0;display:grid;gap:9px}
+.guide-facts div{padding:10px 12px;border:1px solid var(--line);background:var(--paper)}.guide-facts dt{color:var(--muted);font-size:11px}.guide-facts dd{margin:3px 0 0;font-size:13px;line-height:1.55}
+.guide-chips,.guide-links{display:flex;flex-wrap:wrap;gap:7px}.guide-chips span,.guide-links a{border:1px solid var(--line);padding:4px 8px;background:var(--paper);font-size:12px}
+.guide-links a,.guide-sources a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}.guide-detail{margin:16px 0 10px;padding:10px 12px;border:1px solid var(--strong);background:var(--paper)}
+.guide-detail summary{cursor:pointer;color:var(--accent);font-size:14px;font-weight:600}.guide-detail ul,.guide-stages,.guide-spoilers ol{padding-left:20px;margin:6px 0;font-size:13px}
+.guide-stages li{margin:10px 0}.guide-stages p{margin:4px 0}.guide-tip{padding:11px 12px;margin:14px 0;background:var(--soft);border-left:2px solid var(--accent);font-size:13px}
+.guide-sources{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:11px;color:var(--muted);margin-top:14px}.guide-locked{padding:10px;border:1px dashed var(--strong)}
+.guide-spoilers{margin-top:15px;padding:13px;border:1px solid var(--strong);background:var(--paper)}.guide-spoilers h3:first-child{margin-top:0}.guide-outcome{border-top:1px solid var(--line);padding:12px 0 0;margin-top:12px;font-size:13px}.guide-outcome p{margin:4px 0}
+.generator{scroll-margin:20px}.generator p{font-size:13px;color:var(--muted)}.generator .guide-notice{color:var(--ink);margin:10px 0 22px;overflow-wrap:anywhere}
+.generator-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}.generator-panel,.generator-output{padding:14px;border:1px solid var(--line);background:var(--paper);min-width:0}
+.generator-panel h3,.generator-output h3{margin:0 0 12px}.generator-toolbar{grid-template-columns:1fr;margin:8px 0}.generator-results,.generator-cart{display:grid;gap:7px;max-height:490px;overflow:auto;padding-right:3px}
+.generator-item,.generator-row{background:var(--surface);padding:10px;border:1px solid var(--line);min-width:0;font-size:13px}
+.generator-item,.generator-row-head{display:flex;align-items:center;justify-content:space-between;gap:8px}.generator-item>div,.generator-row-head b{min-width:0;overflow-wrap:anywhere}
+.generator-item small,.generator-row small{display:block;color:var(--muted);margin:4px 0;font-size:11px;overflow-wrap:anywhere}
+.generator-item button,.generator-row button{flex-shrink:0;min-height:36px;font-size:12px;cursor:pointer}.generator-row label{margin-top:9px}.generator-qty{max-width:160px}.generator-panel>.batch-secondary{margin-top:12px}
+.generator-output{margin-top:14px}.generator-name{display:flex;align-items:center;gap:7px;max-width:350px}.generator-output pre{margin:12px 0;padding:12px;background:var(--surface);border:1px solid var(--line);white-space:pre-wrap;overflow-wrap:anywhere;max-height:260px;overflow:auto;font:12px/1.7 var(--mono);color:var(--ink)}
+.generator button{cursor:pointer}.generator button:disabled{opacity:.55;cursor:not-allowed}.generator input[aria-invalid=true]{border-color:#f2b2a5}.generator [data-gen-status]{color:var(--ink)}.generator [hidden]{display:none}
+.guide-card a:focus-visible,.guide-card summary:focus-visible,.generator button:focus-visible,.guide-toolbar :focus-visible,.guide-spoiler-control input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:1050px){.generator-layout{grid-template-columns:1fr}}
+@media(max-width:740px){.guide-grid,.guide-toolbar{grid-template-columns:1fr}.guide-card{padding:15px}.generator-panel,.generator-output{padding:10px}.generator-results,.generator-cart{max-height:440px}}
+@media(max-width:400px){.generator-item{align-items:flex-start;flex-direction:column}.generator-item button,.generator-output .batch-all-actions button{width:100%}}

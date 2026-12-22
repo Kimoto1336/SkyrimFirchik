@@ -1,0 +1,434 @@
+{
+  "builds": [
+    {
+      "id": "stealth-archer",
+      "name": "Скрытный лучник",
+      "originalName": "Stealth Archer",
+      "level": "beginner",
+      "style": "Дальний бой · скрытность",
+      "race": "Босмер или каджит",
+      "stone": "Камень Вора → Камень Лорда",
+      "stats": "Здоровье 2 : запас сил 1",
+      "skills": [
+        "Стрельба",
+        "Скрытность",
+        "Лёгкая броня"
+      ],
+      "perks": [
+        "Overdraw, Eagle Eye, Powershot",
+        "Backstab, Deadly Aim"
+      ],
+      "stages": [
+        "Лук и стрелы; стреляй из укрытий и отступай при обнаружении.",
+        "Развивай множитель скрытых атак, используй зачарования и яды.",
+        "Улучшай лук, держи кинжал для ближнего боя."
+      ],
+      "rule": "Драконы и тесные пещеры требуют отхода.",
+      "gear": [
+        {
+          "section": "weapons",
+          "id": "weapon-0010e2dd-hunting-bow"
+        },
+        {
+          "section": "ammo",
+          "id": "ammo-012-iron-arrow"
+        },
+        {
+          "section": "armor",
+          "id": "armor-0003619e-leather-armor"
+        }
+      ],
+      "sources": [
+        "https://pixeltwelve.com/articles/skyrim-best-builds-stealth-archer-mage-warrior-hybrid",
+        "https://www.youtube.com/watch?v=1x072r5PGJo"
+      ]
+    },
+    {
+      "id": "shield-warrior",
+      "name": "Воин со щитом",
+      "originalName": "Sword and Shield",
+      "level": "beginner",
+      "style": "Ближний бой · защита",
+      "race": "Норд или орк",
+      "stone": "Камень Воина → Камень Лорда",
+      "stats": "Здоровье 2 : запас сил 1",
+      "skills": [
+        "Одноручное оружие",
+        "Блокирование",
+        "Тяжёлая броня",
+        "Кузнечное дело"
+      ],
+      "perks": [
+        "Armsman, Shield Wall",
+        "Quick Reflexes, Elemental Protection",
+        "Juggernaut"
+      ],
+      "stages": [
+        "Меч, щит и тяжёлая броня: блокируй, контратакуй.",
+        "Улучшай экипировку, осваивай удар щитом и замедление времени при тяжёлой атаке врага.",
+        "Подбирай зачарования здоровья, сопротивления и урона."
+      ],
+      "rule": "Не инвестируй сразу во все оружейные специализации.",
+      "gear": [
+        {
+          "section": "weapons",
+          "id": "weapon-00012eb7-iron-sword"
+        },
+        {
+          "section": "armor",
+          "id": "armor-00012eb6-iron-shield"
+        },
+        {
+          "section": "armor",
+          "id": "steel-armor"
+        }
+      ],
+      "sources": [
+        "https://pixeltwelve.com/articles/skyrim-best-builds-stealth-archer-mage-warrior-hybrid",
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-eguide/essentials/training/character-archetypes"
+      ]
+    },
+    {
+      "id": "destruction-mage",
+      "name": "Маг разрушения",
+      "originalName": "Destruction Mage",
+      "level": "beginner",
+      "style": "Магия · дальний бой",
+      "race": "Альтмер или бретон",
+      "stone": "Камень Мага → Камень Лорда",
+      "stats": "Магия 2 : здоровье 1",
+      "skills": [
+        "Разрушение",
+        "Изменение",
+        "Восстановление",
+        "Зачарование"
+      ],
+      "perks": [
+        "Dual Casting, Impact",
+        "Mage Armor (без брони), Magic Resistance"
+      ],
+      "stages": [
+        "Пламя и Исцеление; купи защитное заклинание и держи дистанцию.",
+        "Выбери стихию; получи Impact (Разрушение 40 и Dual Casting). Против резистивных врагов меняй стихию.",
+        "Снижай стоимость заклинаний зачарованиями, готовь зелья усиления Разрушения."
+      ],
+      "rule": "На высоких сложностях планируй расход магии и не распыляй очки на все школы.",
+      "gear": [
+        {
+          "section": "spells",
+          "id": "spell-10"
+        },
+        {
+          "section": "spells",
+          "id": "spell-11"
+        },
+        {
+          "section": "spells",
+          "id": "spell-0"
+        }
+      ],
+      "sources": [
+        "https://pixeltwelve.com/articles/skyrim-best-builds-stealth-archer-mage-warrior-hybrid",
+        "https://www.gametruth.com/guides/skyrim-build-guide-best-builds-in-2025/"
+      ]
+    },
+    {
+      "id": "spellsword",
+      "name": "Боевой маг",
+      "originalName": "Spellsword",
+      "level": "beginner",
+      "style": "Клинок · магия",
+      "race": "Бретон или данмер",
+      "stone": "Камень Мага / Воина → Камень Лорда",
+      "stats": "Здоровье 2 : магия 1 : запас сил 1",
+      "skills": [
+        "Одноручное оружие",
+        "Восстановление",
+        "Броня",
+        "Колдовство"
+      ],
+      "perks": [
+        "Armsman, Fighting Stance",
+        "Recovery, Regeneration",
+        "Novice Conjuration"
+      ],
+      "stages": [
+        "Меч и Исцеление в свободной руке.",
+        "Выучи Меч душ или призыв помощника. Улучшай любимый клинок и броню.",
+        "Подбери зачарования защиты, снижения стоимости магии и одноручного урона."
+      ],
+      "rule": "С оружием и заклинанием одновременно обычный блок недоступен.",
+      "gear": [
+        {
+          "section": "weapons",
+          "id": "weapon-00013989-steel-sword"
+        },
+        {
+          "section": "spells",
+          "id": "spell-0"
+        },
+        {
+          "section": "spells",
+          "id": "spell-44"
+        }
+      ],
+      "sources": [
+        "https://pixeltwelve.com/articles/skyrim-best-builds-stealth-archer-mage-warrior-hybrid",
+        "https://www.gametruth.com/guides/skyrim-build-guide-best-builds-in-2025/"
+      ]
+    },
+    {
+      "id": "two-handed",
+      "name": "Яростный двуручник",
+      "originalName": "Two-Handed Warrior",
+      "level": "advanced",
+      "style": "Ближний бой · тяжёлые удары",
+      "race": "Орк или норд",
+      "stone": "Камень Воина → Камень Лорда",
+      "stats": "Здоровье 2 : запас сил 1",
+      "skills": [
+        "Двуручное оружие",
+        "Тяжёлая броня",
+        "Кузнечное дело",
+        "Блокирование"
+      ],
+      "perks": [
+        "Barbarian, Champion’s Stance, Sweep",
+        "Juggernaut, Conditioning"
+      ],
+      "stages": [
+        "Найди двуручный меч; чередуй блок оружием, обычные и силовые удары.",
+        "Используй Sweep против групп, сохраняй выносливость для силовых атак.",
+        "Улучши оружие; для незачарованного попробуй Ярость стихий."
+      ],
+      "rule": "Медленный замах оставляет уязвимость.",
+      "gear": [
+        {
+          "section": "weapons",
+          "id": "weapon-00013987-steel-greatsword"
+        },
+        {
+          "section": "armor",
+          "id": "steel-armor"
+        },
+        {
+          "section": "spells",
+          "id": "shout-elemental-fury"
+        }
+      ],
+      "sources": [
+        "https://www.gametruth.com/guides/skyrim-build-guide-best-builds-in-2025/",
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-eguide/essentials/training/character-archetypes"
+      ]
+    },
+    {
+      "id": "conjurer",
+      "name": "Призыватель",
+      "originalName": "Conjuration Mage",
+      "level": "advanced",
+      "style": "Колдовство · союзники",
+      "race": "Бретон",
+      "stone": "Камень Мага → Камень Лорда",
+      "stats": "Магия 2 : здоровье 1",
+      "skills": [
+        "Колдовство",
+        "Изменение",
+        "Восстановление"
+      ],
+      "perks": [
+        "Summoner, Atromancy, Elemental Potency, Twin Souls"
+      ],
+      "stages": [
+        "Призови знакомого и укрывайся за ним.",
+        "Перейди на атронахов или реанимацию; выбирай союзника под тип врага.",
+        "Twin Souls (Колдовство 100) позволит поддерживать двух призванных существ."
+      ],
+      "rule": "Учитывай длительность призыва и стоимость заклинаний.",
+      "gear": [
+        {
+          "section": "spells",
+          "id": "spell-40"
+        },
+        {
+          "section": "spells",
+          "id": "spell-41"
+        },
+        {
+          "section": "spells",
+          "id": "spell-raise-zombie"
+        }
+      ],
+      "sources": [
+        "https://www.gametruth.com/guides/skyrim-build-guide-best-builds-in-2025/",
+        "https://www.reddit.com/r/skyrim/comments/1bbbu2u/which_build_do_you_always_end_up_using_no_matter/"
+      ]
+    },
+    {
+      "id": "illusion-assassin",
+      "name": "Иллюзионист-ассасин",
+      "originalName": "Illusion Assassin",
+      "level": "advanced",
+      "style": "Скрытность · кинжал · иллюзия",
+      "race": "Каджит или данмер",
+      "stone": "Камень Вора → Камень Тени",
+      "stats": "Магия 1 : здоровье 2 : запас сил 1",
+      "skills": [
+        "Скрытность",
+        "Иллюзия",
+        "Одноручное оружие",
+        "Алхимия"
+      ],
+      "perks": [
+        "Backstab, Assassin’s Blade",
+        "Quiet Casting, Animage, Kindred Mage, Illusion Dual Casting"
+      ],
+      "stages": [
+        "Используй Приглушение шагов, кинжал и укрытия.",
+        "Добавь Успокоение, Ярость, Quiet Casting; Assassin’s Blade при Скрытности 50.",
+        "Невидимость и Master of the Mind (Иллюзия 90) расширят применимость иллюзий."
+      ],
+      "rule": "Иллюзия ограничена уровнем цели; драконы невосприимчивы. Нужен запасной способ боя.",
+      "gear": [
+        {
+          "section": "weapons",
+          "id": "weapon-0001397e-iron-dagger"
+        },
+        {
+          "section": "spells",
+          "id": "spell-muffle"
+        },
+        {
+          "section": "spells",
+          "id": "spell-31"
+        }
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=oAmLbEwmtek",
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-eguide/essentials/training/character-archetypes"
+      ]
+    },
+    {
+      "id": "unarmed",
+      "name": "Кулаки каджита",
+      "originalName": "Unarmed Brawler",
+      "level": "challenge",
+      "style": "Рукопашная · без оружия",
+      "race": "Каджит",
+      "stone": "Камень Воина → Камень Лорда",
+      "stats": "Здоровье 3 : запас сил 1",
+      "skills": [
+        "Тяжёлая броня",
+        "Зачарование",
+        "Кузнечное дело",
+        "Восстановление"
+      ],
+      "perks": [
+        "Fists of Steel (Тяжёлая броня 30)",
+        "Juggernaut",
+        "Enchanter"
+      ],
+      "stages": [
+        "Сражайся кулаками; когти каджита облегчают старт. Надень тяжёлые перчатки.",
+        "Возьми Fists of Steel; найди Перчатки бойца в Крысиной норе ради зачарования рукопашного боя.",
+        "Наложи усиление рукопашного урона на кольцо и перчатки; компенсируй урон защитой и лечением."
+      ],
+      "rule": "Без оружия и боевой магии; против летающих драконов дождись посадки. У кулаков нет отдельного навыка.",
+      "gear": [
+        {
+          "section": "armor",
+          "id": "steel-armor"
+        }
+      ],
+      "sources": [
+        "https://scrollsguided.com/skyrim/skyrim-unarmed-build-ideas/",
+        "https://www.skyrimaebuilds.com/master_of_the_two-moons_dance.php"
+      ]
+    },
+    {
+      "id": "pacifist",
+      "name": "Дипломат без прямого урона",
+      "originalName": "Indirect Combat / Pacifist",
+      "level": "challenge",
+      "style": "Иллюзия · поддержка",
+      "race": "Бретон или имперец",
+      "stone": "Камень Мага → Камень Лорда",
+      "stats": "Магия 2 : здоровье 1",
+      "skills": [
+        "Иллюзия",
+        "Восстановление",
+        "Красноречие",
+        "Колдовство"
+      ],
+      "perks": [
+        "Quiet Casting, Kindred Mage, Master of the Mind",
+        "Recovery",
+        "Summoner"
+      ],
+      "stages": [
+        "Успокаивай противников, обходи необязательные столкновения, бери спутника.",
+        "Сдерживай группы иллюзией, поддерживай союзников. В обязательных боях пользуйся призывом.",
+        "Для нежити и автоматонов нужен Master of the Mind; против драконов полагайся на союзников."
+      ],
+      "rule": "Не наноси прямой урон. Это не прохождение без смертей: ряд заданий требует устранения целей.",
+      "gear": [
+        {
+          "section": "spells",
+          "id": "spell-26"
+        },
+        {
+          "section": "spells",
+          "id": "spell-1"
+        },
+        {
+          "section": "spells",
+          "id": "spell-40"
+        }
+      ],
+      "sources": [
+        "https://www.gametruth.com/guides/skyrim-build-guide-best-builds-in-2025/",
+        "https://www.reddit.com/r/skyrim/comments/1tt5pxi/what_are_some_fun_builds_for_skyrim/"
+      ]
+    },
+    {
+      "id": "bound-only",
+      "name": "Маг призванного оружия",
+      "originalName": "Bound Weapons Only",
+      "level": "challenge",
+      "style": "Колдовство · ближний бой",
+      "race": "Бретон",
+      "stone": "Камень Мага → Камень Лорда",
+      "stats": "Здоровье 2 : магия 2 : запас сил 1",
+      "skills": [
+        "Колдовство",
+        "Одноручное оружие",
+        "Изменение",
+        "Стрельба"
+      ],
+      "perks": [
+        "Mystic Binding, Soul Stealer",
+        "Armsman",
+        "Mage Armor (без брони)"
+      ],
+      "stages": [
+        "Купи Меч душ. Одежда вместо брони; используй заклинания плоти и лечение.",
+        "Возьми Mystic Binding, развивай призванное оружие и соответствующий навык. Для дальних целей — призванный лук.",
+        "Повысь устойчивость к магии, снизь расход магии; Soul Stealer помогает наполнить камни душ."
+      ],
+      "rule": "Нет физического оружия и брони; призванное оружие нельзя улучшить на точильном камне.",
+      "gear": [
+        {
+          "section": "spells",
+          "id": "spell-44"
+        },
+        {
+          "section": "spells",
+          "id": "spell-0"
+        }
+      ],
+      "sources": [
+        "https://www.reddit.com/r/skyrim/comments/1tt5pxi/what_are_some_fun_builds_for_skyrim/",
+        "https://www.gametruth.com/guides/skyrim-build-guide-best-builds-in-2025/"
+      ]
+    }
+  ]
+}

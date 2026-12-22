@@ -22,6 +22,7 @@
   const imageSuccesses = new Map();
   let fullArtRequest;
   let batchesRequest;
+  const guideRequests = new Map();
   let renderToken = 0;
   const dataUrl = (file) => './data/' + file + (version ? '?v=' + encodeURIComponent(version) : '');
   const loadJson = async (file) => {
@@ -75,7 +76,7 @@
     try { hash = decodeURIComponent(location.hash.replace(/^#/, '')); } catch { hash = ''; }
     const parts = hash.split('/');
     const requestedPage = parts[0] || 'home';
-    const validPages = ['home', 'commands', 'bats', 'map', ...Object.keys(PAGE_INFO)];
+    const validPages = ['home', 'commands', 'bats', 'map', 'builds', 'factions', ...Object.keys(PAGE_INFO)];
     page = validPages.includes(requestedPage) ? requestedPage : 'home';
     itemId = parts[1] || null;
     limit = 24;
@@ -91,7 +92,9 @@
   function home() {
     const sections = [
       ['commands', 'Консольные команды', 'Коды и команды'],
-      ['bats', 'BAT / TXT файлы', 'Готовые наборы консольных команд'],
+      ['bats', 'BAT / TXT файлы', 'Готовые наборы и генератор собственных команд'],
+      ['builds', 'Билды', 'Готовые варианты прокачки и испытания'],
+      ['factions', 'Фракции и задания', 'Вступление, награды и сюжетные развилки'],
       ['map', 'Карта Скайрима', 'Владения, города и находки'],
       ['weapons', 'Оружие', 'Клинки, луки, топоры и посохи'],
       ['armor', 'Броня', 'Комплекты, щиты и экипировка'],
@@ -547,6 +550,8 @@
       '<div class="notice"><b>Как завербовать:</b> ' + esc(item.recruitment) + '</div>' : '';
     const desc = item.description || item.detail || 'Описание будет дополнено после сверки с игровыми источниками.';
 
+    const generatorLink = Object.hasOwn(window.SKYRIM_PLAYER_GUIDE.INVENTORY, page) ?
+      '<p><a class="batch-secondary" href="#bats/' + esc(item.id) + '">Добавить в свой TXT-набор →</a></p>' : '';
     const detailVisual = itemVisualMarkup(page, item, 'detail');
     app.innerHTML = '<a class="back" href="#' + page + '">← Назад в каталог</a>' +
       '<section class="detail"><div class="detail-heading">' + detailVisual +
@@ -559,7 +564,7 @@
         '"><small>' + esc(fact[0]) + '</small><b>' + esc(fact[1]) + '</b></div>').join('') +
       '</div>' + idDisplay + commandDisplay + variableWarning + extraNote +
       (item.quest ? '<div class="notice"><b>Задание:</b> ' + esc(item.quest) + '</div>' : '') +
-      recruitment + mapLink + sourceLink + '</section>';
+      recruitment + mapLink + generatorLink + sourceLink + '</section>';
     activateArt(app);
   }
 
@@ -571,6 +576,25 @@
     if (page === 'home') home();
     else if (page === 'commands') renderCommands();
     else if (page === 'map') window.SKYRIM_MAP(db, itemId);
+    else if (page === 'builds' || page === 'factions') {
+      const section = page;
+      app.innerHTML = '<div class="loading">Загрузка путеводителя…</div>';
+      try {
+        if (!guideRequests.has(section)) guideRequests.set(section, loadJson(section + '.json').catch(error => {
+          guideRequests.delete(section); throw error;
+        }));
+        const guide = await guideRequests.get(section);
+        if (token !== renderToken) return;
+        const counter = document.getElementById(section + '-count');
+        if (counter) counter.textContent = (guide.builds || guide.entries).length;
+        if (section === 'builds') window.SKYRIM_PLAYER_GUIDE.renderBuilds(guide, app, db);
+        else window.SKYRIM_PLAYER_GUIDE.renderFactions(guide, app);
+      } catch (error) {
+        if (token !== renderToken) return;
+        console.warn(error);
+        app.innerHTML = '<div class="empty">Не удалось загрузить путеводитель. Обнови страницу.</div>';
+      }
+    }
     else if (page === 'bats') {
       app.innerHTML = '<div class="loading">Загрузка наборов команд…</div>';
       try {
@@ -583,6 +607,8 @@
         const counter = document.getElementById('batches-count');
         if (counter) counter.textContent = batches.groups.reduce((sum, group) => sum + group.files.length, 0);
         window.SKYRIM_RENDER_BATCHES(batches, app);
+        window.SKYRIM_PLAYER_GUIDE.renderGenerator(document.getElementById('generator-host'), db, itemId);
+        if (itemId) document.getElementById('custom-generator')?.scrollIntoView({block:'start'});
       } catch (error) {
         if (token !== renderToken) return;
         console.warn(error);

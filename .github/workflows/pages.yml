@@ -20,7 +20,9 @@ jobs:
           node --check assets/js/app.js
           node --check assets/js/interactive-map.js
           node --check assets/js/console-batches.js
+          node --check assets/js/player-guide.js
           node scripts/test_console_batches.cjs
+          node scripts/test_player_guide.cjs
       - name: Validate data and build
         run: python3 scripts/build.py
       - name: Upload static site

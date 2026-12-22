@@ -35,7 +35,7 @@
       '<div class="notice batch-notice"><b>Перед запуском сделай отдельное сохранение.</b> Повторный запуск наборов предметов и команд modav накапливает эффект. ' +
       'Файлы не являются исполняемыми BAT-скриптами Windows. ID базовой игры стабильны; болты Dawnguard и предметы Creation Club с переменным префиксом не включены. ' +
       'Найти их код в своей сборке можно командой <code>help "название предмета" 4</code>.</div>' +
-      sections + '<details class="batch-sources"><summary>Источники ID и консольных команд</summary><ul>' +
+      '<div id="generator-host"></div>' + sections + '<details class="batch-sources"><summary>Источники ID и консольных команд</summary><ul>' +
       data.sources.map(source => '<li><a href="' + esc(source.url) + '" target="_blank" rel="noopener noreferrer">' +
       esc(source.title) + ' ↗</a></li>').join('') + '</ul></details>';
   };

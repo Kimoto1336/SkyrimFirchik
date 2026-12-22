@@ -46,6 +46,20 @@ def main():
     validate(db, art)
     batches = console_batches.load_manifest()
     console_batches.validate(batches)
+    builds, factions = read_json("builds.json"), read_json("factions.json")
+    assert len({b["id"] for b in builds["builds"]}) == len(builds["builds"])
+    assert len({f["id"] for f in factions["entries"]}) == len(factions["entries"])
+    catalog_keys = {(section, item["id"]) for section in SECTIONS for item in db[section]}
+    for b in builds["builds"]:
+        assert b["level"] in ("beginner", "advanced", "challenge") and len(b["stages"]) == 3
+        assert all((g["section"], g["id"]) in catalog_keys for g in b["gear"]), b["id"]
+        assert b["skills"] and b["perks"] and b["sources"]
+    for f in factions["entries"]:
+        assert f["category"] in ("guild", "war", "story", "dlc", "quest")
+        assert f["join"] and f["benefits"] and f["quests"] and f["outcomes"] and f["sources"]
+        assert all(o["choice"] and o["result"] for o in f["outcomes"])
+    for row in builds["builds"] + factions["entries"]:
+        assert all(urlsplit(url).scheme == "https" and urlsplit(url).netloc for url in row["sources"])
     if DIST.exists():
         shutil.rmtree(DIST)
     shutil.copytree(ROOT / "assets", DIST / "assets")
@@ -53,6 +67,8 @@ def main():
     write_json(DIST / "data/db.json", db)
     write_json(DIST / "data/sources.json", source)
     write_json(DIST / "data/console-batches.json", batches)
+    write_json(DIST / "data/builds.json", builds)
+    write_json(DIST / "data/factions.json", factions)
     console_batches.publish(batches, DIST)
     for section in SECTIONS:
         write_json(DIST / "data/art" / f"{section}.json", {
@@ -67,6 +83,8 @@ def main():
     html = (ROOT / "index.html").read_text(encoding="utf-8")
     batch_count = sum(len(group["files"]) for group in batches["groups"])
     html = html.replace('id="batches-count">—', f'id="batches-count">{batch_count}')
+    html = html.replace('id="builds-count">—', f'id="builds-count">{len(builds["builds"])}')
+    html = html.replace('id="factions-count">—', f'id="factions-count">{len(factions["entries"])}')
     digest.update(html.encode())
     version = digest.hexdigest()[:12]
     html = html.replace("</head>", f'<meta name="site-version" content="{version}"></head>')

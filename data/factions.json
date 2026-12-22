@@ -1,0 +1,485 @@
+{
+  "entries": [
+    {
+      "id": "companions",
+      "name": "Соратники",
+      "originalName": "The Companions",
+      "category": "guild",
+      "edition": "Skyrim",
+      "place": "Йоррваскр, Вайтран",
+      "join": "Поговори с Кодлаком Белой Гривой; пройди проверку и поручения. Уровень не ограничен.",
+      "summary": "Боевые задания, тренеры и союзники.",
+      "firstQuest": "К оружию! (Take Up Arms)",
+      "benefits": "Доступ к тренировкам, жилью и поручениям.",
+      "quests": [
+        "К оружию!",
+        "Испытание доблести (Proving Honor)",
+        "Серебряная рука (The Silver Hand)",
+        "Последний долг (Glory of the Dead)"
+      ],
+      "outcomes": [
+        {
+          "choice": "Принять дар Круга",
+          "result": "Для основной линии нужно стать оборотнем. После финала можно стать Предвестником, получить Вутрад и дополнительные задания."
+        },
+        {
+          "choice": "Избавиться от ликантропии",
+          "result": "После финала используй дополнительную голову гленморильской ведьмы у Пламени Предвестника; вернутся бонусы сна, исчезнет форма зверя."
+        }
+      ],
+      "sources": [
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/Quests/the-companions-quests/overview",
+        "https://www.gamebanshee.com/skyrim/walkthrough/gloryofthedead.php"
+      ]
+    },
+    {
+      "id": "college",
+      "name": "Коллегия Винтерхолда",
+      "originalName": "College of Winterhold",
+      "category": "guild",
+      "edition": "Skyrim",
+      "place": "Мост к Коллегии, Винтерхолд",
+      "join": "Продемонстрируй Фаральде требуемое заклинание либо воспользуйся доступным вариантом диалога.",
+      "summary": "Магические знания, тренеры и исследования.",
+      "firstQuest": "Первые уроки (First Lessons)",
+      "benefits": "Учебная одежда, комната и торговцы заклинаниями.",
+      "quests": [
+        "Первые уроки",
+        "В глубинах Саартала (Under Saarthal)",
+        "Посох Магнуса (The Staff of Magnus)",
+        "Око Магнуса (The Eye of Magnus)"
+      ],
+      "outcomes": [
+        {
+          "choice": "Завершить линию",
+          "result": "Победа над Анкано; герой становится архимагом, получает покои и одеяние архимага."
+        },
+        {
+          "choice": "Остановиться после поступления",
+          "result": "Можно пользоваться услугами Коллегии и не заканчивать сюжет. Взаимоисключающих концовок нет."
+        }
+      ],
+      "sources": [
+        "https://www.gamebanshee.com/skyrim/walkthrough/firstlessons.php",
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/Quests/the-college-of-winterhold-quests/the-eye-of-magnus"
+      ]
+    },
+    {
+      "id": "thieves",
+      "name": "Гильдия воров",
+      "originalName": "Thieves Guild",
+      "category": "guild",
+      "edition": "Skyrim",
+      "place": "Рынок, Рифтен",
+      "join": "Найди Бриньольфа и выполни его первое поручение, затем продолжи в «Буйной фляге».",
+      "summary": "Скрытность, торговля краденым и восстановление влияния.",
+      "firstQuest": "Случайная встреча (A Chance Arrangement)",
+      "benefits": "Экипировка гильдии, скупщики краденого и повторяемые задания.",
+      "quests": [
+        "Случайная встреча",
+        "Ясность (Taking Care of Business)",
+        "Возрождённая триада (Trinity Restored)",
+        "Ослепление (Blindsighted)",
+        "Возвращение сумерек (Darkness Returns)",
+        "Смена руководства (Under New Management)"
+      ],
+      "outcomes": [
+        {
+          "choice": "Вернуть Скелетный ключ",
+          "result": "Завершится основная линия и откроется выбор способности Соловьёв."
+        },
+        {
+          "choice": "Отложить возвращение",
+          "result": "Можно временно пользоваться неразрушимой отмычкой, но финал и титул главы недоступны до её возврата."
+        },
+        {
+          "choice": "Стать главой",
+          "result": "После основной линии выполни по пять мелких работ в Вайтране, Виндхельме, Маркарте и Солитьюде и по одному особому заданию для каждого города. Награда — статус главы и его броня."
+        }
+      ],
+      "sources": [
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/Quests/thieves-guild-quests/a-chance-arrangement",
+        "https://www.gamebanshee.com/skyrim/walkthrough/thievesguildoverview.php"
+      ]
+    },
+    {
+      "id": "dark-brotherhood",
+      "name": "Тёмное Братство",
+      "originalName": "Dark Brotherhood",
+      "category": "guild",
+      "edition": "Skyrim",
+      "place": "Виндхельм, дом Аретино",
+      "join": "Найди Авентуса Аретино и начни поручение; дальнейшее событие произойдёт после задания и сна.",
+      "summary": "Тайное общество, контракты и моральный выбор.",
+      "firstQuest": "Потерянная невинность (Innocence Lost)",
+      "benefits": "Доступ к контрактам и снаряжению при вступлении.",
+      "quests": [
+        "Потерянная невинность",
+        "С такими друзьями… (With Friends Like These…)",
+        "Лекарство от безумия (The Cure for Madness)",
+        "Слава Ситису! (Hail Sithis!) или уничтожение Братства"
+      ],
+      "outcomes": [
+        {
+          "choice": "Вступить",
+          "result": "В заброшенной хижине согласись на условие Астрид. Дальнейшая цепочка даёт Тенегрива, экипировку и крупную денежную награду за последний контракт."
+        },
+        {
+          "choice": "Уничтожить Братство",
+          "result": "В хижине выступи против Астрид, сообщи стражнику и выполни поручение командира Марона. Дальнейшие контракты и уникальные награды недоступны."
+        }
+      ],
+      "sources": [
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/Quests/dark-brotherhood-quests/with-friends-like-these",
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/Quests/dark-brotherhood-quests/destroy-the-dark-brotherhood"
+      ]
+    },
+    {
+      "id": "imperial",
+      "name": "Имперский легион",
+      "originalName": "Imperial Legion",
+      "category": "war",
+      "edition": "Skyrim",
+      "place": "Мрачный замок, Солитьюд",
+      "join": "Поговори с легатом Рикке, пройди вступительное испытание и принеси присягу.",
+      "summary": "Армия Империи; одна из сторон гражданской войны.",
+      "firstQuest": "Вступление в Легион (Joining the Legion)",
+      "benefits": "Имперское снаряжение и военные поручения.",
+      "quests": [
+        "Вступление в Легион",
+        "Зубчатая корона (The Jagged Crown)",
+        "Послание в Вайтран (Message to Whiterun)",
+        "Завершение кампании в Виндхельме"
+      ],
+      "outcomes": [
+        {
+          "choice": "Отдать корону Туллию",
+          "result": "Закрепляет сторону Империи. Победа меняет ярлов ряда владений; Ульфрик и Галмар погибают."
+        },
+        {
+          "choice": "Отнести корону Ульфрику",
+          "result": "Перейдёшь к Братьям Бури, даже после имперской присяги. После сдачи короны сменить сторону обычным путём нельзя."
+        },
+        {
+          "choice": "Отложить войну",
+          "result": "Обе армии продолжают существовать. В главном сюжете возможны переговоры о временном перемирии."
+        }
+      ],
+      "sources": [
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/Quests/civil-war-quests-imperial/joining-the-legion",
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/Quests/civil-war-quests/general-overview"
+      ]
+    },
+    {
+      "id": "stormcloaks",
+      "name": "Братья Бури",
+      "originalName": "Stormcloaks",
+      "category": "war",
+      "edition": "Skyrim",
+      "place": "Королевский дворец, Виндхельм",
+      "join": "Поговори с Галмаром Каменным Кулаком, пройди проверку и принеси присягу.",
+      "summary": "Повстанцы, выступающие за независимость Скайрима.",
+      "firstQuest": "Вступление в ряды Братьев Бури (Joining the Stormcloaks)",
+      "benefits": "Снаряжение повстанцев и военные задания.",
+      "quests": [
+        "Вступление",
+        "Зубчатая корона (The Jagged Crown)",
+        "Послание в Вайтран (Message to Whiterun)",
+        "Завершение кампании в Солитьюде"
+      ],
+      "outcomes": [
+        {
+          "choice": "Отдать корону Ульфрику",
+          "result": "Закрепляет сторону повстанцев. Победа меняет ярлов ряда владений; Туллий и Рикке погибают."
+        },
+        {
+          "choice": "Отнести корону Туллию",
+          "result": "Перейдёшь к Имперскому легиону. После завершения этого задания обычного способа смены стороны нет."
+        },
+        {
+          "choice": "Отложить войну",
+          "result": "Можно закончить главную историю, не победив ни одной из армий."
+        }
+      ],
+      "sources": [
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/Quests/civil-war-quests-stormcloak/joining-the-stormcloaks",
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/Quests/civil-war-quests/general-overview"
+      ]
+    },
+    {
+      "id": "dawnguard",
+      "name": "Стража Рассвета",
+      "originalName": "Dawnguard",
+      "category": "dlc",
+      "edition": "Dawnguard",
+      "place": "Форт Стражи Рассвета",
+      "join": "На 10-м уровне услышишь слухи или встретишь Дорака; самостоятельно прийти можно раньше. Поговори с Исраном.",
+      "summary": "Орден охотников на вампиров.",
+      "firstQuest": "Стража Рассвета (Dawnguard)",
+      "benefits": "Арбалеты, средства борьбы с нежитью и союзники.",
+      "quests": [
+        "Стража Рассвета",
+        "Пробуждение (Awakening)",
+        "Линия крови (Bloodline)",
+        "Новый орден (A New Order)",
+        "Семейный суд (Kindred Judgment)"
+      ],
+      "outcomes": [
+        {
+          "choice": "Отвергнуть дар Харкона",
+          "result": "Останешься со Стражей Рассвета. Дополнительные задания дают улучшенные арбалеты, болты и рунические предметы."
+        },
+        {
+          "choice": "Принять дар",
+          "result": "Выберешь клан Волкихар. Назад к Страже перейти нельзя."
+        },
+        {
+          "choice": "Завершить линию",
+          "result": "Харкон погибает. Если впоследствии станешь вампиром, Стража откажется работать с тобой до излечения."
+        }
+      ],
+      "sources": [
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/dawnguard-quests/overview",
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/Training/training-part-2-combat-development-and-crafting"
+      ]
+    },
+    {
+      "id": "volkihar",
+      "name": "Клан Волкихар",
+      "originalName": "Volkihar Clan",
+      "category": "dlc",
+      "edition": "Dawnguard",
+      "place": "Замок Волкихар",
+      "join": "Начни историю DLC через Стражу Рассвета, пройди начальные задания до предложения Харкона.",
+      "summary": "Вампирская фракция со своей сюжетной линией.",
+      "firstQuest": "Линия крови (Bloodline)",
+      "benefits": "Особые вампирские силы и задания клана при вступлении.",
+      "quests": [
+        "Пробуждение (Awakening)",
+        "Линия крови (Bloodline)",
+        "Гематитовая чаша (The Bloodstone Chalice)",
+        "Семейный суд (Kindred Judgment)"
+      ],
+      "outcomes": [
+        {
+          "choice": "Принять дар Харкона",
+          "result": "Получишь форму лорда-вампира; ликантропия исчезнет. Доступны вампирские кольца, амулеты и свои поручения."
+        },
+        {
+          "choice": "Отказаться",
+          "result": "Харкон изгонит тебя из замка, сюжет пойдёт по ветке Стражи Рассвета."
+        },
+        {
+          "choice": "Завершить линию",
+          "result": "Харкон погибает. Сторону DLC после выбора сменить нельзя, даже если вылечить вампиризм."
+        }
+      ],
+      "sources": [
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/dawnguard-quests/overview",
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/dawnguard-quests/the-vampires"
+      ]
+    },
+    {
+      "id": "bards",
+      "name": "Коллегия бардов",
+      "originalName": "Bards College",
+      "category": "guild",
+      "edition": "Skyrim",
+      "place": "Коллегия бардов, Солитьюд",
+      "join": "Поговори с Виармо и согласись найти старинную песнь.",
+      "summary": "История, искусство и небольшая цепочка поручений.",
+      "firstQuest": "Поджигай! (Tending the Flames)",
+      "benefits": "Членство в Коллегии и поручения преподавателей.",
+      "quests": [
+        "Поджигай! (Tending the Flames)",
+        "Возвращение лютни Финна, флейты Пантеи и барабана Рьорна"
+      ],
+      "outcomes": [
+        {
+          "choice": "Завершить поручения",
+          "result": "Восстановление фестиваля приносит членство и золото. Возвращение инструментов повышает навыки соответствующих групп."
+        },
+        {
+          "choice": "Не продолжать",
+          "result": "После вступления дополнительные задания необязательны. В ванильной игре стать выступающим бардом нельзя."
+        }
+      ],
+      "sources": [
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/Quests/the-bards-college-quests/tending-the-flames"
+      ]
+    },
+    {
+      "id": "main-quest",
+      "name": "Главная история · Клинки и Седобородые",
+      "originalName": "Main Quest",
+      "category": "story",
+      "edition": "Skyrim",
+      "place": "Хелген → Ривервуд → Вайтран",
+      "join": "Следуй вводной цепочке после Хелгена; вступать в гильдию не нужно.",
+      "summary": "История Драконорождённого, крики и путешествия.",
+      "firstQuest": "На свободу! (Unbound)",
+      "benefits": "Новые крики, развитие истории и связанные локации.",
+      "quests": [
+        "Ветреный пик (Bleak Falls Barrow)",
+        "Дракон в небе (Dragon Rising)",
+        "Путь Голоса (The Way of the Voice)",
+        "Стена Алдуина (Alduin’s Wall)",
+        "Древнее знание (Elder Knowledge)",
+        "Проклятие Алдуина (Alduin’s Bane)",
+        "Падший (The Fallen)",
+        "Совнгард (Sovngarde)",
+        "Драконоборец (Dragonslayer)"
+      ],
+      "outcomes": [
+        {
+          "choice": "Пощадить Партурнакса",
+          "result": "Седобородые продолжают помогать, но Клинки отказываются от дальнейших услуг, пока не выполнено их требование."
+        },
+        {
+          "choice": "Убить Партурнакса",
+          "result": "Клинки возобновляют помощь; Седобородые перестают указывать стены слов. Это необязательное поручение."
+        },
+        {
+          "choice": "Перемирие",
+          "result": "Если гражданская война мешает ловушке для дракона, переговоры могут временно её остановить."
+        },
+        {
+          "choice": "Завершить историю",
+          "result": "Алдуин повержен в Совнгарде. Второй концовки главного сюжета нет; исход войны и судьба Партурнакса — отдельные решения."
+        }
+      ],
+      "sources": [
+        "https://wiki.eso-ui.com/index.php/Category%3ASkyrim_-_Main_Quests",
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/Quests/main-quest-act-iii/paarthurnax",
+        "https://wiki.eso-ui.com/index.php/Skyrim%3ASeason_Unending"
+      ]
+    },
+    {
+      "id": "dragonborn",
+      "name": "Солстхейм · Dragonborn",
+      "originalName": "Dragonborn",
+      "category": "dlc",
+      "edition": "Dragonborn",
+      "place": "Виндхельм → Воронья Скала",
+      "join": "После «Пути Голоса» могут появиться культисты; поговори с Гьялундом на причале Виндхельма и отправься на Солстхейм.",
+      "summary": "Отдельная история, Чёрные книги и новые крики.",
+      "firstQuest": "Драконорождённый (Dragonborn)",
+      "benefits": "Новые земли, крики и возможности Чёрных книг.",
+      "quests": [
+        "Драконорождённый",
+        "Храм Мирака (The Temple of Miraak)",
+        "Судьба скаалов (The Fate of the Skaal)",
+        "Очищение камней (Cleansing the Stones)",
+        "Путь знания (The Path of Knowledge)",
+        "Садовод людей (The Gardener of Men)",
+        "На вершине Апокрифа (At the Summit of Apocrypha)"
+      ],
+      "outcomes": [
+        {
+          "choice": "Завершить историю",
+          "result": "Мирак погибает. После финала «Пробуждающие сны» позволяют за одну душу дракона вернуть очки способностей выбранного дерева, не сбрасывая уровень навыка."
+        },
+        {
+          "choice": "Отложить финал",
+          "result": "Пока Мирак жив, он может перехватывать души убитых драконов. Концовки с присоединением к Мираку в обычной игре нет."
+        }
+      ],
+      "sources": [
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/dragonborn-quests/available-quests",
+        "https://wiki.eso-ui.com/index.php/Skyrim%3ABlack_Book%3A_Waking_Dreams"
+      ]
+    },
+    {
+      "id": "azura",
+      "name": "Чёрная звезда",
+      "originalName": "The Black Star",
+      "category": "quest",
+      "edition": "Skyrim",
+      "place": "Святилище Азуры, юг Винтерхолда",
+      "join": "Поговори с Аранеей Иенит у святилища Азуры.",
+      "summary": "Даэдрическое задание с двумя вариантами награды.",
+      "firstQuest": "Чёрная звезда (The Black Star)",
+      "benefits": "Многоразовый камень душ — свойства зависят от решения.",
+      "quests": [
+        "Найди мага в Винтерхолде",
+        "Исследуй Глубины Илиналты",
+        "Выбери, кому вернуть звезду"
+      ],
+      "outcomes": [
+        {
+          "choice": "Вернуть Аранее",
+          "result": "Звезда Азуры — многоразовый камень для белых душ; Аранею можно нанять спутником."
+        },
+        {
+          "choice": "Вернуть Неласару",
+          "result": "Чёрная звезда — многоразовый чёрный камень душ, пригодный для душ гуманоидов. Аранея не станет спутником. Нельзя получить обе награды обычным путём."
+        }
+      ],
+      "sources": [
+        "https://www.gamebanshee.com/skyrim/walkthrough/theblackstar.php",
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/the-atlas/blackreach/1001-azuras-star"
+      ]
+    },
+    {
+      "id": "hircine",
+      "name": "Зов луны",
+      "originalName": "Ill Met by Moonlight",
+      "category": "quest",
+      "edition": "Skyrim",
+      "place": "Тюрьма Фолкрита",
+      "join": "Поговори с заключённым Синдингом.",
+      "summary": "Даэдрическая история охоты и проклятия.",
+      "firstQuest": "Зов луны (Ill Met by Moonlight)",
+      "benefits": "Один из двух артефактов Хирсина при обычном прохождении.",
+      "quests": [
+        "Поговори с Синдингом",
+        "Найди цель охоты и отправляйся в рощу",
+        "Выбери сторону"
+      ],
+      "outcomes": [
+        {
+          "choice": "Пощадить Синдинга и помочь ему",
+          "result": "Очищенное Кольцо Хирсина: дополнительные превращения для оборотня."
+        },
+        {
+          "choice": "Выполнить требование Хирсина",
+          "result": "Шкура Спасителя — лёгкая броня с сопротивлениями. Брать обе награды с помощью багов не рекомендуется."
+        }
+      ],
+      "sources": [
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/Quests/daedric-quests/ill-met-by-moonlight"
+      ]
+    },
+    {
+      "id": "clavicus",
+      "name": "Собака — друг даэдра",
+      "originalName": "A Daedra’s Best Friend",
+      "category": "quest",
+      "edition": "Skyrim",
+      "place": "Фолкрит",
+      "join": "С 10-го уровня поговори с Лодом о собаке и найди Барбаса.",
+      "summary": "Даэдрическая история с выбором награды.",
+      "firstQuest": "Собака — друг даэдра (A Daedra’s Best Friend)",
+      "benefits": "Уникальный предмет по итогам выбора.",
+      "quests": [
+        "Найди Барбаса",
+        "Посети святилище Клавикуса Вайла",
+        "Отыщи топор и вернись за решением"
+      ],
+      "outcomes": [
+        {
+          "choice": "Пощадить Барбаса",
+          "result": "Маска Клавикуса Вайла — бонусы торговли, Красноречия и регенерации магии. Учитывается для достижения «Покоритель Обливиона»."
+        },
+        {
+          "choice": "Оставить топор ценой жизни Барбаса",
+          "result": "Топор Скорби истощает запас сил противников. Этот вариант не учитывается как нужный даэдрический артефакт для достижения."
+        }
+      ],
+      "sources": [
+        "https://primagames.com/eguides/elder-scrolls-v-skyrim-special-edition-eguide/Quests/daedric-quests/a-daedras-best-friend",
+        "https://www.trueachievements.com/game/the-elder-scrolls-v-skyrim-special-edition/walkthrough/10"
+      ]
+    }
+  ]
+}
